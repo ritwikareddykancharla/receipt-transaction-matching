@@ -277,3 +277,8 @@
   }
   const fmtMs = (v) => (v < 10 ? v.toFixed(2) + " ms" : v < 1000 ? Math.round(v) + " ms" : (v / 1000).toFixed(2) + " s");
 })();
+
+// The API link only works when the page is served by the FastAPI app, not from static hosting.
+fetch("/openapi.json", { method: "HEAD" })
+  .then((r) => { if (r.ok) document.getElementById("api-link").hidden = false; })
+  .catch(() => {});
