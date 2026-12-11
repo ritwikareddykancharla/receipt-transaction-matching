@@ -1,0 +1,5 @@
+{"id": "cord-test-0000", "fields": {"merchant": "-TICKET CP", "date": null, "total": 2.0}, "ok": true, "raw": "", "latency_ms": 0.773}
+{"id": "cord-test-0001", "fields": {"merchant": "J.STB PROMO", "date": null, "total": null}, "ok": true, "raw": "", "latency_ms": 0.122}
+{"id": "cord-test-0002", "fields": {"merchant": "JASMINE MT ( L )", "date": null, "total": null}, "ok": true, "raw": "", "latency_ms": 0.139}
+{"id": "cord-test-0003", "fields": {"merchant": "DONAT GULA", "date": null, "total": 1.0}, "ok": true, "raw": "", "latency_ms": 0.142}
+{"id": "cord-test-0004", "fields": {"merchant": "ICE BLACKCOFFE", "date": null, "total": null}, "ok": true, "raw": "", "latency_ms": 0.176}

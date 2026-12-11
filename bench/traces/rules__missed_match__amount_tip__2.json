@@ -1,0 +1,158 @@
+{
+  "arm": "rules",
+  "category": "missed_match__amount_tip",
+  "receipt_id": "sroie-test-0344",
+  "seed": 1,
+  "decoy_rate": 0.1,
+  "true_id": "T640",
+  "fields_used_by_rules": {
+    "merchant": "SDN BHD",
+    "date": "2018-03-14",
+    "total": 0.9
+  },
+  "gold_fields": {
+    "merchant": "PASARAYA BORONG PINTAR SDN BHD",
+    "date": "2018-03-14",
+    "total": 0.9
+  },
+  "candidates": [
+    {
+      "id": "T439",
+      "descriptor": "OLIVE9 PHARMACY #3314",
+      "amount": 14.4,
+      "posted": "2018-03-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T863",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 6.49,
+      "posted": "2018-03-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T651",
+      "descriptor": "PINGHWAI TRDG SUBANG JAYA",
+      "amount": 3.24,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T936",
+      "descriptor": "UROKO JAPANESE CUISINE SU",
+      "amount": 1.61,
+      "posted": "2018-03-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T302",
+      "descriptor": "GLOBAL FOOD EMPIR #7711",
+      "amount": 1.0,
+      "posted": "2018-03-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T336",
+      "descriptor": "IPAY88*KAISON FURNISHI",
+      "amount": 1.64,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T393",
+      "descriptor": "BIRU PETROLEUM SUBANG JAY",
+      "amount": 1.0,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T186",
+      "descriptor": "SAYANG YOU STATION KAJANG",
+      "amount": 5.02,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T640",
+      "descriptor": "GRAB*PASARAYA BORONG P",
+      "amount": 1.06,
+      "posted": "2018-03-17",
+      "kind": "true",
+      "noise": "tip;lag3;processor"
+    },
+    {
+      "id": "T357",
+      "descriptor": "KOREAN DINE PETALING JAYA",
+      "amount": 6.33,
+      "posted": "2018-03-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T293",
+      "descriptor": "AIRASIA.COM",
+      "amount": 6.98,
+      "posted": "2018-03-09",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.4378,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.08,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 0.649,
+        "date": 0.88,
+        "id": "T640",
+        "merchant": 0.0,
+        "total": 0.438
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T357",
+        "merchant": 0.0,
+        "total": 0.35
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T186",
+        "merchant": 0.0,
+        "total": 0.322
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T651",
+        "merchant": 0.0,
+        "total": 0.322
+      },
+      {
+        "amount": 0.92,
+        "date": 0.35,
+        "id": "T393",
+        "merchant": 0.0,
+        "total": 0.306
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "PASARAYA BORONG PINTAR\nSDN BHD\nBR NO.: (124525-H)\nNO 19-G& 19-1&19-2 JALAN TASIK UTAMA 4,\nMEDAN NIAGA TASIK DAMAI\n016-5498845,\nGST NO.:\n14/03/2018 4:06:34PM\nTAX INVOICE\nTRN: CR0008955\nCOUNTER 3 CASHIER: 1\nQTY UOM UNIT AMT EXC. AMT INC. GST\nPRICE TAX TAX CODE\nGB CR-CORN\n1 WALK 0.90 0.90 0.90 ZRL\n*TOTAL QTY: 1.00 0.90\nTOTAL INCLUDES GST 0% 0.90\nCUSTOMER'S PAYMENT\nCASH 5.00\nCHANGE 4.10\nGST SUMMARY AMOUNT (RM) TAX (RM)\nZRL = 0 % 0.90 0.00\n*GOODS SOLD ARE NOT RETURNABLE\nTHANK YOU FOR SHOPPING AT PASARAYA\nBORONG PINTAR SDN BHD"
+}

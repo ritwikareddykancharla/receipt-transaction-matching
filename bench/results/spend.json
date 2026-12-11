@@ -1,0 +1,95 @@
+{
+  "runs": [
+    {
+      "run": "extraction-pilot",
+      "model": "us.anthropic.claude-haiku-5-5",
+      "fresh_calls": 20,
+      "cache_hits": 0,
+      "input_tokens": 20302,
+      "output_tokens": 2851,
+      "usd": 0.0038
+    },
+    {
+      "run": "extraction-pilot",
+      "model": "us.anthropic.claude-haiku-5-5",
+      "fresh_calls": 20,
+      "cache_hits": 0,
+      "input_tokens": 20302,
+      "output_tokens": 3420,
+      "usd": 0.0041
+    },
+    {
+      "run": "matching-pilot",
+      "model": "us.anthropic.claude-haiku-5-5",
+      "fresh_calls": 66,
+      "cache_hits": 21,
+      "input_tokens": 92117,
+      "output_tokens": 28905,
+      "usd": 0.026
+    },
+    {
+      "run": "matching-pilot",
+      "model": "us.anthropic.claude-haiku-5-5",
+      "fresh_calls": 0,
+      "cache_hits": 27,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "usd": 0.0
+    },
+    {
+      "run": "extraction",
+      "model": "us.anthropic.claude-haiku-5-5",
+      "fresh_calls": 2658,
+      "cache_hits": 24,
+      "input_tokens": 3238178,
+      "output_tokens": 265895,
+      "usd": 0.5024
+    },
+    {
+      "run": "matching",
+      "model": "us.anthropic.claude-haiku-5-5",
+      "fresh_calls": 2111,
+      "cache_hits": 3580,
+      "input_tokens": 2857592,
+      "output_tokens": 826348,
+      "usd": 0.7688
+    },
+    {
+      "run": "matching_sonnet (stopped after 446 calls; prompt changed, results discarded; tokens summed from bench/cache/llm.jsonl)",
+      "model": "us.anthropic.claude-sonnet-5-5",
+      "fresh_calls": 446,
+      "cache_hits": 0,
+      "input_tokens": 603513,
+      "output_tokens": 139543,
+      "usd": 2.8627
+    },
+    {
+      "run": "matching",
+      "model": "us.anthropic.claude-haiku-5-5",
+      "fresh_calls": 2137,
+      "cache_hits": 3554,
+      "input_tokens": 3029801,
+      "output_tokens": 716880,
+      "usd": 0.7276
+    },
+    {
+      "run": "matching",
+      "model": "us.anthropic.claude-haiku-5-5",
+      "fresh_calls": 0,
+      "cache_hits": 5691,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "usd": 0.0
+    },
+    {
+      "run": "matching_sonnet",
+      "model": "us.anthropic.claude-sonnet-5-5",
+      "fresh_calls": 345,
+      "cache_hits": 0,
+      "input_tokens": 495611,
+      "output_tokens": 80489,
+      "usd": 1.9757
+    }
+  ],
+  "total_usd": 6.8711
+}

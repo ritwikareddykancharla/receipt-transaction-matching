@@ -1,0 +1,142 @@
+{
+  "arm": "combined",
+  "category": "missed_match__other",
+  "receipt_id": "sroie-test-0054",
+  "seed": 1,
+  "decoy_rate": 0.1,
+  "true_id": "T441",
+  "fields_used_by_rules": {
+    "merchant": "CO. (M) SDN BHD",
+    "date": "2018-03-14",
+    "total": 7.95
+  },
+  "gold_fields": {
+    "merchant": "POPULAR BOOK CO. (M) SDN BHD",
+    "date": "2018-03-14",
+    "total": 7.95
+  },
+  "candidates": [
+    {
+      "id": "T838",
+      "descriptor": "PETRONAS SS2",
+      "amount": 5.32,
+      "posted": "2018-03-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T459",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 8.13,
+      "posted": "2018-03-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T225",
+      "descriptor": "CONTENTO PUCHONG",
+      "amount": 3.69,
+      "posted": "2018-03-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T163",
+      "descriptor": "SWC ENTERPRISE #7604",
+      "amount": 19.4,
+      "posted": "2018-03-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T995",
+      "descriptor": "TNG EWALLET RELOAD",
+      "amount": 5.93,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T331",
+      "descriptor": "WATSONS 1 UTAMA",
+      "amount": 5.59,
+      "posted": "2018-03-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T512",
+      "descriptor": "UNIFI BILL PAYMENT",
+      "amount": 8.37,
+      "posted": "2018-03-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T947",
+      "descriptor": "LAZADA MY",
+      "amount": 4.06,
+      "posted": "2018-03-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T441",
+      "descriptor": "PAYPAL *POPULARBOOK",
+      "amount": 7.95,
+      "posted": "2018-03-17",
+      "kind": "true",
+      "noise": "exact;lag3;processor"
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.08,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 0.88,
+        "id": "T441",
+        "merchant": 0.0,
+        "total": 0.508
+      },
+      {
+        "amount": 0.069,
+        "date": 0.92,
+        "id": "T995",
+        "merchant": 0.0,
+        "total": 0.336
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T947",
+        "merchant": 0.0,
+        "total": 0.308
+      },
+      {
+        "amount": 0.699,
+        "date": 0.35,
+        "id": "T512",
+        "merchant": 0.0,
+        "total": 0.262
+      },
+      {
+        "amount": 0.82,
+        "date": 0.0,
+        "id": "T459",
+        "merchant": 0.0,
+        "total": 0.164
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "POPULAR BOOK\nCO. (M) SDN BHD\n(CO. NO. 113825-W)\n(GST REG NO. 001492992000)\nNO 8. JALAN 7/118B, DESA TUN RAZAK\n56000 KUALA LUMPUR, MALAYSIA\nSUNWAY VELOCITY\nTEL : 03-9201 6281/6920\n14/03/18 12:52 SLIP NO.: 0040081037\nLEE WIN LEE TRANS: 90243\nDESCRIPTION AMOUNT\nCBE RUBBER BAND200GM 7.95 T\nTOTAL RM INCL. OF GST 7.95\nCASH -10.00\nCHANGE 2.05\nITEM COUNT\nGST SUMMARY AMOUNT(RM) TAX(RM)\nT @ 6% 7.50 0.45\nTOTAL SAVINGS 0.00\nBE A POPULAR CARD MEMBER\nAND ENJOY SPECIAL DISCOUNTS\nTHANK YOU. PLEASE COME AGAIN.\nWWW.POPULAR.COM.MY\nBUY CHINESE BOOKS ONLINE\nWWW.POPULARONLINE.COM.MY"
+}

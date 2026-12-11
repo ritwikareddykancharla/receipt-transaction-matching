@@ -1,0 +1,43 @@
+{
+  "pilot_receipts": 5,
+  "full_receipts_sroie_test": 345,
+  "full_receipts_cord_test": 100,
+  "items": [
+    {
+      "what": "extraction llm_text sroie test, 3 repeats",
+      "usd_per_call": 0.000243958,
+      "calls": 1041,
+      "usd": 0.253960278
+    },
+    {
+      "what": "extraction llm_text cord test, 3 repeats",
+      "usd_per_call": 0.00015459400000000003,
+      "calls": 300,
+      "usd": 0.04637820000000001
+    },
+    {
+      "what": "extraction llm_image sroie test, 3 repeats",
+      "usd_per_call": 0.00016700200000000002,
+      "calls": 1041,
+      "usd": 0.17384908200000004
+    },
+    {
+      "what": "extraction llm_image cord test, 3 repeats",
+      "usd_per_call": 0.00025728999999999997,
+      "calls": 300,
+      "usd": 0.07718699999999999
+    },
+    {
+      "what": "matching llm, 3 seeds x 4 rates (identical prompts within a seed answered once)",
+      "pilot_usd": 0.01516383,
+      "usd": 1.0463042699999998
+    },
+    {
+      "what": "matching combined, 3 seeds x 4 rates (identical prompts within a seed answered once)",
+      "pilot_usd": 0.00576037,
+      "usd": 0.39746552999999996
+    }
+  ],
+  "total_usd": 1.995,
+  "cap_usd": 8.0
+}

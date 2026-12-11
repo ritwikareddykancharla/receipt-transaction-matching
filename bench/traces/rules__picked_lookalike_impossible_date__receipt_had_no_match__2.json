@@ -1,0 +1,166 @@
+{
+  "arm": "rules",
+  "category": "picked_lookalike_impossible_date__receipt_had_no_match",
+  "receipt_id": "sroie-test-0020",
+  "seed": 3,
+  "decoy_rate": 0.25,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "date": "2018-03-07",
+    "total": 8.2
+  },
+  "gold_fields": {
+    "merchant": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "date": "2018-03-07",
+    "total": 8.2
+  },
+  "candidates": [
+    {
+      "id": "T322",
+      "descriptor": "REST HOETIM CHERAS",
+      "amount": 9.41,
+      "posted": "2018-03-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T596",
+      "descriptor": "PAYPAL *TRIPLESIXPOINT",
+      "amount": 91.2,
+      "posted": "2018-03-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T497",
+      "descriptor": "PERNIAG GIN KEE SHAH ALAM",
+      "amount": 10.73,
+      "posted": "2018-03-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T127",
+      "descriptor": "THE COFFEE BEAN A #4646",
+      "amount": 7.95,
+      "posted": "2018-03-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T230",
+      "descriptor": "SECURE PARKING CORPORA PE",
+      "amount": 13.63,
+      "posted": "2018-03-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T488",
+      "descriptor": "UNIHAKKA INTERNATIONAL SH",
+      "amount": 8.2,
+      "posted": "2018-03-12",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T456",
+      "descriptor": "KEDAI UBAT AND RUNCIT KLA",
+      "amount": 2.06,
+      "posted": "2018-02-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T252",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 25.57,
+      "posted": "2018-03-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T721",
+      "descriptor": "UNIHAKKA INTL CHERAS",
+      "amount": 6.03,
+      "posted": "2018-03-08",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T530",
+      "descriptor": "LA STNRY PETALING JAYA",
+      "amount": 3.35,
+      "posted": "2018-03-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T458",
+      "descriptor": "GUDANG HASIL RESTAURAN KL",
+      "amount": 1.43,
+      "posted": "2018-03-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T788",
+      "descriptor": "UNIHAKKA INTERNAT #7599",
+      "amount": 8.2,
+      "posted": "2018-03-05",
+      "kind": "decoy_date",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.7725,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.18,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 0.35,
+        "id": "T488",
+        "merchant": 1.0,
+        "total": 0.772
+      },
+      {
+        "amount": 0.053,
+        "date": 0.96,
+        "id": "T721",
+        "merchant": 0.833,
+        "total": 0.722
+      },
+      {
+        "amount": 1.0,
+        "date": 0.0,
+        "id": "T788",
+        "merchant": 1.0,
+        "total": 0.65
+      },
+      {
+        "amount": 0.82,
+        "date": 0.35,
+        "id": "T127",
+        "merchant": 0.357,
+        "total": 0.447
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T458",
+        "merchant": 0.465,
+        "total": 0.332
+      }
+    ],
+    "txn_id": "T488"
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "UNIHAKKA INTERNATIONAL SDN BHD\n07 MAR 2018 18:22\n(867388-U)\n12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN\nTAMPOI,81200 JOHOR BAHRU,JOHOR\nTAX INVOICE\nINVOICE # : OR18030702170417\nITEM QTY TOTAL\nSR I00100000035- 1 MEAT + 3 VEGE\n$7.10 1 $7.10\nSR I00100000015- VEGETABLE\n$1.10 1 $1.10\nTOTAL AMOUNT: $8.20\nGST @6%: $0.46\nNETT TOTAL: $8.20\nPAYMENT MODE AMOUNT\nCASH $8.20\nCHANGE $0.00\nGST SUMMARY AMOUNT($) TAX($)\nSR = GST @6% 7.74 0.46\nGST REG #000656195584\nBAR WANG RICE@PERMAS JAYA\n(PRICE INCLUSIVE OF GST)\nTHANK YOU & COME AGAIN!\nLIKE AND FOLLOW US ON FACEBOOK!\nFACEBOOK.COM/BARWANGRICE"
+}

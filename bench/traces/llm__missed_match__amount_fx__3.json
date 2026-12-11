@@ -1,0 +1,194 @@
+{
+  "arm": "llm",
+  "category": "missed_match__amount_fx",
+  "receipt_id": "sroie-test-0215",
+  "seed": 3,
+  "decoy_rate": 0.25,
+  "true_id": "T689",
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "GARDENIA BAKERIES (KL) SDN BHD",
+    "date": "2017-09-24",
+    "total": 38.55
+  },
+  "candidates": [
+    {
+      "id": "T682",
+      "descriptor": "SHOPEE MY",
+      "amount": 268.31,
+      "posted": "2017-09-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T756",
+      "descriptor": "LIAN HING STATIONERY CHER",
+      "amount": 15.46,
+      "posted": "2017-09-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T894",
+      "descriptor": "GARDENIA BAKERIES CHERAS",
+      "amount": 27.1,
+      "posted": "2017-09-25",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T948",
+      "descriptor": "EXQUISITE GARDEN PETALING",
+      "amount": 119.57,
+      "posted": "2017-09-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T405",
+      "descriptor": "PARKING CORP KLANG",
+      "amount": 44.2,
+      "posted": "2017-09-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T626",
+      "descriptor": "GARDENIA BAKERIES CHERAS",
+      "amount": 42.45,
+      "posted": "2017-09-26",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T146",
+      "descriptor": "C W KHOO HARDWARE #7035",
+      "amount": 19.05,
+      "posted": "2017-09-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T918",
+      "descriptor": "AMAZON WEB SERVICES",
+      "amount": 49.64,
+      "posted": "2017-09-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T623",
+      "descriptor": "THE CUT STEAKHOUSE AND CH",
+      "amount": 30.9,
+      "posted": "2017-09-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T115",
+      "descriptor": "TST* PUTIEN",
+      "amount": 101.74,
+      "posted": "2017-09-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T571",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 39.21,
+      "posted": "2017-09-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T491",
+      "descriptor": "HENRY RIBS HOUSE #1754",
+      "amount": 112.45,
+      "posted": "2017-09-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T689",
+      "descriptor": "GARDENIA BAKERIES CHERAS",
+      "amount": 38.01,
+      "posted": "2017-09-27",
+      "kind": "true",
+      "noise": "fx;lag3;abbrev"
+    },
+    {
+      "id": "T282",
+      "descriptor": "GARDENIA BAKERIES CHERAS",
+      "amount": 38.01,
+      "posted": "2017-09-30",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T974",
+      "descriptor": "GREEN LANE PHARMACY PETAL",
+      "amount": 38.55,
+      "posted": "2017-09-25",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T531",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 75.24,
+      "posted": "2017-09-29",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.00043868,
+    "input_tokens": 1768,
+    "latency_ms": 2526.47,
+    "llm_calls": 1,
+    "llm_reason": "Gardenia charges in the window are 27.10, 42.45, and 38.01 (off by 0.54, not a valid tip or rounding). The 38.55 amount matches only a pharmacy charge.",
+    "output_tokens": 444,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.82,
+        "date": 0.88,
+        "id": "T689",
+        "merchant": 1.0,
+        "total": 0.922
+      },
+      {
+        "amount": 0.68,
+        "date": 0.92,
+        "id": "T626",
+        "merchant": 1.0,
+        "total": 0.908
+      },
+      {
+        "amount": 0.004,
+        "date": 0.96,
+        "id": "T894",
+        "merchant": 1.0,
+        "total": 0.787
+      },
+      {
+        "amount": 1.0,
+        "date": 0.96,
+        "id": "T974",
+        "merchant": 0.519,
+        "total": 0.769
+      },
+      {
+        "amount": 0.82,
+        "date": 0.35,
+        "id": "T282",
+        "merchant": 1.0,
+        "total": 0.736
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "{\"match\": \"none\", \"confidence\": 80, \"reason\": \"Gardenia charges in the window are 27.10, 42.45, and 38.01 (off by 0.54, not a valid tip or rounding). The 38.55 amount matches only a pharmacy charge.\"}",
+  "receipt_ocr_text": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)\nLOT 3, JALAN PELABUR 23/1,\n40300 SHAH ALAM, SELANGOR.\nTEL: 03- 55423228 FAX:03- 55423213\nGST ID: 000381399040\nTAX INVOICE / ADJUSTMENT NOTE\nCASH INV NO.: 7924F710\nVE0514 DATE: 24/09/2017\nMAKASSAR FRESH MARKET SDN BHD\nGROUND FLOOR, NO. 4 & 6,\nJALAN SS 15/4B,\n47500 SUBANG JAYA, SELANGOR\nVE05: RIDZUAN (11900)\nDD: 24/09/2017 10:47\nDESCRIPTION U.P ISS EXC D SALE AMT(RM)\nO.C. WHITE 2.13 5 0 0 5 10.65\nWHOLEMEAL 2.78 5 0 0 5 13.90\nO.C JUMBO 2.97 6 0 0 6 17.82\nTOTAL 0% SUPPLIES: 42.37\nCR-CHOCLT 0.72 0 5 0 -5 -3.60\nTOTAL 6% SUPPLIES (EXCL. GST): -3.60\nGST: -0.22\nTOTAL 6% SUPPLIES (INC. GST): -3.82\nTOTAL 0% SUPPLIES: 42.37\nTOTAL PAYABLE: 38.55\nE.&.0.E.\nRECEIVED ABOVE GOODS IN GOOD ORDER CONDITION.\nTHE RECIPIENT OF GARDENIA'S PRODUCTS IS\nREQUIRED TO MAKE NECESSARY ADJUSTMENTS TO ITS\nINPUT TAX CLAIMS, ON THE BASIC OF THE\nADJUSTMENTS SHOWN IN THIS TAX INVOICE /\nADJUSTMENT NOTE\nCUSTOMER'S COPY"
+}

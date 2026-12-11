@@ -1,0 +1,150 @@
+{
+  "arm": "combined",
+  "category": "picked_other_merchant_same_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0288",
+  "seed": 1,
+  "decoy_rate": 0.0,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "SANYU STATIONERY SHOP",
+    "date": "2017-04-05",
+    "total": 3.3
+  },
+  "gold_fields": {
+    "merchant": "SANYU STATIONERY SHOP",
+    "date": "2017-04-05",
+    "total": 3.3
+  },
+  "candidates": [
+    {
+      "id": "T151",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 13.54,
+      "posted": "2017-04-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T341",
+      "descriptor": "UNIFI BILL PAYMENT",
+      "amount": 8.11,
+      "posted": "2017-04-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T904",
+      "descriptor": "CHEF HENRY RIBS HOUSE CHE",
+      "amount": 8.49,
+      "posted": "2017-04-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T196",
+      "descriptor": "AMANO SHAH ALAM",
+      "amount": 1.68,
+      "posted": "2017-03-31",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T838",
+      "descriptor": "TED HENG STATIONE #2886",
+      "amount": 3.63,
+      "posted": "2017-04-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T934",
+      "descriptor": "SP *UNIHAKKA INTL",
+      "amount": 7.52,
+      "posted": "2017-04-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T837",
+      "descriptor": "EVERGREEN LIGHT #1042",
+      "amount": 13.15,
+      "posted": "2017-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T847",
+      "descriptor": "MOLPAY*TANJONGMASBOOKC",
+      "amount": 3.3,
+      "posted": "2017-04-06",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T869",
+      "descriptor": "THE COFFEE BEAN AND TE KL",
+      "amount": 1.68,
+      "posted": "2017-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T667",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 1.86,
+      "posted": "2017-04-09",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.6,
+    "cost_usd": 0.00061501,
+    "input_tokens": 1486,
+    "latency_ms": 3980.97,
+    "llm_calls": 1,
+    "llm_reason": "Exact 3.30 amount and posting one day after the 05/04/2017 receipt; MOLPAY prefix and merchant name are a weak fit.",
+    "output_tokens": 821,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.68,
+        "date": 1.0,
+        "id": "T838",
+        "merchant": 0.645,
+        "total": 0.776
+      },
+      {
+        "amount": 1.0,
+        "date": 0.96,
+        "id": "T847",
+        "merchant": 0.414,
+        "total": 0.722
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T904",
+        "merchant": 0.41,
+        "total": 0.507
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T934",
+        "merchant": 0.308,
+        "total": 0.46
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T151",
+        "merchant": 0.375,
+        "total": 0.291
+      }
+    ],
+    "txn_id": "T847"
+  },
+  "model_reply": "{\"match\": \"T847\", \"confidence\": 60, \"reason\": \"Exact 3.30 amount and posting one day after the 05/04/2017 receipt; MOLPAY prefix and merchant name are a weak fit.\"}",
+  "receipt_ocr_text": "SANYU STATIONERY SHOP\nNO. 31G&33G, JALAN SETIA INDAH X ,U13/X\n40170 SETIA ALAM\nMOBILE /WHATSAPPS : +6012-918 7937\nTEL: +603-3362 4137\nGST ID NO: 001531760640\nTAX INVOICE\nOWNED BY :\nSANYU SUPPLY SDN BHD (1135772-K)\nCASH SALES COUNTER\n1. 2012-0043 JOURNAL BOOK 80PGS A4 70G\nCARD COVER (SJB-4013)\n1 X 3.3000 3.30 SR\nTOTAL SALES INCLUSIVE GST @6% 3.30\nDISCOUNT 0.00\nTOTAL 3.30\nROUND ADJ 0.00\nFINAL TOTAL 3.30\nCASH 5.00\nCHANGE 1.70\nGST SUMMARY AMOUNT(RM) TAX(RM)\nSR @ 6% 3.11 0.19\nINV NO: CS-SA-0076015 DATE : 05/04/2017\nGOODS SOLD ARE NOT RETURNABLE & REFUNDABLE\nTHANK YOU FOR YOUR PATRONAGE\nPLEASE COME AGAIN.\nTERIMA KASIH SILA DATANG LAGI\n** PLEASE KEEP THIS RECEIPT FOR PROVE OF\nPURCHASE DATE FOR I.T PRODUCT WARRANTY\nPURPOSE **\nFOLLOW US IN FACEBOOK : SANYU.STATIONERY"
+}

@@ -1,0 +1,166 @@
+{
+  "arm": "combined",
+  "category": "missed_match__amount_tip",
+  "receipt_id": "sroie-test-0182",
+  "seed": 1,
+  "decoy_rate": 0.0,
+  "true_id": "T547",
+  "fields_used_by_rules": {
+    "merchant": "(FREEDOM OPTIMUM SDN BHD)",
+    "date": "2018-04-06",
+    "total": 98.0
+  },
+  "gold_fields": {
+    "merchant": "FREEDOM OPTIMUM SDN BHD",
+    "date": "2018-04-06",
+    "total": 98.0
+  },
+  "candidates": [
+    {
+      "id": "T305",
+      "descriptor": "TESCO EXTRA CHERAS",
+      "amount": 31.07,
+      "posted": "2018-04-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T620",
+      "descriptor": "TESCO EXTRA CHERAS",
+      "amount": 258.52,
+      "posted": "2018-03-31",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T547",
+      "descriptor": "FREEDOM OPTIMUM SHAH ALAM",
+      "amount": 103.0,
+      "posted": "2018-04-06",
+      "kind": "true",
+      "noise": "tip;lag0;abbrev"
+    },
+    {
+      "id": "T774",
+      "descriptor": "KOH SENG HARDWARE KUALA L",
+      "amount": 194.44,
+      "posted": "2018-04-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T148",
+      "descriptor": "AIRASIA.COM",
+      "amount": 51.28,
+      "posted": "2018-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T394",
+      "descriptor": "WATSONS 1 UTAMA",
+      "amount": 131.29,
+      "posted": "2018-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T250",
+      "descriptor": "SEMBOYAN TEGAS KLANG",
+      "amount": 224.82,
+      "posted": "2018-04-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T137",
+      "descriptor": "HWA HARDWARE TRADING SHAH",
+      "amount": 74.75,
+      "posted": "2018-04-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T356",
+      "descriptor": "YAM FRESH SUBANG JAYA",
+      "amount": 98.0,
+      "posted": "2018-04-09",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T332",
+      "descriptor": "HENG KEE DELIGHTS BAK SHA",
+      "amount": 36.54,
+      "posted": "2018-04-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T249",
+      "descriptor": "TED HENG STNRY AND BOO KU",
+      "amount": 117.03,
+      "posted": "2018-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T805",
+      "descriptor": "PLATINUM RACKING SUBANG J",
+      "amount": 11.38,
+      "posted": "2018-04-01",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.19,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 0.88,
+        "id": "T356",
+        "merchant": 0.0,
+        "total": 0.508
+      },
+      {
+        "amount": 0.7,
+        "date": 1.0,
+        "id": "T547",
+        "merchant": 0.0,
+        "total": 0.49
+      },
+      {
+        "amount": 0.094,
+        "date": 0.96,
+        "id": "T137",
+        "merchant": 0.0,
+        "total": 0.355
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T305",
+        "merchant": 0.0,
+        "total": 0.35
+      },
+      {
+        "amount": 0.642,
+        "date": 0.0,
+        "id": "T249",
+        "merchant": 0.0,
+        "total": 0.128
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "THE GEOVENTURE\n(FREEDOM OPTIMUM SDN BHD)\n1122485-W\nC1 SEAFRONT, BERJAYA WATERFRONT COMPLEX,\n88 JALAN IBRAHIM SULTAN,\nSTULANG LAUT 80300,\nJOHOR BAHRU, JOHOR.\nTEL: 07-2213800\nGST REG NO. 001699237888\nSIMPLIFIED TAX INVOICE\nINVOICE :246274 CASHIER:RASHER\nTABLE : A6\nDATE : 6/4/2018 21:44:42\nPAX:0\nITEM QTY U/P (RM) DISC(%) AMT (RM)\nS SPECIAL TG TOWER 01\nBGB88 1 75.47 0+0 75.47\nS ICED CAFE LATTE 8.58 0+0 8.58\nBNA22 1\nRM 84.05\nSUB TOTAL:\nRM 8.41\nS SERVICE CHARGE: RM 92.46\nTOTAL SALES(EXCL. GST)\nGST 6% ON RM 92.46 RM 5.54\nTOTAL SALES(INCL.GST 6%) RM 98.00\nROUNDING ADJUSTMENT : RM 0.00\nTOTAL RM 98.00\nCASH RM 100.00\nCHANGE RM 2.00\n2\nMAIN ITEM COUNT RM 0.00\nTOTAL DISCOUNT\nAMOUNT(RM) TAX(RM)\nGST SUMMARY 92.46 5.54\nS 6% 0.00\nZ 0% 0.00"
+}

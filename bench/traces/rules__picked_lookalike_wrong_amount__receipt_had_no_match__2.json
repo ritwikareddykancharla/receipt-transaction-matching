@@ -1,0 +1,182 @@
+{
+  "arm": "rules",
+  "category": "picked_lookalike_wrong_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0259",
+  "seed": 2,
+  "decoy_rate": 0.25,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "YHM MID VALLEY",
+    "date": "2017-12-15",
+    "total": 21.6
+  },
+  "gold_fields": {
+    "merchant": "YHM MID VALLEY",
+    "date": "2017-12-15",
+    "total": 21.6
+  },
+  "candidates": [
+    {
+      "id": "T733",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 3.55,
+      "posted": "2017-12-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T425",
+      "descriptor": "YONG CEN ENT PETALING JAY",
+      "amount": 37.38,
+      "posted": "2017-12-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T243",
+      "descriptor": "ANEKA INTERTRADE MKTG CHE",
+      "amount": 41.0,
+      "posted": "2017-12-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T544",
+      "descriptor": "YHM MID VALLEY CHERAS",
+      "amount": 21.6,
+      "posted": "2017-12-12",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T123",
+      "descriptor": "AA PHARMACY KLANG",
+      "amount": 18.81,
+      "posted": "2017-12-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T439",
+      "descriptor": "BIRU PETROLEUM CHERAS",
+      "amount": 84.38,
+      "posted": "2017-12-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T926",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 31.84,
+      "posted": "2017-12-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T559",
+      "descriptor": "THE TOAST F AND B CHERAS",
+      "amount": 5.78,
+      "posted": "2017-12-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T169",
+      "descriptor": "KAISON FURNISHING KUALA L",
+      "amount": 21.6,
+      "posted": "2017-12-17",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T866",
+      "descriptor": "TST* YHMMIDVALLEY",
+      "amount": 32.15,
+      "posted": "2017-12-16",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T842",
+      "descriptor": "BUY SELL TRADE KLANG",
+      "amount": 159.81,
+      "posted": "2017-12-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T928",
+      "descriptor": "UROKO JAPANESE CUISINE SU",
+      "amount": 35.92,
+      "posted": "2017-12-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T944",
+      "descriptor": "FLORISM DE ART SUBANG JAY",
+      "amount": 8.2,
+      "posted": "2017-12-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T748",
+      "descriptor": "CROSS CHANNEL NETWORK PET",
+      "amount": 49.42,
+      "posted": "2017-12-20",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.786,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.2,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules",
+    "scores": [
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T866",
+        "merchant": 1.0,
+        "total": 0.786
+      },
+      {
+        "amount": 1.0,
+        "date": 0.92,
+        "id": "T169",
+        "merchant": 0.462,
+        "total": 0.73
+      },
+      {
+        "amount": 1.0,
+        "date": 0.0,
+        "id": "T544",
+        "merchant": 1.0,
+        "total": 0.65
+      },
+      {
+        "amount": 0.256,
+        "date": 1.0,
+        "id": "T123",
+        "merchant": 0.323,
+        "total": 0.546
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T733",
+        "merchant": 0.286,
+        "total": 0.479
+      }
+    ],
+    "txn_id": "T866"
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "YHM MID VALLEY\nLOT T-015B, LEVEL 3,\nMID VALLEY CITY,\nLINGKARAN SYED PUTRA,\n59200 KUALA LUMPUR MALAYSIA.\n002105827328\n* TAX INVOICE *\nORD O. 1000758 15/12/2017 08:00 PM\nRECEIPT NO.:001-1402935 PAX: 1\nCASHIER :CASHIER\nEAT IN\nITEM QTY U.PRICE AMOUNT TAX\nFG-H00030 1 3.80 3.80 SR\nKARAAGE\nFG-H00088 1 17.80 17.80 SR\nOTM BEEF BUKKAKE L\nSUBTOTAL 21.60\nTOTAL 21.60\nTOTAL:MYR 21.60\nTOTAL EXCLUDED TAX 20.37\n1.23\nPAYMENT DETAIL\nCASH 22.00\nCASH CHANGE 0.40\nTAX SUMMARY\nTAX CODE % AMOUNT(MYR) TAX(MYR)\nSR 6 20.37 1.23\nTHANK YOU\nPLEASE COME AGAIN."
+}

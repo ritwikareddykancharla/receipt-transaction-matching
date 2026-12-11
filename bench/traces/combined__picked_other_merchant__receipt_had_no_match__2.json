@@ -1,0 +1,174 @@
+{
+  "arm": "combined",
+  "category": "picked_other_merchant__receipt_had_no_match",
+  "receipt_id": "sroie-test-0011",
+  "seed": 3,
+  "decoy_rate": 0.1,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "CORPORATION S/B",
+    "date": "2018-03-23",
+    "total": 23.03
+  },
+  "gold_fields": {
+    "merchant": "SECURE PARKING CORPORATION S/B",
+    "date": "2018-03-23",
+    "total": 1.0
+  },
+  "candidates": [
+    {
+      "id": "T984",
+      "descriptor": "PANA JAYA ENT CHERAS",
+      "amount": 6.37,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T798",
+      "descriptor": "FREEDOM OPTIMUM KUALA LUM",
+      "amount": 3.16,
+      "posted": "2018-03-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T149",
+      "descriptor": "SECRET RECIPE REST KAJANG",
+      "amount": 11.29,
+      "posted": "2018-03-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T415",
+      "descriptor": "SHELL PUCHONG",
+      "amount": 2.81,
+      "posted": "2018-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T395",
+      "descriptor": "URBAN IDEA KUALA LUMPUR",
+      "amount": 2.27,
+      "posted": "2018-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T144",
+      "descriptor": "PERMAS JAYA 2 KLANG",
+      "amount": 1.0,
+      "posted": "2018-03-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T532",
+      "descriptor": "SHOPEE MY",
+      "amount": 6.69,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T685",
+      "descriptor": "CROSS CHANNEL NETWORK KLA",
+      "amount": 1.0,
+      "posted": "2018-03-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T832",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 3.76,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T662",
+      "descriptor": "KEDAI UBAT AND RUNCIT KAJ",
+      "amount": 8.37,
+      "posted": "2018-03-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T838",
+      "descriptor": "STARBUCKS KLCC",
+      "amount": 12.86,
+      "posted": "2018-03-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T816",
+      "descriptor": "ROYALTEA KUALA LUMPUR",
+      "amount": 2.19,
+      "posted": "2018-03-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T803",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 4.16,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.5,
+    "cost_usd": 0.00041107,
+    "input_tokens": 1182,
+    "latency_ms": 2521.81,
+    "llm_calls": 1,
+    "llm_reason": "Only charge with exact amount 1.00, posted 2 days after receipt date. Merchant name is weak, so confidence is moderate.",
+    "output_tokens": 511,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T685",
+        "merchant": 0.476,
+        "total": 0.536
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T662",
+        "merchant": 0.273,
+        "total": 0.459
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T838",
+        "merchant": 0.167,
+        "total": 0.397
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T144",
+        "merchant": 0.375,
+        "total": 0.291
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T798",
+        "merchant": 0.364,
+        "total": 0.286
+      }
+    ],
+    "txn_id": "T685"
+  },
+  "model_reply": "{\"match\": \"T685\", \"confidence\": 50, \"reason\": \"Only charge with exact amount 1.00, posted 2 days after receipt date. Merchant name is weak, so confidence is moderate.\"}",
+  "receipt_ocr_text": "3180301\nSECURE PARKING\nCORPORATION S/B\nRIVERWALK VILLAGE\nBATU 3, JALAN IPOH\n51200 KL.\nGSTNO.000296652800\nTEL NO: 1300881698\nRECEIPT C13\nRECEIPT NUMBER:\nK0131800235697\nENTRY TIME :\n23.03.18 14:59\nEXIT TIME:\n23.03.18 15:27\nPARK-DUR.: D:HH:MM\n0:00:28\nKIND OF PAYMENT:\nCASH\nPARKING FEE RM\n0.94\nADD GST RM\n0.06\n*AMT RM\n1.00\n*RATE INCL. 6% GST\nTHANK YOU FOR YOUR\nVISIT"
+}

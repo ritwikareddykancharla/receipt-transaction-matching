@@ -1,0 +1,158 @@
+{
+  "arm": "combined",
+  "category": "picked_other_merchant_same_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0194",
+  "seed": 2,
+  "decoy_rate": 0.25,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "WISMA YAP TIEH (TAG)",
+    "date": "2017-10-27",
+    "total": 9.0
+  },
+  "gold_fields": {
+    "merchant": "NSK TRADE CITY-SELAYANG",
+    "date": "2017-10-27",
+    "total": 9.0
+  },
+  "candidates": [
+    {
+      "id": "T733",
+      "descriptor": "BEYOND BROTHERS HDWR SHAH",
+      "amount": 6.35,
+      "posted": "2017-10-31",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T341",
+      "descriptor": "PERNIAG ZHENG HUI SHAH AL",
+      "amount": 45.83,
+      "posted": "2017-10-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T915",
+      "descriptor": "PRINT EXPERT #8705",
+      "amount": 47.62,
+      "posted": "2017-10-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T280",
+      "descriptor": "MR D I Y KLANG",
+      "amount": 20.25,
+      "posted": "2017-10-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T198",
+      "descriptor": "URBAN IDEA KLANG",
+      "amount": 4.42,
+      "posted": "2017-10-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T567",
+      "descriptor": "SP *CPIROCKU",
+      "amount": 9.0,
+      "posted": "2017-10-27",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T785",
+      "descriptor": "SHELL PUCHONG",
+      "amount": 3.44,
+      "posted": "2017-10-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T770",
+      "descriptor": "TESCO EXTRA CHERAS",
+      "amount": 2.07,
+      "posted": "2017-10-31",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T601",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 7.2,
+      "posted": "2017-11-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T109",
+      "descriptor": "VEG FISH FARM THAI RES SU",
+      "amount": 33.01,
+      "posted": "2017-10-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T710",
+      "descriptor": "TESCO EXTRA CHERAS",
+      "amount": 9.37,
+      "posted": "2017-10-23",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.55,
+    "cost_usd": 0.00048455000000000004,
+    "input_tokens": 1390,
+    "latency_ms": 3028.69,
+    "llm_calls": 1,
+    "llm_reason": "Amount (9.00) and date (2017-10-27) match exactly. Merchant fit is weak: SP *CPIROCKU does not clearly match NSK Trade City.",
+    "output_tokens": 603,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 1.0,
+        "id": "T567",
+        "merchant": 0.286,
+        "total": 0.679
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T341",
+        "merchant": 0.435,
+        "total": 0.546
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T280",
+        "merchant": 0.4,
+        "total": 0.516
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T915",
+        "merchant": 0.348,
+        "total": 0.465
+      },
+      {
+        "amount": 0.15,
+        "date": 0.35,
+        "id": "T601",
+        "merchant": 0.429,
+        "total": 0.345
+      }
+    ],
+    "txn_id": "T567"
+  },
+  "model_reply": "{\"match\": \"T567\", \"confidence\": 55, \"reason\": \"Amount (9.00) and date (2017-10-27) match exactly. Merchant fit is weak: SP *CPIROCKU does not clearly match NSK Trade City.\"}",
+  "receipt_ocr_text": "NSK TRADE CITY-SELAYANG (626470-P)\nWISMA YAP TIEH (TAG)\nLOT 4674 & 4675 SELAYANG BATU 8\nJALAN IPOH 68100 BATU CAVES\nTEL: 03-61207484 FAX: 03-61207487\nGST ID : 000431112192\nTAX INVOICE\nTAX INVOICE NO : 300048 COUNTER :502\nOPERATOR : [CR63-AZUAN]\n27-10-2017 10:51:52 AM\n(RM)\nGS KIWI KNIFE 474 4\" @4.50\n8851130050258 *2 9.00 SR\nQUANTITY : 2 UNITS\nTOTAL SALES (INCL. GST @6%) RM9.00\nROUNDING ADJUSTMENT RM0.00\nNET TOTAL RM9.00\nPAYMENT METHOD CASH\nRECEIVED CASH RM9.00\nCHANGE RM0.00\nGST SUMMARY SALES AMT TAX AMT\n(RM) (RM)\nSR (6%) 8.49 0.51\nZR (0%) 0.00 0.00\nSEBAPANG ADUAN HANYA AKAN DILAYAN\nBERSAMA RESIT DALAM TEMPOH 3 HARI\nTERIMA KASIH DAN SILA DATANG LAGI"
+}

@@ -1,0 +1,150 @@
+{
+  "arm": "rules",
+  "category": "missed_match__amount_tip",
+  "receipt_id": "sroie-test-0039",
+  "seed": 1,
+  "decoy_rate": 0.0,
+  "true_id": "T827",
+  "fields_used_by_rules": {
+    "merchant": "SDN BHD",
+    "date": "2018-02-14",
+    "total": 1.45
+  },
+  "gold_fields": {
+    "merchant": "PASARAYA BORONG PINTAR SDN BHD",
+    "date": "2018-02-14",
+    "total": 1.45
+  },
+  "candidates": [
+    {
+      "id": "T849",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 2.58,
+      "posted": "2018-02-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T426",
+      "descriptor": "PU TIEN KAJANG",
+      "amount": 22.44,
+      "posted": "2018-02-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T604",
+      "descriptor": "TST* KEDAI UBAT AND RU",
+      "amount": 1.53,
+      "posted": "2018-02-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T195",
+      "descriptor": "TANJONGMAS BOOKCENTRE KLA",
+      "amount": 5.12,
+      "posted": "2018-02-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T514",
+      "descriptor": "FY EAGLE ENTERPRI #5501",
+      "amount": 1.2,
+      "posted": "2018-02-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T566",
+      "descriptor": "SQ *EXQUISITEGARDEN",
+      "amount": 1.45,
+      "posted": "2018-02-16",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T506",
+      "descriptor": "EVERGREEN LIGHT CHERAS",
+      "amount": 2.89,
+      "posted": "2018-02-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T424",
+      "descriptor": "AIRASIA.COM",
+      "amount": 2.68,
+      "posted": "2018-02-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T582",
+      "descriptor": "GRAB*PELITASAMUDRAPERT",
+      "amount": 1.25,
+      "posted": "2018-02-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T827",
+      "descriptor": "BORONG PINTAR #7792",
+      "amount": 1.54,
+      "posted": "2018-02-14",
+      "kind": "true",
+      "noise": "tip;lag0;store_number+drop_first"
+    }
+  ],
+  "decision": {
+    "confidence": 0.526,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.16,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 0.92,
+        "date": 1.0,
+        "id": "T827",
+        "merchant": 0.0,
+        "total": 0.534
+      },
+      {
+        "amount": 1.0,
+        "date": 0.92,
+        "id": "T566",
+        "merchant": 0.0,
+        "total": 0.522
+      },
+      {
+        "amount": 0.92,
+        "date": 0.96,
+        "id": "T604",
+        "merchant": 0.0,
+        "total": 0.52
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T506",
+        "merchant": 0.0,
+        "total": 0.35
+      },
+      {
+        "amount": 0.191,
+        "date": 0.35,
+        "id": "T514",
+        "merchant": 0.0,
+        "total": 0.161
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "PASARAYA BORONG PINTAR\nSDN BHD\nBR NO.: (124525-H)\nNO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4,\nMEDAN NIAGA TASIK DAMAI\n016-5498845,\nGST NO.:\n14/02/2018 5:37:44PM\nTAX INVOICE\nTRN: CR0005140\nCOUNTER 4 CASHIER: 2\nQTY UOM UNIT AMT EXC. AMT INC. GST\nPRICE TAX TAX CODE\n100PLUS LIME 325ML\n1 WALK 1.45 1.45 1.45 ZRL\n*TOTAL QTY: 1.00 1.45\nTOTAL INCLUDES GST 0% 1.45\nCUSTOMER'S PAYMENT\nCASH 10.00\nCHANGE 8.55\nGST SUMMARY AMOUNT (RM) TAX (RM)\nZRL = 0% 1.45 0.00\n*GOODS SOLD ARE NOT RETURNABLE\nTHANK YOU FOR SHOPPING AT PASARAYA\nBORONG PINTAR SDN BHD"
+}

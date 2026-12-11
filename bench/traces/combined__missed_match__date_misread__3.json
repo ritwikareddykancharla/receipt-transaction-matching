@@ -1,0 +1,174 @@
+{
+  "arm": "combined",
+  "category": "missed_match__date_misread",
+  "receipt_id": "sroie-test-0024",
+  "seed": 2,
+  "decoy_rate": 0.25,
+  "true_id": "T822",
+  "fields_used_by_rules": {
+    "merchant": "RESTAURANT",
+    "date": "2018-03-03",
+    "total": 269.4
+  },
+  "gold_fields": {
+    "merchant": "GRAND COMPANIONS SDN BHD",
+    "date": "2019-03-03",
+    "total": 269.4
+  },
+  "candidates": [
+    {
+      "id": "T336",
+      "descriptor": "EASTERN STATIONER #2466",
+      "amount": 73.97,
+      "posted": "2019-02-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T812",
+      "descriptor": "AIRASIA.COM",
+      "amount": 73.15,
+      "posted": "2019-02-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T379",
+      "descriptor": "TNG EWALLET RELOAD",
+      "amount": 2228.14,
+      "posted": "2019-03-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T988",
+      "descriptor": "SAMUDRA PERTAMA PUCHONG",
+      "amount": 32.81,
+      "posted": "2019-03-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T859",
+      "descriptor": "AIRASIA.COM",
+      "amount": 397.09,
+      "posted": "2019-03-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T515",
+      "descriptor": "CPI ROCKU CHERAS",
+      "amount": 128.36,
+      "posted": "2019-02-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T790",
+      "descriptor": "TNG EWALLET RELOAD",
+      "amount": 154.58,
+      "posted": "2019-03-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T174",
+      "descriptor": "WESTERN EASTERN STATIO PU",
+      "amount": 269.4,
+      "posted": "2019-03-03",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T822",
+      "descriptor": "GRAND COMPANIONS KLANG",
+      "amount": 269.4,
+      "posted": "2019-03-05",
+      "kind": "true",
+      "noise": "exact;lag2;plain_city"
+    },
+    {
+      "id": "T397",
+      "descriptor": "OLIVE9 PHARMACY CHERAS",
+      "amount": 284.02,
+      "posted": "2019-02-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T158",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 114.8,
+      "posted": "2019-03-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T182",
+      "descriptor": "MR D I Y #5720",
+      "amount": 605.69,
+      "posted": "2019-02-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T429",
+      "descriptor": "GREAT ZONE HOUSEH #4953",
+      "amount": 312.7,
+      "posted": "2019-03-09",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.18,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 0.0,
+        "id": "T174",
+        "merchant": 0.6,
+        "total": 0.47
+      },
+      {
+        "amount": 1.0,
+        "date": 0.0,
+        "id": "T822",
+        "merchant": 0.429,
+        "total": 0.393
+      },
+      {
+        "amount": 0.656,
+        "date": 0.0,
+        "id": "T429",
+        "merchant": 0.533,
+        "total": 0.371
+      },
+      {
+        "amount": 0.698,
+        "date": 0.0,
+        "id": "T397",
+        "merchant": 0.429,
+        "total": 0.333
+      },
+      {
+        "amount": 0.0,
+        "date": 0.0,
+        "id": "T336",
+        "merchant": 0.6,
+        "total": 0.27
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "RESTAURANT\nTONY ROMA'S AEON TEBRAU CITY\nGRAND COMPANIONS SDN BHD(285560-H)\nLOT G112, AEON MALL TEBRAU CITY\nNO 1 JALAN DESA TEBRAU\n81100 JOHOR BAHRU\nTEL: 07-3510749\nWEBSITE: WWW,TONYROMAS.COM.MY\nFACEBOOK: WWW.FACEBOOK.COM/TRMALAYSIA\nGST ID:000436699136\n2 TR1 1014 FAZLIN\nCHK 65991 GUEST3\n03 MAR 18 05:16:55 PM\nTBL43 / 1\n1 NY STRIP 67.67 S\nMEDIUM WELL\nRANCH BEANS\nSLAW\n1 NY STRIP 67.67 S\nMEDIUM\nFR ROASTED VEGE\nBAKED POTATO\nLOADED\n1 NY STRIP 67.67 S\nMEDIUM WELL\nFR ROASTEO VEGE\nFF\n1 ICE LATTE 9.35 S\n1 7UP 9.35 S\n1 PEPSI 9.35 S\nSUBTOTAL 231.06\n10% SRV CHG 23.10\nGST @6% 15.25\nTOTAL 269.40\nRM 10 OFF FOR A MINIMUM OF RM 50 SPENT.\nON YOUR NEXT VISIT TO TONY ROMA'S!!\nGO TO :WWW.TONYCARES,COM\nPLEASE TELL US HON WE ARE DOING\nSTORE # 0217\nSURVEY VALIDATION CODE\nTHIS RECEIPT WITH VALIDATION CODE IS\nVALID 3 MONTHS FROM DATE OF RECEIPT\nONE REDEMPTION PER GROUP, PER VISIT.\nWE RE HIRING - ALL POSITION AVAILABLE\nEXCELLENT PAY BENEFITS & GROWTH\nAPPLY AT RECRUITEMNT@TONYROMAS.COM.MY\nGST @6% INCLUDED IN TOTAL\nGSTSUMMARY AMOUNT(RM) GST(RM)\nS=GST @6%: 254.17 15.25\nZ=GST @0%: 0.00 0.00"
+}

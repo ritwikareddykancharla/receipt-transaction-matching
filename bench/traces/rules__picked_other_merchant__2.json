@@ -1,0 +1,174 @@
+{
+  "arm": "rules",
+  "category": "picked_other_merchant",
+  "receipt_id": "sroie-test-0141",
+  "seed": 3,
+  "decoy_rate": 0.1,
+  "true_id": "T458",
+  "fields_used_by_rules": {
+    "merchant": "PAVILION KUALA LUMPUR,",
+    "date": "2018-01-14",
+    "total": 750.0
+  },
+  "gold_fields": {
+    "merchant": "FLORISM DE ART",
+    "date": "2018-01-14",
+    "total": 750.0
+  },
+  "candidates": [
+    {
+      "id": "T285",
+      "descriptor": "DE ART #1181",
+      "amount": 503.77,
+      "posted": "2018-01-14",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T316",
+      "descriptor": "SHELL PUCHONG",
+      "amount": 448.63,
+      "posted": "2018-01-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T357",
+      "descriptor": "GRAB*GARDENIA BAKERIES",
+      "amount": 1609.68,
+      "posted": "2018-01-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T252",
+      "descriptor": "ROYALTEA SHAH ALAM",
+      "amount": 879.34,
+      "posted": "2018-01-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T405",
+      "descriptor": "RESTORAN WAN SHENG PUCHON",
+      "amount": 121.54,
+      "posted": "2018-01-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T610",
+      "descriptor": "MR D I Y KAJANG",
+      "amount": 2080.57,
+      "posted": "2018-01-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T339",
+      "descriptor": "MOLPAY*ANDPPHARMACY",
+      "amount": 294.89,
+      "posted": "2018-01-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T244",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 703.01,
+      "posted": "2018-01-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T458",
+      "descriptor": "DE ART #1181",
+      "amount": 750.0,
+      "posted": "2018-01-15",
+      "kind": "true",
+      "noise": "exact;lag1;store_number+drop_first"
+    },
+    {
+      "id": "T734",
+      "descriptor": "HUAT HARDWARE ENT #6316",
+      "amount": 391.68,
+      "posted": "2018-01-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T979",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 377.82,
+      "posted": "2018-01-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T711",
+      "descriptor": "SQ *FREEDOM OPTIMUM",
+      "amount": 103.81,
+      "posted": "2018-01-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T535",
+      "descriptor": "EVERGREEN LIGHT PUCHONG",
+      "amount": 896.37,
+      "posted": "2018-01-09",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.7832,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.7,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules",
+    "scores": [
+      {
+        "amount": 0.356,
+        "date": 0.92,
+        "id": "T244",
+        "merchant": 0.867,
+        "total": 0.783
+      },
+      {
+        "amount": 1.0,
+        "date": 0.96,
+        "id": "T458",
+        "merchant": 0.333,
+        "total": 0.686
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T285",
+        "merchant": 0.333,
+        "total": 0.5
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T711",
+        "merchant": 0.316,
+        "total": 0.478
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T979",
+        "merchant": 0.364,
+        "total": 0.472
+      }
+    ],
+    "txn_id": "T244"
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "TAX INVOICE\nFLORISM DE ART (940075-X)\nLOT 2.70.00, LEVEL 2,\nPAVILION KUALA LUMPUR,\n168, JALAN BUKIT BINTANG,\n55100 KUALA LUMPUR, MALAYSIA.\nTEL: 03-2142 3855\nGST REG.: 000397606912\nDOCUMENT NO. : T01005445\nDATE : 14/01/2018 05:03:35 PM\nDEBTOR :\nMEMBER :\nPROMOTER :\nTERMINAL : T01\nCASHIER : ADMIN\nDESC U. PRICE DISC AMOUNT TAX\nQTY RM RM CODE\nOPEN\n1 NO * 750.00 750.00 SR\nSUB TOTAL (EXCLUSIVE GST) : 707.55\nGST 6% : 42.45\nROUNDING ADJ. : 0.00\nROUNDED TOTAL (RM): 750.00\nCREDIT CARD 750.00\nGST SUMMARY AMOUNT(RM) TAX(RM)\nSR @ 6 % 707.55 42.45"
+}

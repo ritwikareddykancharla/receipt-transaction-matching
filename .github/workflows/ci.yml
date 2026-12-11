@@ -1,0 +1,23 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: uv sync --frozen
+      - name: Lint
+        run: uv run ruff check src bench tests scripts doc/make_architecture.py
+      - name: Tests (offline, scripted model, no credentials)
+        run: uv run pytest -q
+      - name: Results files reproduce the README tables
+        run: uv run python -m bench.render_readme --check

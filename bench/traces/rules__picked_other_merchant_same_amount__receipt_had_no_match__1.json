@@ -1,0 +1,142 @@
+{
+  "arm": "rules",
+  "category": "picked_other_merchant_same_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0124",
+  "seed": 2,
+  "decoy_rate": 0.0,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "SEGI CASH & CARRY SDN. BHD.",
+    "date": "2018-01-06",
+    "total": 674.0
+  },
+  "gold_fields": {
+    "merchant": "SEGI CASH & CARRY SDN. BHD.",
+    "date": "2018-01-06",
+    "total": 674.0
+  },
+  "candidates": [
+    {
+      "id": "T665",
+      "descriptor": "SUPER NINETY NINE SHAH AL",
+      "amount": 3656.16,
+      "posted": "2018-01-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T306",
+      "descriptor": "TANJONGMAS BOOKCENTRE CHE",
+      "amount": 1971.17,
+      "posted": "2018-01-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T644",
+      "descriptor": "SP *HUGOTRDG",
+      "amount": 573.51,
+      "posted": "2018-01-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T632",
+      "descriptor": "SOUP AND PORRIDGE SHAH AL",
+      "amount": 674.0,
+      "posted": "2018-01-06",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T742",
+      "descriptor": "GUDANG HASIL RESTAURAN SU",
+      "amount": 291.08,
+      "posted": "2018-01-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T674",
+      "descriptor": "LIGHTROOM GALLERY PUCHONG",
+      "amount": 3805.66,
+      "posted": "2018-01-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T434",
+      "descriptor": "SYARIKAT KAM LAI #2718",
+      "amount": 637.5,
+      "posted": "2018-01-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T158",
+      "descriptor": "UNIFI BILL PAYMENT",
+      "amount": 373.18,
+      "posted": "2018-01-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T329",
+      "descriptor": "S AND Y STNRY KLANG",
+      "amount": 1043.18,
+      "posted": "2018-01-06",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.7955,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.14,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 1.0,
+        "id": "T632",
+        "merchant": 0.545,
+        "total": 0.795
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T329",
+        "merchant": 0.538,
+        "total": 0.592
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T742",
+        "merchant": 0.421,
+        "total": 0.539
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T665",
+        "merchant": 0.5,
+        "total": 0.347
+      },
+      {
+        "amount": 0.369,
+        "date": 0.0,
+        "id": "T434",
+        "merchant": 0.444,
+        "total": 0.274
+      }
+    ],
+    "txn_id": "T632"
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "SEGI CASH & CARRY SDN. BHD.(317041-W)\nPT17920 SEK U9, SHAH ALAM\nGST REG NO : 001951645696\nINVOICE NO : 62513\nDATE : 06 JAN 2018 05:21PM\nCOUNTER : 02\nMIGHTY MARK DISHWASH 11L\n2 X 9.90 19.80 S\nCROWN'S POWER PWD DETERGENT 5KG\n1 X 11.50 (DISC: 1.60) 9.90 S\nUDANG XL\n3.18 X 39.90 126.88 Z\nUDANG XL\n3.15 X 39.90 125.69 Z\nWIN CENDOL (GROSS 1.5KG, NET 1KG)\n2 X 4.51 9.02 S\nIKAN BILIS C TIMBANG\n1.36 X 55.00 74.80 Z\nAJINOMOTO 20X1KG\n1 X 210.00 210.00 S\nSEGI/LEMBU EMAS OIL 17KG+-\n1 X 69.90 69.90 Z\nABC TEPUNG UBI 10X1KG\n1 X 28.00 28.00 Z\nNO OF ITEMS: 11\nSUBTOTAL INCL. GST:RM 673.99\nROUNDING:RM 0.01\nTOTAL INCL. GST:RM 674.00\nVISA XXXXXXXXXXXX7118: 674.00\nCHANGE:RM 0.00\nSAVINGS:RM 1.60\nMISSED POINT TODAY: 659\nSERVED BY KALAVATHI A/P AYAVOO\nGST SUMMARY\nGST CODE AMOUNT(RM) TAX(RM)\nS @6.0% 234.63 14.09\nZ @0.0% 425.27 0.00\nREF NO: 00600666580062513\nGOODS SOLD ARE NOT RETURNABLE. TQ"
+}

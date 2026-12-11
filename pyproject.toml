@@ -1,0 +1,51 @@
+[project]
+name = "receipt-transaction-matching"
+version = "0.1.0"
+description = "Match expense receipts to card transactions: string rules, an LLM alone, and rules plus LLM adjudication, measured on SROIE receipts with generated card feeds and controlled look-alike transactions."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "rapidfuzz>=3.10.0",
+    "boto3>=1.35.0",
+    "numpy>=2.0.0",
+]
+
+[project.optional-dependencies]
+data = [
+    "huggingface_hub>=0.26.0",
+    "pyarrow>=17.0.0",
+    "pillow>=11.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "httpx>=0.28.0",
+    "ruff>=0.8.0",
+    "botocore[crt]>=1.44.20",
+    "huggingface_hub>=0.26.0",
+    "pyarrow>=17.0.0",
+    "pillow>=11.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/receipt_match"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "B008"]

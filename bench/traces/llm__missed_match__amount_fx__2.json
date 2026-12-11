@@ -1,0 +1,170 @@
+{
+  "arm": "llm",
+  "category": "missed_match__amount_fx",
+  "receipt_id": "sroie-test-0058",
+  "seed": 3,
+  "decoy_rate": 0.1,
+  "true_id": "T914",
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "LA STATIONERY SDN BHD",
+    "date": "2018-02-09",
+    "total": 56.8
+  },
+  "candidates": [
+    {
+      "id": "T914",
+      "descriptor": "LA STNRY CHERAS",
+      "amount": 55.82,
+      "posted": "2018-02-10",
+      "kind": "true",
+      "noise": "fx;lag1;abbrev"
+    },
+    {
+      "id": "T689",
+      "descriptor": "RESTORAN WAN SHE KLANG",
+      "amount": 108.43,
+      "posted": "2018-02-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T746",
+      "descriptor": "AMAZON WEB SERVICES",
+      "amount": 8.83,
+      "posted": "2018-02-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T446",
+      "descriptor": "AMAZON WEB SERVICES",
+      "amount": 48.33,
+      "posted": "2018-02-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T525",
+      "descriptor": "KECHARA VEGETARIAN RES PU",
+      "amount": 6.92,
+      "posted": "2018-02-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T664",
+      "descriptor": "UROKO JAPANESE CUISINE SH",
+      "amount": 126.58,
+      "posted": "2018-02-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T318",
+      "descriptor": "IPAY88*KAMPUNG ENTERPR",
+      "amount": 21.62,
+      "posted": "2018-02-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T682",
+      "descriptor": "TESCO EXTRA CHERAS",
+      "amount": 66.79,
+      "posted": "2018-02-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T285",
+      "descriptor": "TANJONGMAS BOOKCENTRE SHA",
+      "amount": 37.76,
+      "posted": "2018-02-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T463",
+      "descriptor": "PETRONAS SS2",
+      "amount": 44.77,
+      "posted": "2018-02-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T680",
+      "descriptor": "TST* TS TOOLS HDWR AND",
+      "amount": 6.23,
+      "posted": "2018-02-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T309",
+      "descriptor": "SP *BECON ENTERPRISE",
+      "amount": 39.49,
+      "posted": "2018-02-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T481",
+      "descriptor": "PETRONAS SS2",
+      "amount": 43.75,
+      "posted": "2018-02-09",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.00062084,
+    "input_tokens": 1594,
+    "latency_ms": 4209.21,
+    "llm_calls": 1,
+    "llm_reason": "LA STNRY CHERAS (T914) fits merchant and date, but 55.82 is 0.98 below the 56.80 total, outside the rounding and tip rules.",
+    "output_tokens": 810,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.82,
+        "date": 0.96,
+        "id": "T914",
+        "merchant": 0.762,
+        "total": 0.843
+      },
+      {
+        "amount": 0.105,
+        "date": 1.0,
+        "id": "T481",
+        "merchant": 0.375,
+        "total": 0.54
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T285",
+        "merchant": 0.421,
+        "total": 0.539
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T318",
+        "merchant": 0.385,
+        "total": 0.509
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T680",
+        "merchant": 0.353,
+        "total": 0.467
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "{\"match\": \"none\", \"confidence\": 60, \"reason\": \"LA STNRY CHERAS (T914) fits merchant and date, but 55.82 is 0.98 below the 56.80 total, outside the rounding and tip rules.\"}",
+  "receipt_ocr_text": "TAX INVOICE\nLA STATIONERY SDN BHD (640899-P)\nNO.8, JALAN 46/26,\nTAMAN SRI RAMPAI.\n53300 KUALA LUMPUR.\nTEL NO. : 03-4023 0088\nGST REG. : 001542721536\nINVOICE NO. : T01-006194\nDATE: 09/02/2018 09:21:19AM\nTERMINAL : T01\nCASHIER : VICKIE\nDESC U. PRICE DISC AMOUNT TAX\nQTY RM RM CODE\nGELPEN REFILL PILOT G2 0.5 BLACK\n5 PCS * 2.86 0.00 14.30 SR\nGELPEN REFILL PILOT G2 0.5 BLUE\n5 PCS * 2.86 0.00 14.30 SR\nGELPEN REFILL PILOT G2 0.5 RED\n2 PCS * 2.86 0.00 5.72 SR\nGLUE - CLEAR GLUE 1000ML\n1 BTL * 7.42 0.00 7.42 SR\nLIQUID PAPER - PAPERMATE NP10 7ML.\n2 PCS * 3.71 0.00 7.42 SR\nPERMANENT MARKER SHARPIE FINE BLACK 30051\n1 PCS * 2.33 0.00 2.33 SR\nBALLPEN PILOT FRIXION 0.5 BLACK\n1 PCS * 5.30 0.00 5.30 SR\nSUB TOTAL(INCLUSIVE GST) : 56.80\nROUNDING ADJUSTMENT : 0.01\nROUNDED TOTAL (RM): 56.80\nCASH 100.00\nCASH CHANGE 43.20\nGST SUMMARY AMOUNT(RM) TAX(RM)\nSR @ 6% 53.58 3.21"
+}

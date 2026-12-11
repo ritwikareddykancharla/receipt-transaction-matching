@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Matching expense receipts to card charges when look-alike charges are present: string rules, an LLM alone, and rules with LLM adjudication, measured on SROIE receipts with Claude Haiku 5.5.">
+  <meta name="theme-color" content="#f2f5fa">
+  <title>Receipt to transaction matching | Ritwika Kancharla</title>
+  <script>try{var t=new URLSearchParams(location.search).get("theme")||localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+<header class="site"><div class="bar">
+  <a class="brand" href="#top"><span class="mark">RTM</span><span class="name">Receipt to transaction matching</span></a>
+  <nav aria-label="Project">
+    <a href="https://github.com/ritwikareddykancharla/receipt-transaction-matching">GitHub</a>
+    <a href="https://github.com/ritwikareddykancharla/receipt-transaction-matching#readme">README</a>
+    <a href="#architecture">Architecture</a>
+    <a href="/docs">API</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch between light and dark theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+</div></header>
+
+<main><article class="demo"><div class="wrap">
+  <header class="post-head">
+    <p class="eyebrow">Benchmark, SROIE receipts, Claude Haiku 5.5 on Bedrock</p>
+    <h1 class="post-title">Matching a receipt to one card charge among look-alikes</h1>
+    <p class="meta"><span>Ritwika Kancharla</span><span>December 2026</span><span><a href="https://github.com/ritwikareddykancharla/receipt-transaction-matching">Source and results files</a></span></p>
+    <nav class="toc" aria-label="Contents"><a class="chip" href="#question">1. Question</a><a class="chip" href="#why">2. Why this problem</a><a class="chip" href="#bench">3. One receipt, three matchers</a><a class="chip" href="#rates">4. Look-alike rate</a><a class="chip" href="#extraction">5. Image or OCR text</a><a class="chip" href="#errors">6. Errors</a><a class="chip" href="#cost">7. Cost and latency</a><a class="chip" href="#architecture">8. Architecture</a><a class="chip" href="#limits">9. Limits</a></nav>
+  </header>
+
+  <div class="post-grid">
+    <aside class="side" aria-label="Contents">
+      <p class="side-k">Contents</p>
+      <ol class="side-list">
+        <li><a href="#question"><span class="sn">1</span>Question</a></li>
+        <li><a href="#why"><span class="sn">2</span>Why this problem</a></li>
+        <li><a href="#bench"><span class="sn">3</span>One receipt, three matchers</a></li>
+        <li><a href="#rates"><span class="sn">4</span>Look-alike rate</a></li>
+        <li><a href="#extraction"><span class="sn">5</span>Image or OCR text</a></li>
+        <li><a href="#errors"><span class="sn">6</span>Errors</a></li>
+        <li><a href="#cost"><span class="sn">7</span>Cost and latency</a></li>
+        <li><a href="#architecture"><span class="sn">8</span>Architecture</a></li>
+        <li><a href="#limits"><span class="sn">9</span>Limits</a></li>
+      </ol>
+    </aside>
+
+    <div class="post-body">
+      <div class="tldr">
+        <p class="tk">Abstract</p>
+        <p>An expense receipt has to be attached to the card charge it paid for. The card feed shows a shortened merchant descriptor, an amount that may include a tip or a currency conversion, and a posting date up to three days late; the same merchant may have other charges the same week. On 345 SROIE test receipts, each with a generated card feed at four rates of look-alike charges and three seeds, I compare a tuned string-and-amount rule matcher, Claude Haiku 5.5 choosing from the whole feed, and a combined matcher in which the rules decide clear cases and the model decides the rest. At the 50% rate the combined matcher reaches <span data-num="matching|arms|combined|0.5|precision|value">…</span> precision and <span data-num="matching|arms|combined|0.5|recall|value">…</span> recall while making no model call for <span data-num="matching|arms|combined|0.5|share_without_llm_call">…</span> of receipts. A separate study asks whether the model should read the receipt image or the OCR text.</p>
+      </div>
+
+      <h2 id="question"><span class="num">01</span>Question</h2>
+      <p>Three things are measured. First, the precision, recall and no-match accuracy of three matchers. Second, how each one changes as more receipts get look-alike charges: 0%, 10%, 25% and 50% of receipts. Third, for the fields matching depends on (merchant, date, total), whether Claude Haiku 5.5 reading the receipt image does better than the same model reading OCR text, or than rules over OCR text.</p>
+      <p>The receipts and their labels are real (SROIE, scanned Malaysian receipts). The card feeds are generated by a seeded script in this repository, because no public dataset pairs receipts with card transactions. Of every receipt's cases, 15% have no matching charge in the feed, so a matcher that always picks something is penalised.</p>
+
+      <h2 id="why"><span class="num">02</span>Why this problem</h2>
+      <blockquote><p>"While string matching by itself was too weak, and an LLM by itself was too unreliable, what if we could combine the best of both worlds?"</p><cite>Kabir Oberai, Ramp, <a href="https://builders.ramp.com/post/apple-intelligence-receipt-matching">Automating Receipt Collection: Apple Intelligence for On-Device Inference</a>, 2026-04-13</cite></blockquote>
+      <blockquote><p>"There are various scenarios where merchant matching is quite difficult, even if a knowledgeable person was doing it by hand."</p><cite>Chami Lamelas and Anton Biryukov, Ramp, <a href="https://builders.ramp.com/post/fixing-merchant-classifications-with-ai">How Ramp Fixes Merchant Matches with AI</a>, 2025-06-16</cite></blockquote>
+      <blockquote><p>"designing agents to execute high-impact processes—such as invoice matching or contract review—with hyper-reliability."</p><cite>Deloitte AI Institute and Google Cloud, <a href="https://www.deloitte.com/content/dam/assets-shared/docs/alliances/google/2026/scaling-agentic-ai-pov.pdf">Scaling agentic AI</a>, pages 4 and 16</cite></blockquote>
+      <p>Ramp's post reports 66% precision and about 18% recall for its first on-device version. Those numbers come from Ramp's users and data and measure something different (suggestions users accepted); they are not comparable with the numbers on this page. The question taken from the post is the design one: whether rules and a model together beat either alone, and where the model is worth calling.</p>
+
+      <h2 id="bench"><span class="num">03</span>One receipt, three matchers</h2>
+      <p>Each example is a recorded decision from the test run, seed 1. Pick a receipt and a look-alike rate. Every charge shows the rule features (A amount, D date, M merchant, each 0 to 1) and which matcher picked it. Receipts that have no look-alikes see the same feed at every rate.</p>
+      <figure class="fig bench" id="bench-fig">
+        <div class="plate">
+          <div class="bench-ctrl">
+            <label class="ctl"><span>Receipt</span><select id="ex-select"></select></label>
+            <div class="ctl"><span>Receipts with look-alikes</span><div class="seg" id="rate-seg" role="group" aria-label="Look-alike rate"></div></div>
+            <label class="toggle"><input type="checkbox" id="truth" checked> Show which charge is real</label>
+          </div>
+          <div class="bench-grid" id="bench" data-needs-data>
+            <figure class="scan">
+              <div class="scan-frame"><img id="scan-img" alt="" width="460" height="900"></div>
+              <figcaption id="scan-cap"></figcaption>
+              <div class="read" id="scan-read"></div>
+            </figure>
+            <div>
+              <div class="ledger-head" id="ledger-meta"></div>
+              <ul class="ledger" id="ledger" aria-live="polite"></ul>
+              <div class="legend"><span><i style="background:var(--arm-rules)"></i>R rules</span><span><i style="background:var(--arm-llm)"></i>L LLM alone</span><span><i style="background:var(--arm-comb)"></i>C combined</span><span id="truth-note"></span></div>
+              <div class="verdicts" id="verdicts"></div>
+            </div>
+          </div>
+        </div>
+      </figure>
+
+      <h2 id="rates"><span class="num">04</span>Look-alike rate</h2>
+      <p>A look-alike is a charge at the same merchant within the same week: either a different amount that is outside any tip, rounding or currency band, or the right amount on a date the receipt could not have posted on. Curves sweep each matcher's confidence; the dot is the operating point it ships with. Axes are zoomed: recall from 0.4, precision from 0.85.</p>
+      <figure class="fig">
+        <div class="plate"><div class="charts" id="pr-charts" data-needs-data></div>
+          <div class="legend"><span><i style="background:var(--arm-rules)"></i>Rules</span><span><i style="background:var(--arm-llm)"></i>LLM alone</span><span><i style="background:var(--arm-comb)"></i>Combined</span></div></div>
+        <figcaption><b>Figure 2.</b>Precision against recall at each look-alike rate, 345 SROIE test receipts x 3 seeds per panel. The model's confidence takes few distinct values, so its curves have few steps.</figcaption>
+      </figure>
+      <div class="tablewrap"><table id="res-table"><thead><tr><th>Rate</th><th>Matcher</th><th class="r">Precision</th><th class="r">Recall</th><th class="r">No-match accuracy</th><th class="r">No model call</th></tr></thead><tbody></tbody></table></div>
+      <p>Intervals are 95% bootstrap intervals over receipts, with the three seeds of a receipt resampled together. Paired differences and the change from 0% to 50% are in the README.</p>
+
+      <h2 id="extraction"><span class="num">05</span>Image or OCR text</h2>
+      <p>The model read each SROIE test receipt three times from the OCR text and three times from the image, with the same instructions. The rules extractor ran once (it is deterministic). Merchant is scored two ways because SROIE's labels often differ from the printed name only in the legal suffix.</p>
+      <figure class="fig">
+        <div class="plate" id="ext-chart" data-needs-data></div>
+        <figcaption><b>Figure 3.</b>Recall per field on 347 SROIE test receipts with 95% intervals, pooled over three repeats for the model arms. The axis starts at 80%.</figcaption>
+      </figure>
+
+      <h2 id="errors"><span class="num">06</span>Errors</h2>
+      <p>Every wrong decision is put in one category, using the generator's record of what each charge was. Counts are over all rates and seeds. Example traces for each category are in <code>bench/traces/</code>.</p>
+      <div class="tablewrap"><table id="err-table"><thead><tr><th>Category</th><th class="r">Rules</th><th class="r">LLM alone</th><th class="r">Combined</th></tr></thead><tbody></tbody></table></div>
+
+      <h2 id="cost"><span class="num">07</span>Cost and latency</h2>
+      <p>At the 50% rate, per receipt, from Bedrock's token counts and the on-demand price for Claude Haiku 5.5. Latency of the rules matcher is local computation only.</p>
+      <div class="tablewrap"><table id="cost-table"><thead><tr><th>Matcher</th><th class="r">Cost per 1,000 receipts</th><th class="r">Per 1,000 correct</th><th class="r">p50</th><th class="r">p95</th></tr></thead><tbody></tbody></table></div>
+
+      <h2 id="architecture"><span class="num">08</span>Architecture</h2>
+      <figure class="fig">
+        <div class="plate"><img class="arch" src="data/architecture.svg" alt="Architecture: receipt OCR text goes to the rules extractor; extracted fields and the card feed go to the feature scorer; a band router accepts, rejects, or sends the top five candidates to the model adjudicator, which returns a charge or none. The model extractor and the extraction study sit beside this path." loading="lazy"></div>
+        <figcaption><b>Figure 4.</b>Combined matcher and the extraction study. Red dashed: the model call fails or its reply cannot be parsed, which counts as no match.</figcaption>
+      </figure>
+
+      <h2 id="limits"><span class="num">09</span>Limits</h2>
+      <ul>
+        <li>The card feeds are generated. Descriptor styles, tip and currency rates and posting lags are choices written in <code>generator.py</code>, not measured from a card network. The rules were tuned on feeds from the same generator (on different receipts), which favours the rules.</li>
+        <li>SROIE is Malaysian receipts in ringgit; CORD is Indonesian receipts and has no merchant or date labels, so only its totals are scored.</li>
+        <li>Claude Haiku 5.5 on Bedrock does not accept a temperature setting, so model outputs vary between runs. Within a seed, a receipt with an unchanged prompt reuses the cached answer across rates.</li>
+      </ul>
+    </div>
+  </div>
+</div></article></main>
+<footer class="foot"><div class="wrap"><span>Receipt to transaction matching. MIT licence.</span><span>Data: SROIE (CC BY 2.0 mirror), CORD v2 (CC BY 4.0).</span></div></footer>
+<script src="app.js"></script>
+</body>
+</html>

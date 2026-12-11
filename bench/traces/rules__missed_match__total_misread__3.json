@@ -1,0 +1,158 @@
+{
+  "arm": "rules",
+  "category": "missed_match__total_misread",
+  "receipt_id": "sroie-test-0252",
+  "seed": 2,
+  "decoy_rate": 0.25,
+  "true_id": "T114",
+  "fields_used_by_rules": {
+    "merchant": "WIN SOON CAFE",
+    "date": "2016-05-08",
+    "total": 100.0
+  },
+  "gold_fields": {
+    "merchant": "PACIFIC ASIAN FOOD DELIGHTS S/B",
+    "date": "2016-05-08",
+    "total": 78.5
+  },
+  "candidates": [
+    {
+      "id": "T815",
+      "descriptor": "FIVE STAR CASH AND CAR CH",
+      "amount": 68.21,
+      "posted": "2016-05-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T586",
+      "descriptor": "AIRASIA.COM",
+      "amount": 18.05,
+      "posted": "2016-05-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T114",
+      "descriptor": "PACIFIC ASIAN FOOD DEL SH",
+      "amount": 78.5,
+      "posted": "2016-05-10",
+      "kind": "true",
+      "noise": "exact;lag2;abbrev"
+    },
+    {
+      "id": "T401",
+      "descriptor": "SENG THO HDWR TRDG PUCHON",
+      "amount": 30.87,
+      "posted": "2016-05-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T957",
+      "descriptor": "GRAB*TEOHENGSTATIONERY",
+      "amount": 182.93,
+      "posted": "2016-05-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T172",
+      "descriptor": "POTTERS GARDEN PETALING J",
+      "amount": 618.71,
+      "posted": "2016-05-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T567",
+      "descriptor": "BECON ENTERPRISE PETALING",
+      "amount": 123.94,
+      "posted": "2016-05-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T183",
+      "descriptor": "WATSONS 1 UTAMA",
+      "amount": 46.89,
+      "posted": "2016-05-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T782",
+      "descriptor": "IPAY88*SECURE PARKING",
+      "amount": 78.5,
+      "posted": "2016-05-09",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T976",
+      "descriptor": "PAYPAL *KEDAIPAPANYEWC",
+      "amount": 295.39,
+      "posted": "2016-05-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T952",
+      "descriptor": "IPAY88*S AND Y STATION",
+      "amount": 217.78,
+      "posted": "2016-05-15",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.5898,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.16,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 0.128,
+        "date": 0.92,
+        "id": "T114",
+        "merchant": 0.538,
+        "total": 0.59
+      },
+      {
+        "amount": 0.128,
+        "date": 0.96,
+        "id": "T782",
+        "merchant": 0.316,
+        "total": 0.504
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T976",
+        "merchant": 0.267,
+        "total": 0.47
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T183",
+        "merchant": 0.476,
+        "total": 0.337
+      },
+      {
+        "amount": 0.624,
+        "date": 0.0,
+        "id": "T567",
+        "merchant": 0.4,
+        "total": 0.305
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "WIN SOON CAFE\nPACIFIC ASIAN FOOD DELIGHTS S/B\n( COMPANY NO : 1164418D )\n( GST NO : 001400385536 )\nNO.35,GROUND FLOOR\nJLN METRO PERDANA BARAT 1\nTAMAN USAHAWAN KEPONG 52100 KL\nTEL : 03-6242 7258\n[ TAX INVOICE ]\nTABLE : 04\nINV NO: WINS09/00010042\nCASHIER: 66\nINV DT: 08/05/2016 12:08:00 PM RM\nQTY ITEM AMOUNT\n1 *021 16.90 SR\nLING FISH HEAD MEEHOON LING FISH HEAD MEEHOON\n1 10.90 SR\nCOMBO SET\n1 502 11.90 SR\nT.YAM FISH PASTE M/HOON\n1 601C 4.90 SR\nWHITE COFFEE-COLD\n1 *029 25.90 SR\nF.PRAWN&LING F.HEAD MHOON\n5 SUB TOTAL 70.50\nSV CHARGE 5% 3.55\nGST S.RATE 6% 4.45\n78.50\nNET TOTAL\nCASH 100.00\n21.50\nCHANGE\nTAX SUMMARY AMOUNT TAX\nSR GST S.RATE 74.05 4.45\nTHANK YOU, PLEASE COME AGAIN"
+}

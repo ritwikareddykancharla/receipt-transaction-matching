@@ -1,0 +1,162 @@
+{
+  "arm": "llm",
+  "category": "missed_match__other",
+  "receipt_id": "sroie-test-0086",
+  "seed": 2,
+  "decoy_rate": 0.1,
+  "true_id": "T326",
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "KAISON FURNISHING SDN BHD",
+    "date": "2018-03-25",
+    "total": 18.7
+  },
+  "candidates": [
+    {
+      "id": "T486",
+      "descriptor": "NSK TRADE CITY SE #1107",
+      "amount": 44.79,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T819",
+      "descriptor": "MEI LET REST PUCHONG",
+      "amount": 22.85,
+      "posted": "2018-03-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T411",
+      "descriptor": "CHOP YEW LIAN KUALA LUMPU",
+      "amount": 11.19,
+      "posted": "2018-03-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T733",
+      "descriptor": "GRAB*DIY",
+      "amount": 9.66,
+      "posted": "2018-04-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T326",
+      "descriptor": "TST* KAISONFURNISHING",
+      "amount": 18.7,
+      "posted": "2018-03-27",
+      "kind": "true",
+      "noise": "exact;lag2;processor"
+    },
+    {
+      "id": "T931",
+      "descriptor": "AIRASIA.COM",
+      "amount": 24.35,
+      "posted": "2018-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T264",
+      "descriptor": "PU TIEN SUBANG JAYA",
+      "amount": 32.8,
+      "posted": "2018-03-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T807",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 20.15,
+      "posted": "2018-03-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T529",
+      "descriptor": "VIVOPAC MKTG PUCHONG",
+      "amount": 2.17,
+      "posted": "2018-03-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T501",
+      "descriptor": "SP *AIKHUATHARDWAREENT",
+      "amount": 28.41,
+      "posted": "2018-03-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T850",
+      "descriptor": "SHOPEE MY",
+      "amount": 34.57,
+      "posted": "2018-03-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T843",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 67.28,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.00038577,
+    "input_tokens": 1407,
+    "latency_ms": 2317.79,
+    "llm_calls": 1,
+    "llm_reason": "Only KAISON charge is T326 (18.70), but it posted 03-27, nine days after the 03-18 receipt, outside the 0-3 day window.",
+    "output_tokens": 420,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 0.92,
+        "id": "T326",
+        "merchant": 1.0,
+        "total": 0.972
+      },
+      {
+        "amount": 0.631,
+        "date": 0.96,
+        "id": "T819",
+        "merchant": 0.444,
+        "total": 0.662
+      },
+      {
+        "amount": 0.689,
+        "date": 0.92,
+        "id": "T807",
+        "merchant": 0.37,
+        "total": 0.626
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T411",
+        "merchant": 0.286,
+        "total": 0.465
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T931",
+        "merchant": 0.5,
+        "total": 0.347
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "{\"match\": \"none\", \"confidence\": 70, \"reason\": \"Only KAISON charge is T326 (18.70), but it posted 03-27, nine days after the 03-18 receipt, outside the 0-3 day window.\"}",
+  "receipt_ocr_text": "3-1708032\nKAISON FURNISHING SDN BHD\nLOT NO. L3-012, LEVEL 3,\nMYTOWN SHOPPING CENTRE,\nNO. 6, JALAN COCHRANE,\nSEKSYEN 90\n55100 KUALA LUMPUR.\nCO. REG NO. (761834-D)\nGST REG NO. 001813975040\nTEL: 03 - 92017701\nSLIP 0000MTW-P2000086706\nSTAFF: 1710 ATHIRAH TRANS: 1502102697\nDATE: 25-03-18 18:34\nDESCRIPTION AMOUNT(RM)\nITEM NO.: 30000545\nPLASTIC TRAY-GLOSS R PCS 8.90 SR\nITEM NO.: 30001916\nKEYCHAIN - SCARF STA PCS 5.90 SR\nITEM NO.: 30001918\nKEYCHAIN - KNIT SCAR PCS 3.90 SR\nTOTAL RM 18.70\nCAHS (MYR) -20.00\nCHANGE 1.30\nGST% AMT(RM) GST(RM) TOTAL(RM)\nSR 6 17.64 1.06 18.70\nGOODS SOLD ARE NON-CASH REFUNDABLE.\nEXCHANGE OF GOODS WITHIN 14 DAYS\nACCOMPANIED BY ORIGINAL RECEIPT."
+}

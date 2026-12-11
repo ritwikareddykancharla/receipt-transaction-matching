@@ -1,0 +1,47 @@
+{
+  "source": "rth/sroie-2019-v2@ede4bd3cd7e687bd5580d0e3f52cda1b4e9bac1c",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "decoy_rates": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "no_match_rate": 0.15,
+  "splits": {
+    "dev": {
+      "sroie_split": "train",
+      "receipts_total": 626,
+      "receipts_used": 624,
+      "excluded_missing_label": [
+        "sroie-train-0033",
+        "sroie-train-0347"
+      ],
+      "cases": 7488,
+      "no_match_cases": 1064,
+      "candidates_mean": 12.6,
+      "candidates_max": 19,
+      "file": "feeds-dev.jsonl.gz",
+      "sha256": "e3c5c53dd9fe0759f567fab2a7a5941952816e755b527975802747c2f2c1b196"
+    },
+    "test": {
+      "sroie_split": "test",
+      "receipts_total": 347,
+      "receipts_used": 345,
+      "excluded_missing_label": [
+        "sroie-test-0200",
+        "sroie-test-0203"
+      ],
+      "cases": 4140,
+      "no_match_cases": 604,
+      "candidates_mean": 12.48,
+      "candidates_max": 19,
+      "file": "feeds-test.jsonl.gz",
+      "sha256": "b8874d5c6b24efe31ca687dc8a7b852a62d9b102450e250fd46a53c652878056"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "arm": "rules",
+  "category": "picked_other_merchant_same_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0166",
+  "seed": 3,
+  "decoy_rate": 0.25,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "AMANO MALAYSIA SDN BHD",
+    "date": "2017-04-30",
+    "total": 3.0
+  },
+  "gold_fields": {
+    "merchant": "AMANO MALAYSIA SDN BHD",
+    "date": "2017-04-30",
+    "total": 3.0
+  },
+  "candidates": [
+    {
+      "id": "T795",
+      "descriptor": "HON HWA HDWR TRDG CHERAS",
+      "amount": 7.1,
+      "posted": "2017-05-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T697",
+      "descriptor": "118 MJ MOOKATA HOUSE KAJA",
+      "amount": 3.91,
+      "posted": "2017-05-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T271",
+      "descriptor": "PAYPAL *CHOPYEWLIAN",
+      "amount": 3.62,
+      "posted": "2017-04-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T535",
+      "descriptor": "MONSIEUR KLANG",
+      "amount": 2.05,
+      "posted": "2017-04-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T840",
+      "descriptor": "WESTERN EASTERN STNRY KUA",
+      "amount": 1.0,
+      "posted": "2017-04-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T422",
+      "descriptor": "YIN MA PETALING JAYA",
+      "amount": 3.0,
+      "posted": "2017-04-30",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T134",
+      "descriptor": "JAYA ENT PETALING JAYA",
+      "amount": 1.22,
+      "posted": "2017-04-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T633",
+      "descriptor": "YHM AEON TEBRAU CITY KLAN",
+      "amount": 4.09,
+      "posted": "2017-04-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T244",
+      "descriptor": "SQ *PETRON BKT LANJAN",
+      "amount": 4.98,
+      "posted": "2017-05-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T988",
+      "descriptor": "SIN LIANHAP #9180",
+      "amount": 5.08,
+      "posted": "2017-04-30",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.775,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.2,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 1.0,
+        "id": "T422",
+        "merchant": 0.5,
+        "total": 0.775
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T633",
+        "merchant": 0.6,
+        "total": 0.62
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T988",
+        "merchant": 0.4,
+        "total": 0.53
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T840",
+        "merchant": 0.333,
+        "total": 0.5
+      },
+      {
+        "amount": 0.637,
+        "date": 0.25,
+        "id": "T271",
+        "merchant": 0.571,
+        "total": 0.472
+      }
+    ],
+    "txn_id": "T422"
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "AMANO MALAYSIA SDN BHD (682288-V)\n12 JALAN PENGACARA U1/48\nTEMASYA INDUSTRIAL PARK\n40150 SHAH ALAM SELANGOR\nTEL: 03-55695002/5003\n(GST ID: 001137704960)\nTAX INVOICE\nP/S #02 A INV-NO.0002300417000148\nT/D #11 TICKET NO 029886\nENTRY TIME 30/04/2017 (SUN) 20:35\nPAID TIME 30/04/2017 (SUN) 23:59\nPARKING TIME 3:24\nTYPE RATE A RM3.00\nPOSTED\nPARKING FEE RM2.83\nGST(INCLUDED) 6.00 % RM0.17\nTOTAL RM3.00\nPAID RM3.00\nCHANGE RM0.00\nTHANK YOU\nINCLUSIVE 6% GST"
+}

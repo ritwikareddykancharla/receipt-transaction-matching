@@ -1,0 +1,190 @@
+{
+  "arm": "rules",
+  "category": "picked_lookalike_wrong_amount",
+  "receipt_id": "sroie-test-0313",
+  "seed": 1,
+  "decoy_rate": 0.5,
+  "true_id": "T626",
+  "fields_used_by_rules": {
+    "merchant": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "date": "2018-06-07",
+    "total": 8.2
+  },
+  "gold_fields": {
+    "merchant": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "date": "2018-06-07",
+    "total": 8.2
+  },
+  "candidates": [
+    {
+      "id": "T626",
+      "descriptor": "UNIHAKKA INTL KLANG",
+      "amount": 8.28,
+      "posted": "2018-06-09",
+      "kind": "true",
+      "noise": "fx;lag2;abbrev"
+    },
+    {
+      "id": "T355",
+      "descriptor": "UNIHAKKA INTL KLANG",
+      "amount": 8.28,
+      "posted": "2018-06-04",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T548",
+      "descriptor": "LAZADA MY",
+      "amount": 1.95,
+      "posted": "2018-06-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T915",
+      "descriptor": "HENG KEE DELIGHTS BAK SUB",
+      "amount": 8.2,
+      "posted": "2018-06-08",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T798",
+      "descriptor": "UNIHAKKA INTERNAT #9124",
+      "amount": 8.97,
+      "posted": "2018-06-09",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T510",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 4.86,
+      "posted": "2018-06-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T727",
+      "descriptor": "AIRASIA.COM",
+      "amount": 21.09,
+      "posted": "2018-06-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T310",
+      "descriptor": "YHM AEON TEBRAU C #5978",
+      "amount": 1.07,
+      "posted": "2018-06-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T886",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 8.96,
+      "posted": "2018-06-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T640",
+      "descriptor": "SHELL PUCHONG",
+      "amount": 4.59,
+      "posted": "2018-06-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T614",
+      "descriptor": "SUPER SEVEN CASH AND C CH",
+      "amount": 4.13,
+      "posted": "2018-06-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T243",
+      "descriptor": "MY MYDIN PUCHONG",
+      "amount": 2.34,
+      "posted": "2018-06-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T543",
+      "descriptor": "AIRASIA.COM",
+      "amount": 3.69,
+      "posted": "2018-06-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T976",
+      "descriptor": "HENG KEE DELIGHTS #126",
+      "amount": 8.64,
+      "posted": "2018-06-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T128",
+      "descriptor": "GRAB*PETRON BKT LANJAN",
+      "amount": 26.42,
+      "posted": "2018-06-13",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.9085,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.2,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules",
+    "scores": [
+      {
+        "amount": 0.682,
+        "date": 0.92,
+        "id": "T798",
+        "merchant": 1.0,
+        "total": 0.908
+      },
+      {
+        "amount": 0.92,
+        "date": 0.92,
+        "id": "T626",
+        "merchant": 0.774,
+        "total": 0.854
+      },
+      {
+        "amount": 1.0,
+        "date": 0.96,
+        "id": "T915",
+        "merchant": 0.294,
+        "total": 0.668
+      },
+      {
+        "amount": 0.699,
+        "date": 0.92,
+        "id": "T976",
+        "merchant": 0.345,
+        "total": 0.617
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T543",
+        "merchant": 0.455,
+        "total": 0.541
+      }
+    ],
+    "txn_id": "T798"
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "UNIHAKKA INTERNATIONAL SDN BHD\n07 JUN 2018 18:23\n(867388-U)\n12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN\nTAMPOI,81200 JOHOR BAHRU,JOHOR\nTAX INVOICE\nINVOICE # : OR18060702170298\nTOTAL\nITEM QTY\nSR I00100000035- 1 MEAT + 3 VEGE\nRM6.69\nRM6.69 1\nSR I00100000170- IMPORTED VEGGIES\nRM1.50 1 RM1.50\nTOTAL AMOUNT: RM8.19\nGST @0%: RM0.00\nROUNDING: RM0.01\nNETT TOTAL: RM8.20\nAMOUNT\nPAYMENT MODE\nRM8.20\nCASH\nRM0.00\nCHANGE\nAMOUNT(RM) TAX(RM)\nGST SUMMARY\n8.19 0.00\nSR = GST @0%\nGST REG #000656195584\nBAR WANG RICE@PERMAS JAYA\nTHANK YOU & COME AGAIN!\nLIKE AND FOLLOW US ON FACEBOOK!\nFACEBOOK.COM/BARWANGRICE"
+}

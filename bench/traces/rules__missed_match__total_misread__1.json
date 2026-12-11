@@ -1,0 +1,190 @@
+{
+  "arm": "rules",
+  "category": "missed_match__total_misread",
+  "receipt_id": "sroie-test-0011",
+  "seed": 1,
+  "decoy_rate": 0.0,
+  "true_id": "T210",
+  "fields_used_by_rules": {
+    "merchant": "CORPORATION S/B",
+    "date": "2018-03-23",
+    "total": 23.03
+  },
+  "gold_fields": {
+    "merchant": "SECURE PARKING CORPORATION S/B",
+    "date": "2018-03-23",
+    "total": 1.0
+  },
+  "candidates": [
+    {
+      "id": "T878",
+      "descriptor": "TANJONGMAS BOOKCENTRE SUB",
+      "amount": 1.19,
+      "posted": "2018-03-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T577",
+      "descriptor": "WAN SHE #2749",
+      "amount": 1.0,
+      "posted": "2018-03-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T388",
+      "descriptor": "GRAND COMPANIONS KLANG",
+      "amount": 4.88,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T972",
+      "descriptor": "THONG RECIPE KAJANG",
+      "amount": 46.75,
+      "posted": "2018-03-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T371",
+      "descriptor": "SHOPEE MY",
+      "amount": 2.76,
+      "posted": "2018-03-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T342",
+      "descriptor": "MOLPAY*GARDENIA BAKERI",
+      "amount": 2.7,
+      "posted": "2018-03-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T839",
+      "descriptor": "FIVE STAR CASH AND CAR SU",
+      "amount": 7.96,
+      "posted": "2018-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T592",
+      "descriptor": "POWER HARDWARE TR #9036",
+      "amount": 1.0,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T182",
+      "descriptor": "UNIHAKKA INTERNATIONAL CH",
+      "amount": 7.7,
+      "posted": "2018-03-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T681",
+      "descriptor": "BHPETROL PERMAS JAYA 2 CH",
+      "amount": 5.33,
+      "posted": "2018-03-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T832",
+      "descriptor": "URBAN IDEA KAJANG",
+      "amount": 10.82,
+      "posted": "2018-03-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T916",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 2.46,
+      "posted": "2018-03-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T648",
+      "descriptor": "TST* KEDAI PAPAN YEW C",
+      "amount": 5.55,
+      "posted": "2018-03-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T210",
+      "descriptor": "SECURE PARKING CORP KAJAN",
+      "amount": 1.0,
+      "posted": "2018-03-23",
+      "kind": "true",
+      "noise": "exact;lag0;abbrev"
+    },
+    {
+      "id": "T863",
+      "descriptor": "TESCO EXTRA CHERAS",
+      "amount": 2.24,
+      "posted": "2018-03-23",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.6071,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.33,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T210",
+        "merchant": 0.571,
+        "total": 0.607
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T863",
+        "merchant": 0.414,
+        "total": 0.536
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T916",
+        "merchant": 0.5,
+        "total": 0.533
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T648",
+        "merchant": 0.3,
+        "total": 0.443
+      },
+      {
+        "amount": 0.0,
+        "date": 0.0,
+        "id": "T388",
+        "merchant": 0.636,
+        "total": 0.286
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "3180301\nSECURE PARKING\nCORPORATION S/B\nRIVERWALK VILLAGE\nBATU 3, JALAN IPOH\n51200 KL.\nGSTNO.000296652800\nTEL NO: 1300881698\nRECEIPT C13\nRECEIPT NUMBER:\nK0131800235697\nENTRY TIME :\n23.03.18 14:59\nEXIT TIME:\n23.03.18 15:27\nPARK-DUR.: D:HH:MM\n0:00:28\nKIND OF PAYMENT:\nCASH\nPARKING FEE RM\n0.94\nADD GST RM\n0.06\n*AMT RM\n1.00\n*RATE INCL. 6% GST\nTHANK YOU FOR YOUR\nVISIT"
+}

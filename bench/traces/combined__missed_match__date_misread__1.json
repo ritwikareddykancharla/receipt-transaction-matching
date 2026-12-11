@@ -1,0 +1,158 @@
+{
+  "arm": "combined",
+  "category": "missed_match__date_misread",
+  "receipt_id": "sroie-test-0024",
+  "seed": 1,
+  "decoy_rate": 0.0,
+  "true_id": "T819",
+  "fields_used_by_rules": {
+    "merchant": "RESTAURANT",
+    "date": "2018-03-03",
+    "total": 269.4
+  },
+  "gold_fields": {
+    "merchant": "GRAND COMPANIONS SDN BHD",
+    "date": "2019-03-03",
+    "total": 269.4
+  },
+  "candidates": [
+    {
+      "id": "T382",
+      "descriptor": "THE TOAST F AND B CHERAS",
+      "amount": 248.72,
+      "posted": "2019-03-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T801",
+      "descriptor": "OLIVE9 PHARMACY PETALING",
+      "amount": 208.87,
+      "posted": "2019-02-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T798",
+      "descriptor": "TNG EWALLET RELOAD",
+      "amount": 172.19,
+      "posted": "2019-03-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T819",
+      "descriptor": "GRAND COMPANIONS #4423",
+      "amount": 271.95,
+      "posted": "2019-03-05",
+      "kind": "true",
+      "noise": "fx;lag2;store_number"
+    },
+    {
+      "id": "T498",
+      "descriptor": "PETRONAS SS2",
+      "amount": 329.02,
+      "posted": "2019-03-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T965",
+      "descriptor": "CHA FOR TEA #8409",
+      "amount": 78.42,
+      "posted": "2019-03-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T848",
+      "descriptor": "S AND Y STATIONERY CHERAS",
+      "amount": 96.41,
+      "posted": "2019-03-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T609",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 457.37,
+      "posted": "2019-03-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T519",
+      "descriptor": "OJC MKTG PUCHONG",
+      "amount": 244.03,
+      "posted": "2019-03-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T874",
+      "descriptor": "SECURE PARKING CORP PUCHO",
+      "amount": 540.31,
+      "posted": "2019-02-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T659",
+      "descriptor": "99 SPEED MART SUBANG JAYA",
+      "amount": 153.01,
+      "posted": "2019-03-04",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.18,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 0.82,
+        "date": 0.0,
+        "id": "T819",
+        "merchant": 0.429,
+        "total": 0.357
+      },
+      {
+        "amount": 0.631,
+        "date": 0.0,
+        "id": "T498",
+        "merchant": 0.5,
+        "total": 0.351
+      },
+      {
+        "amount": 0.335,
+        "date": 0.0,
+        "id": "T382",
+        "merchant": 0.429,
+        "total": 0.26
+      },
+      {
+        "amount": 0.113,
+        "date": 0.0,
+        "id": "T801",
+        "merchant": 0.471,
+        "total": 0.234
+      },
+      {
+        "amount": 0.0,
+        "date": 0.0,
+        "id": "T659",
+        "merchant": 0.5,
+        "total": 0.225
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "RESTAURANT\nTONY ROMA'S AEON TEBRAU CITY\nGRAND COMPANIONS SDN BHD(285560-H)\nLOT G112, AEON MALL TEBRAU CITY\nNO 1 JALAN DESA TEBRAU\n81100 JOHOR BAHRU\nTEL: 07-3510749\nWEBSITE: WWW,TONYROMAS.COM.MY\nFACEBOOK: WWW.FACEBOOK.COM/TRMALAYSIA\nGST ID:000436699136\n2 TR1 1014 FAZLIN\nCHK 65991 GUEST3\n03 MAR 18 05:16:55 PM\nTBL43 / 1\n1 NY STRIP 67.67 S\nMEDIUM WELL\nRANCH BEANS\nSLAW\n1 NY STRIP 67.67 S\nMEDIUM\nFR ROASTED VEGE\nBAKED POTATO\nLOADED\n1 NY STRIP 67.67 S\nMEDIUM WELL\nFR ROASTEO VEGE\nFF\n1 ICE LATTE 9.35 S\n1 7UP 9.35 S\n1 PEPSI 9.35 S\nSUBTOTAL 231.06\n10% SRV CHG 23.10\nGST @6% 15.25\nTOTAL 269.40\nRM 10 OFF FOR A MINIMUM OF RM 50 SPENT.\nON YOUR NEXT VISIT TO TONY ROMA'S!!\nGO TO :WWW.TONYCARES,COM\nPLEASE TELL US HON WE ARE DOING\nSTORE # 0217\nSURVEY VALIDATION CODE\nTHIS RECEIPT WITH VALIDATION CODE IS\nVALID 3 MONTHS FROM DATE OF RECEIPT\nONE REDEMPTION PER GROUP, PER VISIT.\nWE RE HIRING - ALL POSITION AVAILABLE\nEXCELLENT PAY BENEFITS & GROWTH\nAPPLY AT RECRUITEMNT@TONYROMAS.COM.MY\nGST @6% INCLUDED IN TOTAL\nGSTSUMMARY AMOUNT(RM) GST(RM)\nS=GST @6%: 254.17 15.25\nZ=GST @0%: 0.00 0.00"
+}

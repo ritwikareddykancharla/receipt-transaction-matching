@@ -1,0 +1,190 @@
+{
+  "arm": "combined",
+  "category": "missed_match__total_misread",
+  "receipt_id": "sroie-test-0275",
+  "seed": 1,
+  "decoy_rate": 0.1,
+  "true_id": "T624",
+  "fields_used_by_rules": {
+    "merchant": "MR. D.I.Y. (M) SDN BHD",
+    "date": "2018-04-21",
+    "total": 100.0
+  },
+  "gold_fields": {
+    "merchant": "MR. D.I.Y. (M) SDN BHD",
+    "date": "2018-04-21",
+    "total": 48.9
+  },
+  "candidates": [
+    {
+      "id": "T645",
+      "descriptor": "KAISON FURNISHING SHAH AL",
+      "amount": 33.19,
+      "posted": "2018-04-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T624",
+      "descriptor": "MR D I Y #4607",
+      "amount": 48.67,
+      "posted": "2018-04-23",
+      "kind": "true",
+      "noise": "fx;lag2;store_number"
+    },
+    {
+      "id": "T834",
+      "descriptor": "SUPER TERMINAL SUBANG JAY",
+      "amount": 32.12,
+      "posted": "2018-04-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T195",
+      "descriptor": "OLIVE9 PHARMACY #5315",
+      "amount": 12.23,
+      "posted": "2018-04-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T872",
+      "descriptor": "MOLPAY*STARGROCER",
+      "amount": 193.17,
+      "posted": "2018-04-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T987",
+      "descriptor": "SP *THONG RECIPE",
+      "amount": 29.54,
+      "posted": "2018-04-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T454",
+      "descriptor": "FREEDOM OPTIMUM PUCHONG",
+      "amount": 6.07,
+      "posted": "2018-04-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T274",
+      "descriptor": "BUY SELL TRADE #7375",
+      "amount": 23.05,
+      "posted": "2018-04-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T602",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 44.32,
+      "posted": "2018-04-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T344",
+      "descriptor": "TESCO EXTRA CHERAS",
+      "amount": 11.12,
+      "posted": "2018-04-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T906",
+      "descriptor": "PETRONAS SS2",
+      "amount": 25.38,
+      "posted": "2018-04-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T705",
+      "descriptor": "AMAZON WEB SERVICES",
+      "amount": 15.4,
+      "posted": "2018-04-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T989",
+      "descriptor": "GRAB*KOREAN DINE",
+      "amount": 26.73,
+      "posted": "2018-04-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T726",
+      "descriptor": "TST* MAXINCOMERESOURCE",
+      "amount": 62.47,
+      "posted": "2018-04-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T980",
+      "descriptor": "WATSONS 1 UTAMA",
+      "amount": 47.58,
+      "posted": "2018-04-15",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.00053746,
+    "input_tokens": 1376,
+    "latency_ms": 3641.76,
+    "llm_calls": 1,
+    "llm_reason": "Receipt total is RM 48.90, not 100.00 (cash tendered). MR D I Y charge 48.67 is off by 0.23, which tips, rounding and FX rules cannot explain.",
+    "output_tokens": 702,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T624",
+        "merchant": 1.0,
+        "total": 0.772
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T705",
+        "merchant": 0.296,
+        "total": 0.483
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T834",
+        "merchant": 0.375,
+        "total": 0.477
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T344",
+        "merchant": 0.25,
+        "total": 0.462
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T987",
+        "merchant": 0.286,
+        "total": 0.451
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "{\"match\": \"none\", \"confidence\": 70, \"reason\": \"Receipt total is RM 48.90, not 100.00 (cash tendered). MR D I Y charge 48.67 is off by 0.23, which tips, rounding and FX rules cannot explain.\"}",
+  "receipt_ocr_text": "MR. D.I.Y. (M) SDN BHD\n(CO.REG :860671-D)\nLOT 1851-A & 1851-B, JALAN KPB 6,\nKAWASAN PERINDUSTRIAN BALAKONG,\n43300 SERI KEMBANGAN, SELANGOR\n(GST ID NO :000306020352)\n(IOI PUCHONG)\n-TAX INVOICE-\nQUEEN BEDSHEET SET 190*152+25*VS *S\nJH51/3-63 - 10 1 X 43.00 43.00\n9034110 -8.00\nPERIOD OFFER -19%\n*** 35.00 NETT\n*S\nCYLINDER LOCK AGASS-587AB\nLG12 - 24 1 X 13.90 QTY(S) : 2 13.90\n9073910\nITEM(S) : 2\nRM 48.90\nTOTAL INCL. GST@6%\nRM 100.00\nCASH RM 51.10\nCHANGE\nGST @6% INCLUDED IN TOTAL RM 2.77\n21-04-18 20:29 SH01 ZJ86 T1 R000118476\nOPERATOR TRAINEE CASHIER\nEXCHANGE ARE ALLOWED WITHIN\n7 DAY WITH RECEIPT.\nSTRICTLY NO CASH REFUND."
+}

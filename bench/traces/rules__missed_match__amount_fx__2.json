@@ -1,0 +1,150 @@
+{
+  "arm": "rules",
+  "category": "missed_match__amount_fx",
+  "receipt_id": "sroie-test-0344",
+  "seed": 3,
+  "decoy_rate": 0.1,
+  "true_id": "T341",
+  "fields_used_by_rules": {
+    "merchant": "SDN BHD",
+    "date": "2018-03-14",
+    "total": 0.9
+  },
+  "gold_fields": {
+    "merchant": "PASARAYA BORONG PINTAR SDN BHD",
+    "date": "2018-03-14",
+    "total": 0.9
+  },
+  "candidates": [
+    {
+      "id": "T355",
+      "descriptor": "STARBUCKS KLCC",
+      "amount": 2.75,
+      "posted": "2018-03-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T914",
+      "descriptor": "SP *CONTENTO",
+      "amount": 5.67,
+      "posted": "2018-03-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T352",
+      "descriptor": "URBAN IDEA PUCHONG",
+      "amount": 3.52,
+      "posted": "2018-03-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T402",
+      "descriptor": "PETRONAS SS2",
+      "amount": 13.11,
+      "posted": "2018-03-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T987",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 4.69,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T773",
+      "descriptor": "MEI LET REST KAJANG",
+      "amount": 8.36,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T948",
+      "descriptor": "STARBUCKS KLCC",
+      "amount": 1.04,
+      "posted": "2018-03-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T341",
+      "descriptor": "PASARAYA BORONG P #6907",
+      "amount": 0.92,
+      "posted": "2018-03-17",
+      "kind": "true",
+      "noise": "fx;lag3;store_number"
+    },
+    {
+      "id": "T548",
+      "descriptor": "PETRONAS SS2",
+      "amount": 7.89,
+      "posted": "2018-03-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T500",
+      "descriptor": "OLD TOWN KOPITAM SND PUCH",
+      "amount": 3.5,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.492,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.08,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 0.92,
+        "date": 0.88,
+        "id": "T341",
+        "merchant": 0.0,
+        "total": 0.492
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T548",
+        "merchant": 0.0,
+        "total": 0.336
+      },
+      {
+        "amount": 0.658,
+        "date": 0.0,
+        "id": "T948",
+        "merchant": 0.0,
+        "total": 0.132
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T355",
+        "merchant": 0.0,
+        "total": 0.122
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T500",
+        "merchant": 0.0,
+        "total": 0.122
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "PASARAYA BORONG PINTAR\nSDN BHD\nBR NO.: (124525-H)\nNO 19-G& 19-1&19-2 JALAN TASIK UTAMA 4,\nMEDAN NIAGA TASIK DAMAI\n016-5498845,\nGST NO.:\n14/03/2018 4:06:34PM\nTAX INVOICE\nTRN: CR0008955\nCOUNTER 3 CASHIER: 1\nQTY UOM UNIT AMT EXC. AMT INC. GST\nPRICE TAX TAX CODE\nGB CR-CORN\n1 WALK 0.90 0.90 0.90 ZRL\n*TOTAL QTY: 1.00 0.90\nTOTAL INCLUDES GST 0% 0.90\nCUSTOMER'S PAYMENT\nCASH 5.00\nCHANGE 4.10\nGST SUMMARY AMOUNT (RM) TAX (RM)\nZRL = 0 % 0.90 0.00\n*GOODS SOLD ARE NOT RETURNABLE\nTHANK YOU FOR SHOPPING AT PASARAYA\nBORONG PINTAR SDN BHD"
+}

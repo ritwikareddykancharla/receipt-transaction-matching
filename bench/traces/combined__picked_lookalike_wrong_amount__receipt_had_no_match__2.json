@@ -1,0 +1,190 @@
+{
+  "arm": "combined",
+  "category": "picked_lookalike_wrong_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0104",
+  "seed": 2,
+  "decoy_rate": 0.25,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "KEDAI PAPAN YEW CHUAN",
+    "date": "2018-04-02",
+    "total": 270.3
+  },
+  "gold_fields": {
+    "merchant": "KEDAI PAPAN YEW CHUAN",
+    "date": "2018-04-02",
+    "total": 270.3
+  },
+  "candidates": [
+    {
+      "id": "T108",
+      "descriptor": "RESTORAN WAN SHE KLANG",
+      "amount": 522.51,
+      "posted": "2018-04-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T184",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 400.9,
+      "posted": "2018-04-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T798",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 491.51,
+      "posted": "2018-03-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T471",
+      "descriptor": "UNIFI BILL PAYMENT",
+      "amount": 623.81,
+      "posted": "2018-04-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T359",
+      "descriptor": "FLORISM DE ART CHERAS",
+      "amount": 258.89,
+      "posted": "2018-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T178",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 577.9,
+      "posted": "2018-03-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T693",
+      "descriptor": "WAN SHE #7664",
+      "amount": 58.16,
+      "posted": "2018-04-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T236",
+      "descriptor": "FY EAGLE ENTERPRI #3777",
+      "amount": 490.36,
+      "posted": "2018-03-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T491",
+      "descriptor": "IMAGE PRINTEC #6316",
+      "amount": 203.97,
+      "posted": "2018-04-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T633",
+      "descriptor": "SAYANG YOU STATION KAJANG",
+      "amount": 99.23,
+      "posted": "2018-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T812",
+      "descriptor": "KEDAI PAPAN YEW CHUAN PUC",
+      "amount": 316.88,
+      "posted": "2018-04-04",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T728",
+      "descriptor": "KEDAI PAPAN YEW C #475",
+      "amount": 270.3,
+      "posted": "2018-04-08",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T522",
+      "descriptor": "CPI ROCKU KLANG",
+      "amount": 270.3,
+      "posted": "2018-04-05",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T433",
+      "descriptor": "GRAB*AA PHARMACY",
+      "amount": 330.26,
+      "posted": "2018-04-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T435",
+      "descriptor": "VEGETARIAN REST PETALING",
+      "amount": 716.68,
+      "posted": "2018-04-08",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.62,
+    "cost_usd": 0.00064042,
+    "input_tokens": 1507,
+    "latency_ms": 4395.77,
+    "llm_calls": 1,
+    "llm_reason": "Same merchant, posted 2 days after receipt date 02/04/2018; 316.88 is within a plausible tip of the 270.30 total. T728 posts 6 days later.",
+    "output_tokens": 863,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.651,
+        "date": 0.92,
+        "id": "T812",
+        "merchant": 1.0,
+        "total": 0.902
+      },
+      {
+        "amount": 1.0,
+        "date": 0.35,
+        "id": "T728",
+        "merchant": 1.0,
+        "total": 0.772
+      },
+      {
+        "amount": 1.0,
+        "date": 0.88,
+        "id": "T522",
+        "merchant": 0.476,
+        "total": 0.722
+      },
+      {
+        "amount": 0.387,
+        "date": 0.92,
+        "id": "T359",
+        "merchant": 0.424,
+        "total": 0.59
+      },
+      {
+        "amount": 0.631,
+        "date": 0.25,
+        "id": "T433",
+        "merchant": 0.545,
+        "total": 0.459
+      }
+    ],
+    "txn_id": "T812"
+  },
+  "model_reply": "{\"match\": \"T812\", \"confidence\": 62, \"reason\": \"Same merchant, posted 2 days after receipt date 02/04/2018; 316.88 is within a plausible tip of the 270.30 total. T728 posts 6 days later.\"}",
+  "receipt_ocr_text": "R\nKEDAI PAPAN YEW CHUAN\n(0005583085-K)\nLOT 276 JALAN BANTING\n43800 DENGKIL, SELANGOR.\nTEL : 03-87686092 FAX : 03-87686092\nGST ID : 000781500416\nTAX INVOICE\nBILL TO :\nSUCI ALAM JAYA TRANSPORT\nNO 1 JALAN AMAN 2\nTAMAN DESA 43800\nDENGKIL SELANGOR\n017-6057770\nDOC NO. : CS00011384 DATE: 02/04/2018\nCASHIER : USER TIME: 08:42:00\nSALESPERSON : REF.:\n(GST) (GST)\nITEM QTY S/PRICE S/PRICE AMOUNT TAX\n101785 13 18.00 19.08 248.04 SR\nPYE 921 PLASTER\n100160 5 3.00 3.18 15.90 SR\nKAPUR AIR (A1)\n101275 3 2.00 2.12 6.36 SR\nSPAN HANDLE\nTOTAL QTY: 21 270.30\nTOTAL SALES (EXCLUDING GST) : 255.00\nDISCOUNT : 0.00\nTOTAL GST : 15.30\nROUNDING : 0.00\nTOTAL SALES (INCLUSIVE OF GST) : 270.30\nCASH : 270.30\nCHANGE : 0.00\nGST SUMMARY\nTAX CODE % AMT (RM) TAX (RM)\nSR 6 255.00 15.30\nTOTAL : 255.00 15.30\nGOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+}

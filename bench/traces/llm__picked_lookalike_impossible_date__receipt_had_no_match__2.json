@@ -1,0 +1,186 @@
+{
+  "arm": "llm",
+  "category": "picked_lookalike_impossible_date__receipt_had_no_match",
+  "receipt_id": "sroie-test-0334",
+  "seed": 2,
+  "decoy_rate": 0.5,
+  "true_id": null,
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "RESTORAN WAN SHENG",
+    "date": "2018-05-10",
+    "total": 7.2
+  },
+  "candidates": [
+    {
+      "id": "T740",
+      "descriptor": "DE JELITA STESEN MINYA CH",
+      "amount": 10.17,
+      "posted": "2018-05-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T371",
+      "descriptor": "WAN SHENG KLANG",
+      "amount": 9.94,
+      "posted": "2018-05-12",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T426",
+      "descriptor": "OLD TOWN KOPITAM SND PUCH",
+      "amount": 13.9,
+      "posted": "2018-05-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T699",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 43.81,
+      "posted": "2018-05-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T109",
+      "descriptor": "MONSIEUR KLANG",
+      "amount": 5.8,
+      "posted": "2018-05-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T149",
+      "descriptor": "PETRONAS SS2",
+      "amount": 8.56,
+      "posted": "2018-05-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T261",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 1.78,
+      "posted": "2018-05-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T990",
+      "descriptor": "AEON PUCHONG",
+      "amount": 17.71,
+      "posted": "2018-05-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T327",
+      "descriptor": "DE JELITA STESEN #9052",
+      "amount": 4.42,
+      "posted": "2018-05-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T757",
+      "descriptor": "GRAB*RESTWANSHENG",
+      "amount": 8.82,
+      "posted": "2018-05-11",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T821",
+      "descriptor": "EXQUISITE GARDEN KLANG",
+      "amount": 13.1,
+      "posted": "2018-05-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T122",
+      "descriptor": "STARBUCKS KLCC",
+      "amount": 17.48,
+      "posted": "2018-05-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T522",
+      "descriptor": "RESTORAN WAN SHEN #520",
+      "amount": 7.2,
+      "posted": "2018-05-15",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T348",
+      "descriptor": "MOLPAY*CHAFORTEA",
+      "amount": 5.72,
+      "posted": "2018-05-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T559",
+      "descriptor": "AA PHARMACY KLANG",
+      "amount": 4.04,
+      "posted": "2018-05-04",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.55,
+    "cost_usd": 0.00077165,
+    "input_tokens": 1385,
+    "latency_ms": 5714.23,
+    "llm_calls": 1,
+    "llm_reason": "Exact 7.20 amount and same restaurant (Wan Shen). Posted 5 days after the receipt, outside the usual 0-3 day window.",
+    "output_tokens": 1126,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.63,
+        "date": 0.96,
+        "id": "T757",
+        "merchant": 0.857,
+        "total": 0.848
+      },
+      {
+        "amount": 1.0,
+        "date": 0.35,
+        "id": "T522",
+        "merchant": 1.0,
+        "total": 0.772
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T371",
+        "merchant": 0.75,
+        "total": 0.659
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T426",
+        "merchant": 0.444,
+        "total": 0.536
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T261",
+        "merchant": 0.375,
+        "total": 0.519
+      }
+    ],
+    "txn_id": "T522"
+  },
+  "model_reply": "{\"match\": \"T522\", \"confidence\": 55, \"reason\": \"Exact 7.20 amount and same restaurant (Wan Shen). Posted 5 days after the receipt, outside the usual 0-3 day window.\"}",
+  "receipt_ocr_text": "RESTORAN WAN SHENG\n002043319-W\nNO.2, JALAN TEMENGGUNG 19/9,\nSEKSYEN 9, BANDAR MAHKOTA CHERAS,\n43200 CHERAS, SELANGOR\nGST REG NO: 001335787520\nTAX INVOICE\nINV NO.: 1134279 CASHIER: THANDAR\nDATE : 10-05-2018 16:01:18\nDESCRIPTION QTY U.PRICE TOTAL TAX\nTEH (B)\n2 X 2.20 4.40 SR\nCHAM (B)\n1 X 2.20 2.20 SR\nTAKE AWAY\n3 X 0.20 0.60 SR\nTOTAL QTY: 6\nTOTAL (EXCLUDING GST): 6.81\nGST PAYABLE (6%): 0.39\nTOTAL (INCLUSIVE OF GST): 7.20\nTOTAL : 7.20\nCASH : 7.20\nGST SUMMARY AMOUNT(RM) TAX(RM)\nSR (@ 6%) 6.81 0.39"
+}

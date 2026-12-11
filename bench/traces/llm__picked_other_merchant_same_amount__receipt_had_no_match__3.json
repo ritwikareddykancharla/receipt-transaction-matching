@@ -1,0 +1,138 @@
+{
+  "arm": "llm",
+  "category": "picked_other_merchant_same_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0075",
+  "seed": 3,
+  "decoy_rate": 0.25,
+  "true_id": null,
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "WESTERN EASTERN STATIONERY SDN. BHD",
+    "date": "2018-02-26",
+    "total": 7.42
+  },
+  "candidates": [
+    {
+      "id": "T353",
+      "descriptor": "IPAY88*UNIPHARMPHARMAC",
+      "amount": 2.66,
+      "posted": "2018-02-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T499",
+      "descriptor": "TNG EWALLET RELOAD",
+      "amount": 2.33,
+      "posted": "2018-03-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T254",
+      "descriptor": "BUY SELL TRADE SHAH ALAM",
+      "amount": 19.6,
+      "posted": "2018-02-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T221",
+      "descriptor": "KEDA PAPAN YEW CHJAN PUCH",
+      "amount": 5.55,
+      "posted": "2018-02-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T889",
+      "descriptor": "PAYPAL *MR D I Y",
+      "amount": 7.42,
+      "posted": "2018-02-28",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T568",
+      "descriptor": "BOON SENG PAPER PETALING",
+      "amount": 1.1,
+      "posted": "2018-02-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T721",
+      "descriptor": "BHPETROL PERMAS JAYA 2 SU",
+      "amount": 5.16,
+      "posted": "2018-02-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T391",
+      "descriptor": "KAISON FURNISHING KLANG",
+      "amount": 11.6,
+      "posted": "2018-02-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T687",
+      "descriptor": "YONG TAT HARDWARE TRAD PE",
+      "amount": 27.25,
+      "posted": "2018-03-03",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.8,
+    "cost_usd": 0.00025750999999999997,
+    "input_tokens": 1071,
+    "latency_ms": 1647.14,
+    "llm_calls": 1,
+    "llm_reason": "Receipt dated 26-02-2018 totals RM7.42; T889 posts 02-28 for exactly 7.42, within the allowed window. PayPal descriptor is ambiguous.",
+    "output_tokens": 254,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 0.92,
+        "id": "T889",
+        "merchant": 0.4,
+        "total": 0.702
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T254",
+        "merchant": 0.4,
+        "total": 0.502
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T499",
+        "merchant": 0.4,
+        "total": 0.488
+      },
+      {
+        "amount": 0.0,
+        "date": 0.25,
+        "id": "T568",
+        "merchant": 0.5,
+        "total": 0.312
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T687",
+        "merchant": 0.4,
+        "total": 0.302
+      }
+    ],
+    "txn_id": "T889"
+  },
+  "model_reply": "{\"match\": \"T889\", \"confidence\": 80, \"reason\": \"Receipt dated 26-02-2018 totals RM7.42; T889 posts 02-28 for exactly 7.42, within the allowed window. PayPal descriptor is ambiguous.\"}",
+  "receipt_ocr_text": "3180203\nWESTERN EASTERN\nSTATIONERY SDN. BHD\nCO REG NO : 210038-K\nGST ID : 000517095424\n42-46, JLN SULTAN AZLAN\nSHAH 51200 KUALA LUMPUR\nTEL : 03-4043 7678\nTAX INVOICE\nREG 26-02-2018 14:27\nC01 KL 001 035857\nCLR P.S A4/A3\nS RM7.42\n1 NO\nGST TA AMT RM7.00\nGST 6% RM0.42\nTOTAL RM7.42\nROUNDING -0.02\nCASH RM7.40\nTAX INVOICE OF GST\nGOODS SOLD ARE NOT\nRETURNABLE"
+}

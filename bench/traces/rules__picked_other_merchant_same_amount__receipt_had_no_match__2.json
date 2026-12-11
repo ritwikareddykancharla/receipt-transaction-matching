@@ -1,0 +1,150 @@
+{
+  "arm": "rules",
+  "category": "picked_other_merchant_same_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0288",
+  "seed": 2,
+  "decoy_rate": 0.1,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "SANYU STATIONERY SHOP",
+    "date": "2017-04-05",
+    "total": 3.3
+  },
+  "gold_fields": {
+    "merchant": "SANYU STATIONERY SHOP",
+    "date": "2017-04-05",
+    "total": 3.3
+  },
+  "candidates": [
+    {
+      "id": "T931",
+      "descriptor": "IPAY88*SIN LIANHAP",
+      "amount": 5.18,
+      "posted": "2017-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T870",
+      "descriptor": "ECONSAVE CASH AND CARR KL",
+      "amount": 2.95,
+      "posted": "2017-04-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T448",
+      "descriptor": "PLATINUM RACKING KAJANG",
+      "amount": 8.86,
+      "posted": "2017-03-31",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T148",
+      "descriptor": "TED HENG STATIONE #2665",
+      "amount": 3.3,
+      "posted": "2017-04-05",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T825",
+      "descriptor": "MOLPAY*MAXINCOME RESOU",
+      "amount": 2.73,
+      "posted": "2017-03-31",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T208",
+      "descriptor": "MR D I Y KUALA LUMPUR",
+      "amount": 10.51,
+      "posted": "2017-04-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T459",
+      "descriptor": "IKANO HANDEL SHAH ALAM",
+      "amount": 5.12,
+      "posted": "2017-04-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T545",
+      "descriptor": "HUGO TRADING KLANG",
+      "amount": 6.36,
+      "posted": "2017-04-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T123",
+      "descriptor": "TST* GARDENIABAKERIES",
+      "amount": 6.54,
+      "posted": "2017-04-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T390",
+      "descriptor": "AMAZON WEB SERVICES",
+      "amount": 8.52,
+      "posted": "2017-03-30",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.8403,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.15,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 1.0,
+        "id": "T148",
+        "merchant": 0.645,
+        "total": 0.84
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T545",
+        "merchant": 0.4,
+        "total": 0.53
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T208",
+        "merchant": 0.286,
+        "total": 0.479
+      },
+      {
+        "amount": 0.291,
+        "date": 0.35,
+        "id": "T870",
+        "merchant": 0.412,
+        "total": 0.366
+      },
+      {
+        "amount": 0.0,
+        "date": 0.25,
+        "id": "T931",
+        "merchant": 0.5,
+        "total": 0.312
+      }
+    ],
+    "txn_id": "T148"
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "SANYU STATIONERY SHOP\nNO. 31G&33G, JALAN SETIA INDAH X ,U13/X\n40170 SETIA ALAM\nMOBILE /WHATSAPPS : +6012-918 7937\nTEL: +603-3362 4137\nGST ID NO: 001531760640\nTAX INVOICE\nOWNED BY :\nSANYU SUPPLY SDN BHD (1135772-K)\nCASH SALES COUNTER\n1. 2012-0043 JOURNAL BOOK 80PGS A4 70G\nCARD COVER (SJB-4013)\n1 X 3.3000 3.30 SR\nTOTAL SALES INCLUSIVE GST @6% 3.30\nDISCOUNT 0.00\nTOTAL 3.30\nROUND ADJ 0.00\nFINAL TOTAL 3.30\nCASH 5.00\nCHANGE 1.70\nGST SUMMARY AMOUNT(RM) TAX(RM)\nSR @ 6% 3.11 0.19\nINV NO: CS-SA-0076015 DATE : 05/04/2017\nGOODS SOLD ARE NOT RETURNABLE & REFUNDABLE\nTHANK YOU FOR YOUR PATRONAGE\nPLEASE COME AGAIN.\nTERIMA KASIH SILA DATANG LAGI\n** PLEASE KEEP THIS RECEIPT FOR PROVE OF\nPURCHASE DATE FOR I.T PRODUCT WARRANTY\nPURPOSE **\nFOLLOW US IN FACEBOOK : SANYU.STATIONERY"
+}

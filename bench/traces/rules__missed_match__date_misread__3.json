@@ -1,0 +1,198 @@
+{
+  "arm": "rules",
+  "category": "missed_match__date_misread",
+  "receipt_id": "sroie-test-0120",
+  "seed": 3,
+  "decoy_rate": 0.25,
+  "true_id": "T500",
+  "fields_used_by_rules": {
+    "merchant": "MR. D.I.Y. (M) SDN BHD",
+    "date": "2022-12-21",
+    "total": 21.5
+  },
+  "gold_fields": {
+    "merchant": "MR. D.I.Y. (M) SDN BHD",
+    "date": "2018-03-21",
+    "total": 21.5
+  },
+  "candidates": [
+    {
+      "id": "T978",
+      "descriptor": "KING S CONFECTION #1306",
+      "amount": 35.56,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T434",
+      "descriptor": "SELL TRADE CHERAS",
+      "amount": 2.82,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T500",
+      "descriptor": "MR D I Y KLANG",
+      "amount": 22.74,
+      "posted": "2018-03-23",
+      "kind": "true",
+      "noise": "tip;lag2;abbrev"
+    },
+    {
+      "id": "T212",
+      "descriptor": "POWER HARDWARE TRADING KU",
+      "amount": 8.29,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T714",
+      "descriptor": "MONSIEUR PETALING JAYA",
+      "amount": 34.43,
+      "posted": "2018-03-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T794",
+      "descriptor": "UNIFI BILL PAYMENT",
+      "amount": 14.28,
+      "posted": "2018-03-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T875",
+      "descriptor": "LAZADA MY",
+      "amount": 2.9,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T511",
+      "descriptor": "C W KHOO HARDWARE CHERAS",
+      "amount": 31.69,
+      "posted": "2018-03-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T140",
+      "descriptor": "KEE DELIGHTS BAK KUT T SH",
+      "amount": 7.75,
+      "posted": "2018-03-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T925",
+      "descriptor": "ELECTRICAL TRDG SHAH ALAM",
+      "amount": 57.9,
+      "posted": "2018-03-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T166",
+      "descriptor": "ZONE HOUSEHOLD CENTRE CHE",
+      "amount": 172.4,
+      "posted": "2018-03-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T753",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 17.1,
+      "posted": "2018-03-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T773",
+      "descriptor": "SEGI CASH AND CARRY CHERA",
+      "amount": 4.58,
+      "posted": "2018-03-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T677",
+      "descriptor": "RECIPE RESTAURANT CHERAS",
+      "amount": 21.5,
+      "posted": "2018-03-24",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T869",
+      "descriptor": "SHELL PUCHONG",
+      "amount": 13.97,
+      "posted": "2018-03-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T601",
+      "descriptor": "OJC MARKETING SHAH ALAM",
+      "amount": 9.18,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.5894,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 1.74,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 0.697,
+        "date": 0.0,
+        "id": "T500",
+        "merchant": 1.0,
+        "total": 0.589
+      },
+      {
+        "amount": 1.0,
+        "date": 0.0,
+        "id": "T677",
+        "merchant": 0.4,
+        "total": 0.38
+      },
+      {
+        "amount": 0.0,
+        "date": 0.0,
+        "id": "T212",
+        "merchant": 0.5,
+        "total": 0.225
+      },
+      {
+        "amount": 0.0,
+        "date": 0.0,
+        "id": "T875",
+        "merchant": 0.471,
+        "total": 0.212
+      },
+      {
+        "amount": 0.0,
+        "date": 0.0,
+        "id": "T714",
+        "merchant": 0.4,
+        "total": 0.18
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "MR. D.I.Y. (M) SDN BHD\n(CO. REG :860671-D)\nLOT 1851-A & 1851-B, JALAN KPB 6 ,\nKAWASAN PERINDUSTRIAN BALAKONG ,\n43300 SERI KEMBANGAN, SELANGOR\n(GST ID NO :000306020352)\n(IOI PUCHONG)\n-TAX INVOICE-\nCLOTH TAPE 46MM*5M (RED) *S\nRC22-32 - 36\n9084134 1 X 1.90 1.90\nB0PP TAPE 48MM*100M CLEAR *S\nGB12-21-22 - 36\n6935818350846 1 X 3.90 3.90\nCLOTH TAPE 46MM*5M (GREEN) *S\nHD03 - 36\n9084135 1 X 1.90 1.90\nDBL SIDE CLEAR ACRYLIC TAPE VST106C *S\nWA10 - 8/64\n9554100363103 1 X 11.90 11.90\nD/S TAPE 1.8*15M *S\nMC42 - 88\n9080456 1 X 1.70 1.70\nPLASTIC BAGS *S\n99999 1 X 0.20 0.20\nITEM(S) : 6 QTY(S) : 6\nTOTAL INCL. GST@6% RM 21.50\nCASH RM 50.00\nCHANGE RM 28.50\nGST @6% INCLUDED IN TOTAL RM 1.22\n21-03-18 12:27 SHO1 ZJ86 T2 R000110882\nOPERATOR TRAINEE CASHIER\nEXCHANGE ARE ALLOWED WITHIN\n7 DAY WITH RECEIPT .\nSTRICTLY NO CASH REFUND ."
+}

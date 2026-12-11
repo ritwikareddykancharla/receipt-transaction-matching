@@ -1,0 +1,158 @@
+{
+  "arm": "combined",
+  "category": "missed_match__amount_tip",
+  "receipt_id": "sroie-test-0265",
+  "seed": 2,
+  "decoy_rate": 0.25,
+  "true_id": "T840",
+  "fields_used_by_rules": {
+    "merchant": "BECON ENTERPRISE SDN BHD",
+    "date": "2017-11-13",
+    "total": 270.1
+  },
+  "gold_fields": {
+    "merchant": "BECON ENTERPRISE SDN BHD",
+    "date": "2017-11-13",
+    "total": 270.1
+  },
+  "candidates": [
+    {
+      "id": "T925",
+      "descriptor": "IPAY88*BHPETROLPERMASJ",
+      "amount": 113.39,
+      "posted": "2017-11-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T457",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 119.25,
+      "posted": "2017-11-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T524",
+      "descriptor": "LAZADA MY",
+      "amount": 198.7,
+      "posted": "2017-11-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T753",
+      "descriptor": "EVERGREEN LIGHT SHAH ALAM",
+      "amount": 292.57,
+      "posted": "2017-11-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T840",
+      "descriptor": "BECON ENTERPRISE KLANG",
+      "amount": 324.05,
+      "posted": "2017-11-16",
+      "kind": "true",
+      "noise": "tip;lag3;plain_city"
+    },
+    {
+      "id": "T880",
+      "descriptor": "HENG KEE DELIGHTS #4827",
+      "amount": 438.62,
+      "posted": "2017-11-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T456",
+      "descriptor": "SHOPEE MY",
+      "amount": 96.36,
+      "posted": "2017-11-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T645",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 518.39,
+      "posted": "2017-11-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T187",
+      "descriptor": "UNIFI BILL PAYMENT",
+      "amount": 228.06,
+      "posted": "2017-11-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T255",
+      "descriptor": "WATSONS 1 UTAMA",
+      "amount": 89.6,
+      "posted": "2017-11-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T588",
+      "descriptor": "DEWINA HOST SHAH ALAM",
+      "amount": 240.71,
+      "posted": "2017-11-13",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.0005184300000000001,
+    "input_tokens": 1588,
+    "latency_ms": 3183.58,
+    "llm_calls": 1,
+    "llm_reason": "Only same-company candidate is BECON KLANG at 324.05, a different outlet from Damansara Utama, with an unusual ~20% tip. No other charge fits.",
+    "output_tokens": 625,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.64,
+        "date": 0.88,
+        "id": "T840",
+        "merchant": 1.0,
+        "total": 0.886
+      },
+      {
+        "amount": 0.287,
+        "date": 1.0,
+        "id": "T588",
+        "merchant": 0.345,
+        "total": 0.563
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T645",
+        "merchant": 0.303,
+        "total": 0.486
+      },
+      {
+        "amount": 0.053,
+        "date": 0.92,
+        "id": "T524",
+        "merchant": 0.133,
+        "total": 0.393
+      },
+      {
+        "amount": 0.687,
+        "date": 0.0,
+        "id": "T753",
+        "merchant": 0.435,
+        "total": 0.333
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "{\"match\": \"none\", \"confidence\": 68, \"reason\": \"Only same-company candidate is BECON KLANG at 324.05, a different outlet from Damansara Utama, with an unusual ~20% tip. No other charge fits.\"}",
+  "receipt_ocr_text": "BECON STATIONER\nBECON ENTERPRISE SDN BHD (82256-V)\nDAMANSARA UTAMA OUTLET\nNO.41G,JLN SS21/60,DAMANSARA\nUTAMA,47400 PJ, SELANGOR.\nTEL: 603 7732 0925\nGST NO.000670859264\nTAX INVOICE: 0019894\nCASHIER : NORLIDA MOHD RASHDI\nDATE : 13-11-2017 TIME : 1223\nPOS NO : 181 SHIFT : 1\nMEMBER PRICE\nNAME : SIA BAN YI\nPOINT : 744\nPRODUCT NAME\nCODE QTY @ U/(RM) GST TOTAL(RM)\nH/COVER F/SCAP BOOK 300PGS (NN) HFC309/HFC\n#1010273 3 @ 7.20 SR 21.60\nTACK-IT 120PCS F/CASTELL 75GMS 187092/7057\n#1210622 1 @ 5.70 SR 5.70\nNOTE BOOK SPIRAL 202 CROWN\n#1010802 2 @ 1.40 SR 2.80\nDEAL074#5 REAMS IK PLUS SIMILI PAPER A4 80\n#DOJ17074 4 @ 60.00 SR 240.00\nSUB TOTAL 270.10\n(GST) 15.28\nROUNDING 0.00\nTOTAL INCLUDE GST 270.10\nCASH 300.10\nCHANGE 30.00\nCUSTOMER SAVING FROM RRP 3.40\nPRICE INCLUSIVE OF GST6%\nGST SUMMARY AMOUNT(RM) TAX(RM)\nSR@6.00% 254.82 15.28\nTHANK YOU FOR SHOPPING AT BECON.\nGOODS SOLD ARE NOT EXCHANGABLE REFUNDABLE"
+}

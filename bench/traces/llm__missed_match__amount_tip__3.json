@@ -1,0 +1,162 @@
+{
+  "arm": "llm",
+  "category": "missed_match__amount_tip",
+  "receipt_id": "sroie-test-0043",
+  "seed": 3,
+  "decoy_rate": 0.25,
+  "true_id": "T420",
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "HON HWA HARDWARE TRADING",
+    "date": "2017-04-26",
+    "total": 7.2
+  },
+  "candidates": [
+    {
+      "id": "T412",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 14.43,
+      "posted": "2017-04-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T934",
+      "descriptor": "HON HWA HARDWARE #1893",
+      "amount": 4.58,
+      "posted": "2017-04-26",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T460",
+      "descriptor": "SELL TRADE CHERAS",
+      "amount": 4.44,
+      "posted": "2017-04-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T371",
+      "descriptor": "GUDANG HASIL RESTAURAN SU",
+      "amount": 12.27,
+      "posted": "2017-05-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T444",
+      "descriptor": "KING S CONFECTIONERY PETA",
+      "amount": 2.07,
+      "posted": "2017-05-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T256",
+      "descriptor": "HON HWA HDWR TRDG KAJANG",
+      "amount": 3.03,
+      "posted": "2017-04-27",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T801",
+      "descriptor": "GRAND COMPANIONS KUALA LU",
+      "amount": 5.51,
+      "posted": "2017-04-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T370",
+      "descriptor": "HON HWA HDWR TRDG KAJANG",
+      "amount": 8.31,
+      "posted": "2017-05-02",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T332",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 8.12,
+      "posted": "2017-04-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T529",
+      "descriptor": "TSH POWER HARDWARE TRA KA",
+      "amount": 3.96,
+      "posted": "2017-05-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T420",
+      "descriptor": "HON HWA HDWR TRDG KAJANG",
+      "amount": 8.31,
+      "posted": "2017-04-28",
+      "kind": "true",
+      "noise": "tip;lag2;abbrev"
+    },
+    {
+      "id": "T558",
+      "descriptor": "TESCO EXTRA CHERAS",
+      "amount": 5.61,
+      "posted": "2017-04-26",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.00033,
+    "input_tokens": 1365,
+    "latency_ms": 2073.81,
+    "llm_calls": 1,
+    "llm_reason": "Receipt dated 06/04/2017 for RM 7.20; no Hon Hwa or other charge falls in the 0-3 day posting window or matches the amount.",
+    "output_tokens": 327,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.658,
+        "date": 0.0,
+        "id": "T370",
+        "merchant": 0.829,
+        "total": 0.505
+      },
+      {
+        "amount": 0.658,
+        "date": 0.0,
+        "id": "T420",
+        "merchant": 0.829,
+        "total": 0.505
+      },
+      {
+        "amount": 0.0,
+        "date": 0.0,
+        "id": "T934",
+        "merchant": 1.0,
+        "total": 0.45
+      },
+      {
+        "amount": 0.0,
+        "date": 0.0,
+        "id": "T256",
+        "merchant": 0.829,
+        "total": 0.373
+      },
+      {
+        "amount": 0.0,
+        "date": 0.0,
+        "id": "T529",
+        "merchant": 0.696,
+        "total": 0.313
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "{\"match\": \"none\", \"confidence\": 90, \"reason\": \"Receipt dated 06/04/2017 for RM 7.20; no Hon Hwa or other charge falls in the 0-3 day posting window or matches the amount.\"}",
+  "receipt_ocr_text": "HON HWA HARDWARE TRADING\nCOMPANY REG. NO. : 001055194X\nNO 37, JALAN MANIS 7, TAMAN SEGAR,\n56100 CHERAS, KUALA LUMPUR.\n+603-9130 2672\nGST REG : 001125220352\nTAX INVOICE\nCB#: 75588 06/04/2017 11:01:36 AM\nM# : C2 - 0\nCASHIER : CASH1 -\nQTY DESCRIPTION PRICE TOTAL(RM)\n1.2 3/4\" ALUMINIUM ROD 6.00 7.20 SR\nITEM DISCOUNT 0.00\n1.2 TYPE: 1 TOTAL 7.20\nDISCOUNT: 0.00\nROUNDING ADJ 0.00\nTOTAL INCLUSIVE GST: 7.20\nCASH 7.20\nGST SUMMARY\nCODE % NET AMT GST TOTAL(RM)\nSR SR 6.79 0.41 7.20\nTOTAL 6.79 0.41 7.20\nTHANK YOU ! & PLEASE COME AGAIN !!\nGOODS SOLD ARE NOT RETURNABLE FOR REFUND OR EXCHANGE !!"
+}

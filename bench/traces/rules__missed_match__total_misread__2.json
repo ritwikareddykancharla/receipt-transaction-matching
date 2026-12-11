@@ -1,0 +1,166 @@
+{
+  "arm": "rules",
+  "category": "missed_match__total_misread",
+  "receipt_id": "sroie-test-0252",
+  "seed": 1,
+  "decoy_rate": 0.1,
+  "true_id": "T465",
+  "fields_used_by_rules": {
+    "merchant": "WIN SOON CAFE",
+    "date": "2016-05-08",
+    "total": 100.0
+  },
+  "gold_fields": {
+    "merchant": "PACIFIC ASIAN FOOD DELIGHTS S/B",
+    "date": "2016-05-08",
+    "total": 78.5
+  },
+  "candidates": [
+    {
+      "id": "T819",
+      "descriptor": "SUPER SEVEN CASH AND C KA",
+      "amount": 188.04,
+      "posted": "2016-05-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T600",
+      "descriptor": "AIRASIA.COM",
+      "amount": 50.78,
+      "posted": "2016-05-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T144",
+      "descriptor": "GRAND COMPANIONS #5180",
+      "amount": 155.09,
+      "posted": "2016-05-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T744",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 91.76,
+      "posted": "2016-05-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T624",
+      "descriptor": "FIVE STAR CASH AND CAR KA",
+      "amount": 139.91,
+      "posted": "2016-05-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T967",
+      "descriptor": "YONG CEN ENT KAJANG",
+      "amount": 56.79,
+      "posted": "2016-05-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T976",
+      "descriptor": "OLD TOWN KOPITAM SND CHER",
+      "amount": 277.28,
+      "posted": "2016-05-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T465",
+      "descriptor": "PACIFIC ASIAN FOOD DEL CH",
+      "amount": 78.5,
+      "posted": "2016-05-08",
+      "kind": "true",
+      "noise": "exact;lag0;plain_city"
+    },
+    {
+      "id": "T630",
+      "descriptor": "PU TIEN PETALING JAYA",
+      "amount": 96.54,
+      "posted": "2016-05-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T918",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 24.81,
+      "posted": "2016-05-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T679",
+      "descriptor": "GLOBAL FOOD EMPIRE PETALI",
+      "amount": 19.08,
+      "posted": "2016-05-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T213",
+      "descriptor": "WESTERN EASTERN STATIO SU",
+      "amount": 66.59,
+      "posted": "2016-05-11",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.6178,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.63,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 0.128,
+        "date": 1.0,
+        "id": "T465",
+        "merchant": 0.538,
+        "total": 0.618
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T624",
+        "merchant": 0.48,
+        "total": 0.566
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T213",
+        "merchant": 0.462,
+        "total": 0.516
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T918",
+        "merchant": 0.286,
+        "total": 0.437
+      },
+      {
+        "amount": 0.82,
+        "date": 0.0,
+        "id": "T630",
+        "merchant": 0.385,
+        "total": 0.337
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "WIN SOON CAFE\nPACIFIC ASIAN FOOD DELIGHTS S/B\n( COMPANY NO : 1164418D )\n( GST NO : 001400385536 )\nNO.35,GROUND FLOOR\nJLN METRO PERDANA BARAT 1\nTAMAN USAHAWAN KEPONG 52100 KL\nTEL : 03-6242 7258\n[ TAX INVOICE ]\nTABLE : 04\nINV NO: WINS09/00010042\nCASHIER: 66\nINV DT: 08/05/2016 12:08:00 PM RM\nQTY ITEM AMOUNT\n1 *021 16.90 SR\nLING FISH HEAD MEEHOON LING FISH HEAD MEEHOON\n1 10.90 SR\nCOMBO SET\n1 502 11.90 SR\nT.YAM FISH PASTE M/HOON\n1 601C 4.90 SR\nWHITE COFFEE-COLD\n1 *029 25.90 SR\nF.PRAWN&LING F.HEAD MHOON\n5 SUB TOTAL 70.50\nSV CHARGE 5% 3.55\nGST S.RATE 6% 4.45\n78.50\nNET TOTAL\nCASH 100.00\n21.50\nCHANGE\nTAX SUMMARY AMOUNT TAX\nSR GST S.RATE 74.05 4.45\nTHANK YOU, PLEASE COME AGAIN"
+}

@@ -1,0 +1,162 @@
+{
+  "arm": "llm",
+  "category": "picked_lookalike_wrong_amount",
+  "receipt_id": "sroie-test-0088",
+  "seed": 1,
+  "decoy_rate": 0.5,
+  "true_id": "T532",
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "AA PHARMACY",
+    "date": "2018-01-29",
+    "total": 46.2
+  },
+  "candidates": [
+    {
+      "id": "T776",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 37.45,
+      "posted": "2018-01-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T863",
+      "descriptor": "TANJONGMAS BOOKCENTRE KUA",
+      "amount": 75.94,
+      "posted": "2018-01-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T138",
+      "descriptor": "SKL DAMANSARA ENT SHAH AL",
+      "amount": 45.11,
+      "posted": "2018-01-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T145",
+      "descriptor": "AA PHARMACY #7884",
+      "amount": 41.91,
+      "posted": "2018-01-29",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T643",
+      "descriptor": "SECURE PARKING CORP PUCHO",
+      "amount": 31.16,
+      "posted": "2018-01-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T532",
+      "descriptor": "AA PHARMACY #7884",
+      "amount": 45.76,
+      "posted": "2018-01-31",
+      "kind": "true",
+      "noise": "fx;lag2;store_number"
+    },
+    {
+      "id": "T478",
+      "descriptor": "AA PHARMACY #7884",
+      "amount": 55.46,
+      "posted": "2018-01-30",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T241",
+      "descriptor": "MUN HENG ELECTRIC #5503",
+      "amount": 7.54,
+      "posted": "2018-02-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T664",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 45.34,
+      "posted": "2018-01-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T606",
+      "descriptor": "THE COFFEE BEAN A #1882",
+      "amount": 60.18,
+      "posted": "2018-02-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T804",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 12.39,
+      "posted": "2018-02-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T225",
+      "descriptor": "SQ *KECHARAVEGETARIANR",
+      "amount": 99.61,
+      "posted": "2018-02-02",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.6,
+    "cost_usd": 0.00043098,
+    "input_tokens": 1423,
+    "latency_ms": 2785.91,
+    "llm_calls": 1,
+    "llm_reason": "Same pharmacy, posted 1 day after receipt; 55.46 is about 20% above 46.20, consistent with a tip. Other AA charges are lower.",
+    "output_tokens": 499,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.82,
+        "date": 0.92,
+        "id": "T532",
+        "merchant": 1.0,
+        "total": 0.936
+      },
+      {
+        "amount": 0.64,
+        "date": 0.96,
+        "id": "T478",
+        "merchant": 1.0,
+        "total": 0.914
+      },
+      {
+        "amount": 0.311,
+        "date": 1.0,
+        "id": "T145",
+        "merchant": 1.0,
+        "total": 0.862
+      },
+      {
+        "amount": 0.82,
+        "date": 1.0,
+        "id": "T664",
+        "merchant": 0.476,
+        "total": 0.728
+      },
+      {
+        "amount": 0.82,
+        "date": 0.0,
+        "id": "T138",
+        "merchant": 0.455,
+        "total": 0.369
+      }
+    ],
+    "txn_id": "T478"
+  },
+  "model_reply": "{\"match\": \"T478\", \"confidence\": 60, \"reason\": \"Same pharmacy, posted 1 day after receipt; 55.46 is about 20% above 46.20, consistent with a tip. Other AA charges are lower.\"}",
+  "receipt_ocr_text": "SIMPLIFIED TAX INVOICE\nAA PHARMACY\n1188096-W\nGST NO: 001930047488\nNO.47, JALAN 3/36,\nBUKIT SRI BINTANG,\nKEPONG 52100, KUALA LUMPUR\nTEL: 03-6263 8480 FAX: 03-6263 8480\nCASH\nRECEIPT #: CS00123688 DATE: 29/01/2018\nSALESPERSON : C2 TIME: 12:09:00\nCASHIER : C2\nITEM QTY U/P AMOUNT\n930602 4 3.00 12.00 Z\nIBUPROFEN FILM COATED TAB\n9556492002837 4 3.00 12.00 Z\nFEBRICOL - RX 10X10'S\n940152 6 3.49 20.94 S\nNOFLUX TABLET\nTOTAL QUANTITY 14\nSUB-TOTAL 44.94\nDISC 0.00\nGST 1.26\nROUNDING 0.00\nTOTAL 46.20\nMASTER 46.20\nCHANGE 0.00\nGOODS SOLD ARE NOT RETURNABLE,\nTHANK YOU.\nS=STANDARD RATED, Z=ZERO RATED\nGST SUMMARY\nCODE AMOUNT % TAX/AMT\nSR 20.94 6 1.26\nZRL 24.00 0 0.00\nTAX TOTAL: 1.26"
+}

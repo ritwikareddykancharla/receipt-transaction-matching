@@ -1,0 +1,166 @@
+{
+  "arm": "combined",
+  "category": "missed_match__total_misread",
+  "receipt_id": "sroie-test-0130",
+  "seed": 2,
+  "decoy_rate": 0.25,
+  "true_id": "T349",
+  "fields_used_by_rules": {
+    "merchant": "IMAGE PRINTEC (M) SDN BHD",
+    "date": "2018-02-23",
+    "total": 7.65
+  },
+  "gold_fields": {
+    "merchant": "IMAGE PRINTEC (M) SDN BHD",
+    "date": "2018-02-23",
+    "total": 7.2
+  },
+  "candidates": [
+    {
+      "id": "T567",
+      "descriptor": "WESTERN EASTERN STNRY SUB",
+      "amount": 1.59,
+      "posted": "2018-02-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T240",
+      "descriptor": "SAYANG YOU STATION PETALI",
+      "amount": 3.85,
+      "posted": "2018-02-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T962",
+      "descriptor": "118 MJ MOOKATA HO #5611",
+      "amount": 3.88,
+      "posted": "2018-02-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T772",
+      "descriptor": "HIGH FIVE ENT KUALA LUMPU",
+      "amount": 34.14,
+      "posted": "2018-02-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T825",
+      "descriptor": "TRIPLE SIX POINT ENTER KA",
+      "amount": 1.0,
+      "posted": "2018-02-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T145",
+      "descriptor": "GLOBAL FOOD EMPIRE PETALI",
+      "amount": 2.8,
+      "posted": "2018-03-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T768",
+      "descriptor": "SHOPEE MY",
+      "amount": 8.6,
+      "posted": "2018-02-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T349",
+      "descriptor": "IMAGE PRINTEC PUCHONG",
+      "amount": 7.36,
+      "posted": "2018-02-26",
+      "kind": "true",
+      "noise": "fx;lag3;plain_city"
+    },
+    {
+      "id": "T400",
+      "descriptor": "LA STATIONERY SHAH ALAM",
+      "amount": 5.35,
+      "posted": "2018-03-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T428",
+      "descriptor": "MOLPAY*AEON",
+      "amount": 2.59,
+      "posted": "2018-02-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T666",
+      "descriptor": "BEYOND BROTHERS HARDWA SH",
+      "amount": 22.7,
+      "posted": "2018-02-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T997",
+      "descriptor": "NSK TRADE CITY SELAYAN KL",
+      "amount": 5.34,
+      "posted": "2018-02-21",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.00042042,
+    "input_tokens": 1282,
+    "latency_ms": 2909.3,
+    "llm_calls": 1,
+    "llm_reason": "Only same-merchant charge is T349 at 7.36, which fits neither the 7.65 total nor any allowed tip, rounding, or FX difference. Other charges mismatch merchant and amount.",
+    "output_tokens": 508,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.393,
+        "date": 0.88,
+        "id": "T349",
+        "merchant": 1.0,
+        "total": 0.837
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T666",
+        "merchant": 0.385,
+        "total": 0.523
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T962",
+        "merchant": 0.261,
+        "total": 0.467
+      },
+      {
+        "amount": 0.67,
+        "date": 0.35,
+        "id": "T768",
+        "merchant": 0.364,
+        "total": 0.42
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T825",
+        "merchant": 0.538,
+        "total": 0.365
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "{\"match\": \"none\", \"confidence\": 72, \"reason\": \"Only same-merchant charge is T349 at 7.36, which fits neither the 7.65 total nor any allowed tip, rounding, or FX difference. Other charges mismatch merchant and amount.\"}",
+  "receipt_ocr_text": "IMAGE PRINTEC (M) SDN BHD\nREG NO: 416123-U\nGST: 001241862144\nNO. 12A-G, JALAN WANGSA DELIMA 11,\nD'WANGSA WANGSA MAJU,\n53300 KUALA LUMPUR.\nT: +(603) 4141 9822 F:+(603) 4141 9722\nTAX INVOICE\nCB#: 61967 23/02/2018 7:44:16\nSALESPERSON:\nQTY DESC PRICE TOTAL\n2 COLOR COPY A4 1.00 2.00 SR\n2 PHOTOCOPY A4 0.10 0.20 SR\n2 LAMINATE A4 2.50 5.00 SR\n6 TYPE: 3\nSUBTOTAL: 7.20\nGST 6% 0.43\nROUNDING ADJ: 0.02\nNET TOTAL: 7.65\nCASH 10.00\nCHANGE: 2.35\nTHANK YOU.\nPLEASE COME AGAIN."
+}

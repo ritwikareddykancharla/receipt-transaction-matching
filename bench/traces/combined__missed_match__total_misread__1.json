@@ -1,0 +1,198 @@
+{
+  "arm": "combined",
+  "category": "missed_match__total_misread",
+  "receipt_id": "sroie-test-0041",
+  "seed": 1,
+  "decoy_rate": 0.0,
+  "true_id": "T166",
+  "fields_used_by_rules": {
+    "merchant": "CO. (M) SDN BHD",
+    "date": "2017-09-03",
+    "total": 5.04
+  },
+  "gold_fields": {
+    "merchant": "POPULAR BOOK CO. (M) SDN BHD",
+    "date": "2017-08-20",
+    "total": 5.05
+  },
+  "candidates": [
+    {
+      "id": "T166",
+      "descriptor": "POPULAR BOOK KUALA LUMPUR",
+      "amount": 5.05,
+      "posted": "2017-08-21",
+      "kind": "true",
+      "noise": "exact;lag1;abbrev"
+    },
+    {
+      "id": "T845",
+      "descriptor": "DEWINA HOST KLANG",
+      "amount": 11.4,
+      "posted": "2017-08-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T725",
+      "descriptor": "GOLDEN ARCHES RESTAURA KU",
+      "amount": 8.71,
+      "posted": "2017-08-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T362",
+      "descriptor": "MUN HENG ELECTRICAL AN KU",
+      "amount": 1.54,
+      "posted": "2017-08-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T148",
+      "descriptor": "SP *RESTHOETIM",
+      "amount": 6.5,
+      "posted": "2017-08-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T328",
+      "descriptor": "CHOP YEW LIAN PUCHONG",
+      "amount": 1.31,
+      "posted": "2017-08-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T394",
+      "descriptor": "FOR TEA SUBANG JAYA",
+      "amount": 2.0,
+      "posted": "2017-08-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T552",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 5.67,
+      "posted": "2017-08-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T888",
+      "descriptor": "SYARIKAT KAM LAI #3727",
+      "amount": 1.0,
+      "posted": "2017-08-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T324",
+      "descriptor": "MOLPAY*YONGCENENTERPRI",
+      "amount": 2.9,
+      "posted": "2017-08-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T309",
+      "descriptor": "YHM MID VALLEY PUCHONG",
+      "amount": 2.06,
+      "posted": "2017-08-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T732",
+      "descriptor": "CHA FOR TEA KAJANG",
+      "amount": 2.36,
+      "posted": "2017-08-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T984",
+      "descriptor": "PETRONAS SS2",
+      "amount": 1.23,
+      "posted": "2017-08-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T585",
+      "descriptor": "AIK HUAT HDWR ENT SUBANG",
+      "amount": 5.05,
+      "posted": "2017-08-23",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T403",
+      "descriptor": "LAZADA MY",
+      "amount": 1.89,
+      "posted": "2017-08-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T430",
+      "descriptor": "OLD TOWN KOPITAM #6416",
+      "amount": 3.32,
+      "posted": "2017-08-26",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.13,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 0.92,
+        "date": 0.0,
+        "id": "T166",
+        "merchant": 0.0,
+        "total": 0.184
+      },
+      {
+        "amount": 0.92,
+        "date": 0.0,
+        "id": "T585",
+        "merchant": 0.0,
+        "total": 0.184
+      },
+      {
+        "amount": 0.67,
+        "date": 0.0,
+        "id": "T552",
+        "merchant": 0.0,
+        "total": 0.134
+      },
+      {
+        "amount": 0.015,
+        "date": 0.0,
+        "id": "T148",
+        "merchant": 0.0,
+        "total": 0.003
+      },
+      {
+        "amount": 0.0,
+        "date": 0.0,
+        "id": "T309",
+        "merchant": 0.0,
+        "total": 0.0
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "POPULAR BOOK\nCO. (M) SDN BHD\n(CO. NO. 113825-W)\n(GST REG NO. 001492992000)\nNO 8, JALAN 7/118B, DESA TUN RAZAK\n56000 KUALA LUMPUR, MALAYSIA\nCHERAS LEISURE MALL\nTEL : 03-91322435/437\nMEGA BOOKFAIR @ SPCC 2017\nSUNWAY PYRAMID CONVENTION CENTRE\n25 AUG - 3 SEPT 2017\n20/08/17 12:48 SLIP NO.: 9020374693\nYEN LEE TRANS: 304168\nMEMBER CARD NO: 2002008362249\nCARD EXPIRY: 31/08/20\nDESCRIPTION AMOUNT\nH'MAN GLASS PAPER\n4PC @ 1.40 5.60 T\nMEMBER DISCOUNT -0.56\nTOTAL RM INCL. OF GST 5.04\nROUNDING ADJ 0.01\nTOTAL RM 5.05\nCASH -10.00\nCHANGE 4.95\nITEM COUNT 4\nGST SUMMARY AMOUNT (RM) TAX (RM)\nT @ 6% 4.75 0.29\nTOTAL SAVINGS -0.56\nBE A POPULAR CARD MEMBER\nAND ENJOY SPECIAL DISCOUNTS\nTHANK YOU. PLEASE COME AGAIN.\nWWW.POPULAR.COM.MY\nBUY CHINESE BOOKS ONLINE\nWWW.POPULARONLINE.COM.MY"
+}

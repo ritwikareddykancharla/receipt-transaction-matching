@@ -1,0 +1,186 @@
+{
+  "arm": "llm",
+  "category": "picked_lookalike_wrong_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0185",
+  "seed": 1,
+  "decoy_rate": 0.1,
+  "true_id": null,
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "TRIPLE SIX POINT ENTERPRISE 666",
+    "date": "2018-04-23",
+    "total": 157.9
+  },
+  "candidates": [
+    {
+      "id": "T869",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 62.06,
+      "posted": "2018-04-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T125",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 84.91,
+      "posted": "2018-04-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T831",
+      "descriptor": "SYKT PERNIAG GIN KEE CHER",
+      "amount": 127.75,
+      "posted": "2018-04-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T136",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 312.29,
+      "posted": "2018-04-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T273",
+      "descriptor": "CONTENTO KAJANG",
+      "amount": 95.03,
+      "posted": "2018-04-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T105",
+      "descriptor": "SEGI CASH AND CARRY KAJAN",
+      "amount": 805.22,
+      "posted": "2018-04-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T963",
+      "descriptor": "UROKO JAPANESE CUISINE KU",
+      "amount": 196.91,
+      "posted": "2018-04-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T681",
+      "descriptor": "SHELL PUCHONG",
+      "amount": 191.53,
+      "posted": "2018-04-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T739",
+      "descriptor": "AND Y STATIONERY SUBANG J",
+      "amount": 278.11,
+      "posted": "2018-04-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T686",
+      "descriptor": "PELITA SAMUDRA PERTAMA PU",
+      "amount": 35.99,
+      "posted": "2018-04-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T864",
+      "descriptor": "TS TOOLS HARDWARE #7495",
+      "amount": 84.34,
+      "posted": "2018-04-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T296",
+      "descriptor": "PETRONAS SS2",
+      "amount": 48.16,
+      "posted": "2018-04-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T744",
+      "descriptor": "IMAGE PRINTEC #3533",
+      "amount": 37.84,
+      "posted": "2018-04-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T683",
+      "descriptor": "TRIPLE SIX POINT ENT 6 PU",
+      "amount": 181.37,
+      "posted": "2018-04-24",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T171",
+      "descriptor": "PAYPAL *MONSIEUR",
+      "amount": 305.52,
+      "posted": "2018-04-21",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.9,
+    "cost_usd": 0.00028468,
+    "input_tokens": 1483,
+    "latency_ms": 1508.07,
+    "llm_calls": 1,
+    "llm_reason": "Same merchant (Triple Six Point), posted 1 day after the 23-04 receipt; 181.37 is within a ~20% tip of RM157.90.",
+    "output_tokens": 221,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.661,
+        "date": 0.96,
+        "id": "T683",
+        "merchant": 0.889,
+        "total": 0.868
+      },
+      {
+        "amount": 0.635,
+        "date": 0.88,
+        "id": "T681",
+        "merchant": 0.385,
+        "total": 0.608
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T869",
+        "merchant": 0.414,
+        "total": 0.522
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T686",
+        "merchant": 0.381,
+        "total": 0.521
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T864",
+        "merchant": 0.364,
+        "total": 0.486
+      }
+    ],
+    "txn_id": "T683"
+  },
+  "model_reply": "{\"match\": \"T683\", \"confidence\": 90, \"reason\": \"Same merchant (Triple Six Point), posted 1 day after the 23-04 receipt; 181.37 is within a ~20% tip of RM157.90.\"}",
+  "receipt_ocr_text": "TRIPLE SIX POINT ENTERPRISE 666\nNO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAY\nTEL:016-7574666\nRECEIPT NO: REC-0016614\nDATE: 23-04-2018 06:29:01 PM\nPAYMENT TYPE: CASH\nRECEIPT\n(RECEIPT NO.: REC-0016614)\nQTY ITEM PRICE TOTAL\n(RM) (RM)\n24 HEY SONG 4.30 96.00\nX JAPAN GREEN\nTEA 580ML\n(DISC: 7.2000)\n1X HWA TAI LUXURY 3.90 3.90\nCOKLAT CREAM\n1X HWA TAI LUXURY 3.90 3.90\nPEANUTS\nCRACKER\n2X HWA TAI LUXURY 3.90 7.80\nLEMON CREAM\n1X BENTO SWEET 12.90 12.90\nSPICY\n1X TANGO ALMONDS 30.90 30.90\n20BARS\n1X YEOS SOYA 1L 2.50 2.50\nDISCOUNT 7.20\nTOTAL AMOUNT 157.90\nTENDERED 160.00\nCHANGE 2 10"
+}

@@ -1,0 +1,16 @@
+# Unbuilt on the author's machine (no Docker available there). See README "Docker".
+#   docker compose up --build                     rules only; close calls come back as needs_review
+#   RTM_LLM=bedrock docker compose up --build     model adjudication through Amazon Bedrock
+services:
+  matcher:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      RTM_LLM: ${RTM_LLM:-}
+      AWS_REGION: ${AWS_REGION:-us-west-2}
+      BEDROCK_MODEL_ID: ${BEDROCK_MODEL_ID:-us.anthropic.claude-haiku-5-5}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+      AWS_SESSION_TOKEN: ${AWS_SESSION_TOKEN:-}
+    restart: unless-stopped

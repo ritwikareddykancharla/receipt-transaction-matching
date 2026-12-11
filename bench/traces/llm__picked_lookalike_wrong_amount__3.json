@@ -1,0 +1,178 @@
+{
+  "arm": "llm",
+  "category": "picked_lookalike_wrong_amount",
+  "receipt_id": "sroie-test-0127",
+  "seed": 3,
+  "decoy_rate": 0.5,
+  "true_id": "T633",
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "99 SPEED MART S/B",
+    "date": "2018-01-28",
+    "total": 98.9
+  },
+  "candidates": [
+    {
+      "id": "T386",
+      "descriptor": "AIK HUAT HDWR ENT SHAH AL",
+      "amount": 19.88,
+      "posted": "2018-01-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T491",
+      "descriptor": "CHEF HENRY RIBS H #696",
+      "amount": 148.8,
+      "posted": "2018-01-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T633",
+      "descriptor": "99 SPEED MART KAJANG",
+      "amount": 99.83,
+      "posted": "2018-01-28",
+      "kind": "true",
+      "noise": "fx;lag0;abbrev"
+    },
+    {
+      "id": "T994",
+      "descriptor": "MY MYDIN CHERAS",
+      "amount": 78.47,
+      "posted": "2018-01-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T256",
+      "descriptor": "SWC ENTERPRISE PETALING J",
+      "amount": 195.69,
+      "posted": "2018-01-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T599",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 180.18,
+      "posted": "2018-02-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T653",
+      "descriptor": "99 SPEED MART KLANG",
+      "amount": 111.52,
+      "posted": "2018-01-29",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T187",
+      "descriptor": "TST* CPI ROCKU",
+      "amount": 43.66,
+      "posted": "2018-01-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T693",
+      "descriptor": "99 SPEED MART KAJANG",
+      "amount": 128.36,
+      "posted": "2018-01-30",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T501",
+      "descriptor": "PAYPAL *PAPPARICHBMC",
+      "amount": 112.89,
+      "posted": "2018-02-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T228",
+      "descriptor": "99 SPEED MART KAJANG",
+      "amount": 98.9,
+      "posted": "2018-01-26",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T914",
+      "descriptor": "BIRU PETROLEUM KLANG",
+      "amount": 21.35,
+      "posted": "2018-01-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T403",
+      "descriptor": "SOUP AND PORRIDGE KLANG",
+      "amount": 103.0,
+      "posted": "2018-02-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T136",
+      "descriptor": "PETRONAS SS2",
+      "amount": 160.35,
+      "posted": "2018-01-29",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.45,
+    "cost_usd": 0.0009168500000000001,
+    "input_tokens": 1315,
+    "latency_ms": 6872.72,
+    "llm_calls": 1,
+    "llm_reason": "Same chain, Klang location matches receipt address, posted 1 day after receipt, amount within tip allowance. T633 is a close alternative.",
+    "output_tokens": 1404,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.82,
+        "date": 1.0,
+        "id": "T633",
+        "merchant": 1.0,
+        "total": 0.964
+      },
+      {
+        "amount": 0.669,
+        "date": 0.96,
+        "id": "T653",
+        "merchant": 1.0,
+        "total": 0.92
+      },
+      {
+        "amount": 0.003,
+        "date": 0.92,
+        "id": "T693",
+        "merchant": 1.0,
+        "total": 0.773
+      },
+      {
+        "amount": 0.92,
+        "date": 0.0,
+        "id": "T228",
+        "merchant": 1.0,
+        "total": 0.634
+      },
+      {
+        "amount": 0.14,
+        "date": 0.92,
+        "id": "T994",
+        "merchant": 0.308,
+        "total": 0.489
+      }
+    ],
+    "txn_id": "T653"
+  },
+  "model_reply": "{\"match\": \"T653\", \"confidence\": 45, \"reason\": \"Same chain, Klang location matches receipt address, posted 1 day after receipt, amount within tip allowance. T633 is a close alternative.\"}",
+  "receipt_ocr_text": "99 SPEED MART S/B (519537-X)\nLOT P.T. 2811, JALAN ANGSA,\nTAMAN BERKELEY\n41150 KLANG, SELANGOR\n1313-SUBANG BESTARI\nGST ID, NO : 000181747712\nINVOICE NO : 18291/102/T0380\n06:04PM 569004 28-01-18\n5593 LEA & PERRINS SOS WORC RM98.89 S\n@11 X RM 8.99\nTOTAL SALES (INCLUSIVE GST) RM 98.89\nROUNDING ADJUSTMENT RM .01\nROUNDING RM 98.90\nCREDIT RM 98.90\nCHANGE RM .00\nGST SUMMARY AMOUNT(RM) TAX(RM)\nS = 6% 93.28 5.61\nTHANK YOU. PLEASE COME AGAIN\nKEEP THE INVOICE FOR APPLICABLE RETURNS"
+}

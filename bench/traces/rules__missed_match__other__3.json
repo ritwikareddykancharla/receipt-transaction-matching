@@ -1,0 +1,190 @@
+{
+  "arm": "rules",
+  "category": "missed_match__other",
+  "receipt_id": "sroie-test-0036",
+  "seed": 3,
+  "decoy_rate": 0.25,
+  "true_id": "T331",
+  "fields_used_by_rules": {
+    "merchant": "SDN BHD",
+    "date": "2018-03-14",
+    "total": 0.9
+  },
+  "gold_fields": {
+    "merchant": "PASARAYA BORONG PINTAR SDN BHD",
+    "date": "2018-03-14",
+    "total": 0.9
+  },
+  "candidates": [
+    {
+      "id": "T111",
+      "descriptor": "TESCO EXTRA CHERAS",
+      "amount": 3.6,
+      "posted": "2018-03-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T331",
+      "descriptor": "PASARAYA BORONG PINTAR KU",
+      "amount": 0.9,
+      "posted": "2018-03-14",
+      "kind": "true",
+      "noise": "exact;lag0;plain_city"
+    },
+    {
+      "id": "T585",
+      "descriptor": "BEMED KAJANG",
+      "amount": 6.28,
+      "posted": "2018-03-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T632",
+      "descriptor": "LIGHTROOM GALLERY CHERAS",
+      "amount": 3.14,
+      "posted": "2018-03-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T499",
+      "descriptor": "SAINT HEART PASTRY PUCHON",
+      "amount": 3.32,
+      "posted": "2018-03-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T308",
+      "descriptor": "YEW LIAN PUCHONG",
+      "amount": 28.0,
+      "posted": "2018-03-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T563",
+      "descriptor": "ROYALTEA SUBANG JAYA",
+      "amount": 2.21,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T964",
+      "descriptor": "WATSONS 1 UTAMA",
+      "amount": 1.86,
+      "posted": "2018-03-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T438",
+      "descriptor": "AIRASIA.COM",
+      "amount": 2.3,
+      "posted": "2018-03-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T839",
+      "descriptor": "CONTENTO PETALING JAYA",
+      "amount": 1.59,
+      "posted": "2018-03-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T589",
+      "descriptor": "AA PHARMACY #2055",
+      "amount": 5.97,
+      "posted": "2018-03-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T808",
+      "descriptor": "ASO ELECTRICAL TRDG CHERA",
+      "amount": 8.46,
+      "posted": "2018-03-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T183",
+      "descriptor": "SEGI CASH AND CARRY PUCHO",
+      "amount": 4.72,
+      "posted": "2018-03-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T697",
+      "descriptor": "THONG RECIPE SUBANG JAYA",
+      "amount": 2.59,
+      "posted": "2018-03-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T495",
+      "descriptor": "UNIFI BILL PAYMENT",
+      "amount": 8.6,
+      "posted": "2018-03-16",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.55,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.11,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 1.0,
+        "id": "T331",
+        "merchant": 0.0,
+        "total": 0.55
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T183",
+        "merchant": 0.0,
+        "total": 0.35
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T495",
+        "merchant": 0.0,
+        "total": 0.322
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T563",
+        "merchant": 0.0,
+        "total": 0.322
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T111",
+        "merchant": 0.0,
+        "total": 0.308
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "PASARAYA BORONG PINTAR\nSDN BHD\nBR NO.:(124525-H)\nNO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4,\nMEDAN NIAGA TASIK DAMAI\n016-5498845,\nGST NO.:\n14/03/2018 4:06:34PM\nTAX INVOICE\nTRN: CR0008955\nCOUNTER 3 CASHIER: 1\nQTY UOM UNITAMT EXC. AMT INC. GST\nPRICE TAX TAX CODE\nGB CR-CORN\n1 WALK 0.90 0.90 0.90 ZRL\n*TOTAL QTY: 1.00 0.90\nTOTAL INCLUDES GST 0% 0.90\nCUSTOMER'S PAYMENT\nCASH 5.00\nCHANGE 4.10\nGST SUMMARY AMOUNT (RM) TAX (RM)\nZRL = 0% 0.90 0.00\n*GOODS SOLD ARE NOT RETURNABLE\nTHANK YOU FOR SHOPPING AT PASARAYA\nBORONG PINTAR SDN BHD"
+}

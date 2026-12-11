@@ -1,0 +1,174 @@
+{
+  "arm": "combined",
+  "category": "missed_match__other",
+  "receipt_id": "sroie-test-0139",
+  "seed": 1,
+  "decoy_rate": 0.25,
+  "true_id": "T875",
+  "fields_used_by_rules": {
+    "merchant": "CO. (M) SDN BHD",
+    "date": "2018-03-06",
+    "total": 12.15
+  },
+  "gold_fields": {
+    "merchant": "POPULAR BOOK CO. (M) SDN BHD",
+    "date": "2018-03-06",
+    "total": 12.15
+  },
+  "candidates": [
+    {
+      "id": "T730",
+      "descriptor": "SQ *RESTORANWANSHE",
+      "amount": 11.06,
+      "posted": "2018-03-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T431",
+      "descriptor": "YHM MID VALLEY SHAH ALAM",
+      "amount": 3.49,
+      "posted": "2018-03-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T269",
+      "descriptor": "WATSONS 1 UTAMA",
+      "amount": 1.96,
+      "posted": "2018-03-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T265",
+      "descriptor": "POTTERS GARDEN CHERAS",
+      "amount": 20.83,
+      "posted": "2018-03-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T483",
+      "descriptor": "TNG EWALLET RELOAD",
+      "amount": 23.97,
+      "posted": "2018-03-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T467",
+      "descriptor": "HIGH FIVE ENT SUBANG JAYA",
+      "amount": 11.69,
+      "posted": "2018-03-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T827",
+      "descriptor": "UNIHAKKA INTERANTIONAL KA",
+      "amount": 12.59,
+      "posted": "2018-03-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T440",
+      "descriptor": "SQ *PAPPARICH BMC",
+      "amount": 8.3,
+      "posted": "2018-03-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T518",
+      "descriptor": "SP *AEON",
+      "amount": 25.25,
+      "posted": "2018-03-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T976",
+      "descriptor": "POPULAR BOOK SHAH ALAM",
+      "amount": 13.74,
+      "posted": "2018-03-07",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T830",
+      "descriptor": "POPULAR BOOK SHAH ALAM",
+      "amount": 12.81,
+      "posted": "2018-03-06",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T875",
+      "descriptor": "POPULAR BOOK SHAH ALAM",
+      "amount": 12.15,
+      "posted": "2018-03-09",
+      "kind": "true",
+      "noise": "exact;lag3;plain_city"
+    },
+    {
+      "id": "T529",
+      "descriptor": "FLORISM DE ART SUBANG JAY",
+      "amount": 2.89,
+      "posted": "2018-03-09",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.11,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 0.88,
+        "id": "T875",
+        "merchant": 0.0,
+        "total": 0.508
+      },
+      {
+        "amount": 0.706,
+        "date": 1.0,
+        "id": "T827",
+        "merchant": 0.0,
+        "total": 0.491
+      },
+      {
+        "amount": 0.698,
+        "date": 1.0,
+        "id": "T830",
+        "merchant": 0.0,
+        "total": 0.49
+      },
+      {
+        "amount": 0.668,
+        "date": 0.96,
+        "id": "T976",
+        "merchant": 0.0,
+        "total": 0.47
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T431",
+        "merchant": 0.0,
+        "total": 0.308
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "POPULAR BOOK\nCO. (M) SDN BHD\n(CO. NO. 113825-W)\n(GST REG NO. 001492992000)\nNO 8, JALAN 7/118B, DESA TUN RAZAK\n56000 KUALA LUMPUR, MALAYSIA\nAEON SHAH ALAM\nTEL : 03-55235214\n06/03/18 18:04 SLIP NO.: 8010180431\nSUPERVISOR TRANS: 196798\nMEMBER CARD NO: 1001016668849\nCARD EXPIRY: 31/05/18\nDESCRIPTION AMOUNT\nIC&LICENSE HOL 3552\n30PC @ 0.45 13.50 T\nMEMBER DISCOUNT -1.35\nTOTAL RM INCL. OF GST 12.15\nCASH -12.15\nITEM COUNT 30\nGST SUMMARY AMOUNT (RM) TAX (RM)\nT @ 6% 11.46 0.69\nTOTAL SAVINGS -1.35\nBE A POPULAR CARD MEMBER\nAND ENJOY SPECIAL DISCOUNTS\nTHANK YOU. PLEASE COME AGAIN.\nWWW.POPULAR.COM.MY\nBUY CHINESE BOOKS ONLINE\nWWW.POPULARONLINE.COM.MY"
+}

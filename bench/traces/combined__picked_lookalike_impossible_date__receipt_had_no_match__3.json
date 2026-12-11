@@ -1,0 +1,182 @@
+{
+  "arm": "combined",
+  "category": "picked_lookalike_impossible_date__receipt_had_no_match",
+  "receipt_id": "sroie-test-0181",
+  "seed": 2,
+  "decoy_rate": 0.5,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "BHPETROL PERMAS JAYA 2",
+    "date": "2018-04-03",
+    "total": 50.0
+  },
+  "gold_fields": {
+    "merchant": "BHPETROL PERMAS JAYA 2",
+    "date": "2018-04-03",
+    "total": 50.0
+  },
+  "candidates": [
+    {
+      "id": "T468",
+      "descriptor": "PETRONAS SS2",
+      "amount": 10.49,
+      "posted": "2018-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T614",
+      "descriptor": "PINGHWAI TRADING KAJANG",
+      "amount": 100.91,
+      "posted": "2018-04-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T507",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 198.07,
+      "posted": "2018-04-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T281",
+      "descriptor": "KECHARA VEGETARIAN RES PE",
+      "amount": 99.24,
+      "posted": "2018-04-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T463",
+      "descriptor": "FY EAGLE ENTERPRI #2219",
+      "amount": 59.17,
+      "posted": "2018-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T158",
+      "descriptor": "POPULAR BOOKSTORE MV",
+      "amount": 14.13,
+      "posted": "2018-03-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T899",
+      "descriptor": "LIAN HING STATIONERY SUBA",
+      "amount": 43.74,
+      "posted": "2018-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T195",
+      "descriptor": "SHELL PUCHONG",
+      "amount": 26.35,
+      "posted": "2018-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T604",
+      "descriptor": "BHPETROL PERMAS JAYA 2 CH",
+      "amount": 50.0,
+      "posted": "2018-04-09",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T323",
+      "descriptor": "MOLPAY*JELITASTESENMIN",
+      "amount": 8.47,
+      "posted": "2018-04-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T350",
+      "descriptor": "CHA FOR TEA SHAH ALAM",
+      "amount": 128.45,
+      "posted": "2018-04-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T272",
+      "descriptor": "GRAND COMPANIONS SUBANG J",
+      "amount": 62.54,
+      "posted": "2018-04-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T593",
+      "descriptor": "PAYPAL *STARGROCER",
+      "amount": 20.39,
+      "posted": "2018-04-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T664",
+      "descriptor": "STARBUCKS KLCC",
+      "amount": 35.6,
+      "posted": "2018-03-31",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.55,
+    "cost_usd": 0.00045826000000000005,
+    "input_tokens": 1201,
+    "latency_ms": 2808.65,
+    "llm_calls": 1,
+    "llm_reason": "Merchant and amount match exactly; posting is 6 days after the receipt, outside the usual 0-3 day window.",
+    "output_tokens": 593,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 0.35,
+        "id": "T604",
+        "merchant": 1.0,
+        "total": 0.772
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T350",
+        "merchant": 0.439,
+        "total": 0.548
+      },
+      {
+        "amount": 0.262,
+        "date": 0.96,
+        "id": "T899",
+        "merchant": 0.353,
+        "total": 0.547
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T195",
+        "merchant": 0.435,
+        "total": 0.532
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T507",
+        "merchant": 0.333,
+        "total": 0.472
+      }
+    ],
+    "txn_id": "T604"
+  },
+  "model_reply": "{\"match\": \"T604\", \"confidence\": 55, \"reason\": \"Merchant and amount match exactly; posting is 6 days after the receipt, outside the usual 0-3 day window.\"}",
+  "receipt_ocr_text": "BHPETROL PERMAS JAYA 2\nLOT PTD 101051\nJALAN PERMAS 10/10\n8175 MASAI, JOHOR\nPREPAY CHIT NUMBER\n26971\nTHIS IS NOT A RECEIPT\nA TAX INVOICE WILL BE ISSUED UPON THE\nCOMPLETION OF THE SALE TRANSACTION\n03-04-2018 08:15:14 CASHIER: 465\nTRANSACTION NO: 1-481374\nITEM U\\PRICE QNTY AMOUNT\nPPF P6 1.000 50 50.00\nTOTAL AMOUNT\nCASH RM 50.00\nTHANK YOU FOR SHOPPING AT BHPETROMART\nCUSTOMER SERVICE 1-300-22-2828"
+}

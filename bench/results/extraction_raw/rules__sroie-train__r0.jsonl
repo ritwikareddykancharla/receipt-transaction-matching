@@ -1,0 +1,626 @@
+{"id": "sroie-train-0000", "fields": {"merchant": "BOOK TA .K(TAMAN DAYA) SDN BND", "date": "2018-12-25", "total": 9.0}, "ok": true, "raw": "", "latency_ms": 0.554}
+{"id": "sroie-train-0001", "fields": {"merchant": "TAN WOON YANN", "date": "2018-10-19", "total": 60.31}, "ok": true, "raw": "", "latency_ms": 0.264}
+{"id": "sroie-train-0002", "fields": {"merchant": "MR D.T.Y. (JOHOR) SDN BHD", "date": "2019-01-12", "total": 33.9}, "ok": true, "raw": "", "latency_ms": 0.322}
+{"id": "sroie-train-0003", "fields": {"merchant": "YONGFATT ENTERPRISE", "date": "2018-12-25", "total": 80.9}, "ok": true, "raw": "", "latency_ms": 0.15}
+{"id": "sroie-train-0004", "fields": {"merchant": "MR D.I.Y. (M) SDN BHD", "date": "2018-11-18", "total": 30.9}, "ok": true, "raw": "", "latency_ms": 0.331}
+{"id": "sroie-train-0005", "fields": {"merchant": "ABC HO TRADING", "date": "2019-01-09", "total": 31.0}, "ok": true, "raw": "", "latency_ms": 0.106}
+{"id": "sroie-train-0006", "fields": {"merchant": "SOON HUAT MACHINERY ENTERPRISE", "date": "2019-01-11", "total": 327.0}, "ok": true, "raw": "", "latency_ms": 0.22}
+{"id": "sroie-train-0007", "fields": {"merchant": "S.H.H. MOTOR (SUNGAI RENGIT) SDN. BHD.", "date": "2019-01-23", "total": 20.0}, "ok": true, "raw": "", "latency_ms": 0.201}
+{"id": "sroie-train-0008", "fields": {"merchant": "PERNIAGAAN ZHENG HUI", "date": "2018-02-12", "total": 112.45}, "ok": true, "raw": "", "latency_ms": 0.198}
+{"id": "sroie-train-0009", "fields": {"merchant": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "2018-01-18", "total": 26.6}, "ok": true, "raw": "", "latency_ms": 0.283}
+{"id": "sroie-train-0010", "fields": {"merchant": "SAM SAM TRADING CO", "date": "2017-12-29", "total": 14.1}, "ok": true, "raw": "", "latency_ms": 0.252}
+{"id": "sroie-train-0011", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-06-15", "total": 15.0}, "ok": true, "raw": "", "latency_ms": 0.18}
+{"id": "sroie-train-0012", "fields": {"merchant": "HOME MASTER HARDWARE &", "date": "2017-12-22", "total": 15.9}, "ok": true, "raw": "", "latency_ms": 0.138}
+{"id": "sroie-train-0013", "fields": {"merchant": "RESTORAN HASSANBISTRO", "date": "2017-12-28", "total": 15.0}, "ok": true, "raw": "", "latency_ms": 0.129}
+{"id": "sroie-train-0014", "fields": {"merchant": "ASIA MART", "date": "2017-12-22", "total": 32.7}, "ok": true, "raw": "", "latency_ms": 0.232}
+{"id": "sroie-train-0015", "fields": {"merchant": "HOME MASTER HARDWARE &", "date": "2017-12-22", "total": 15.9}, "ok": true, "raw": "", "latency_ms": 0.125}
+{"id": "sroie-train-0016", "fields": {"merchant": "LIGHTROOM GALLERY SDN BHD", "date": "2017-12-20", "total": 73.0}, "ok": true, "raw": "", "latency_ms": 0.265}
+{"id": "sroie-train-0017", "fields": {"merchant": "LIGHTROOM GALLERY SDN BHD", "date": "2017-11-20", "total": 39.8}, "ok": true, "raw": "", "latency_ms": 0.192}
+{"id": "sroie-train-0018", "fields": {"merchant": "LIGHTROOM GALLERY SDN BHD", "date": "2017-12-20", "total": 73.0}, "ok": true, "raw": "", "latency_ms": 0.257}
+{"id": "sroie-train-0019", "fields": {"merchant": "SHELL ISNI PETRO TRADING", "date": "2018-03-18", "total": 86.0}, "ok": true, "raw": "", "latency_ms": 0.224}
+{"id": "sroie-train-0020", "fields": {"merchant": "SYL ROASTED DELIGHTS SDN. BHD.", "date": "2018-03-06", "total": 54.5}, "ok": true, "raw": "", "latency_ms": 0.138}
+{"id": "sroie-train-0021", "fields": {"merchant": "TEO HENG STATIONERY & BOOKS", "date": "2018-01-18", "total": 4.9}, "ok": true, "raw": "", "latency_ms": 0.154}
+{"id": "sroie-train-0022", "fields": {"merchant": "FUYI MINI MARKET", "date": "2018-01-25", "total": 9.0}, "ok": true, "raw": "", "latency_ms": 0.193}
+{"id": "sroie-train-0023", "fields": {"merchant": "TEO HENG STATIONERY & BOOKS", "date": "2018-01-17", "total": 27.55}, "ok": true, "raw": "", "latency_ms": 0.148}
+{"id": "sroie-train-0024", "fields": {"merchant": "TEO HENG STATIONERY & BOOKS", "date": "2018-01-15", "total": 55.1}, "ok": true, "raw": "", "latency_ms": 0.155}
+{"id": "sroie-train-0025", "fields": {"merchant": "TEO HENG STATIONERY & BOOKS", "date": "2018-01-23", "total": 18.0}, "ok": true, "raw": "", "latency_ms": 0.16}
+{"id": "sroie-train-0026", "fields": {"merchant": "TEO HENG STATIONERY & BOOKS", "date": "2018-02-12", "total": 153.35}, "ok": true, "raw": "", "latency_ms": 0.214}
+{"id": "sroie-train-0027", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-03-14", "total": 37.1}, "ok": true, "raw": "", "latency_ms": 0.268}
+{"id": "sroie-train-0028", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-01-24", "total": 2.5}, "ok": true, "raw": "", "latency_ms": 0.201}
+{"id": "sroie-train-0029", "fields": {"merchant": "C W KHOO HARDWARE SDN BHD", "date": "2018-03-01", "total": 21.2}, "ok": true, "raw": "", "latency_ms": 0.174}
+{"id": "sroie-train-0030", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-05", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.169}
+{"id": "sroie-train-0031", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-03-06", "total": 75.0}, "ok": true, "raw": "", "latency_ms": 0.4}
+{"id": "sroie-train-0032", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-03", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.333}
+{"id": "sroie-train-0033", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-10", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.277}
+{"id": "sroie-train-0034", "fields": {"merchant": "PERNIAGAAN ZHENG HUI", "date": "2018-03-09", "total": 332.3}, "ok": true, "raw": "", "latency_ms": 0.32}
+{"id": "sroie-train-0035", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-12", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.177}
+{"id": "sroie-train-0036", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-14", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.154}
+{"id": "sroie-train-0037", "fields": {"merchant": "WARAKUYA PERMAS CITY SDN BHD", "date": "2018-03-10", "total": 57.8}, "ok": true, "raw": "", "latency_ms": 0.147}
+{"id": "sroie-train-0038", "fields": {"merchant": "YHM AEON TEBRAU CITY", "date": "2018-03-11", "total": 13.1}, "ok": true, "raw": "", "latency_ms": 3.871}
+{"id": "sroie-train-0039", "fields": {"merchant": "DWNER BY CASTLE BLUE S/B", "date": "2018-03-30", "total": 189.75}, "ok": true, "raw": "", "latency_ms": 0.404}
+{"id": "sroie-train-0040", "fields": {"merchant": "BISTRO & CAFE", "date": "2018-03-12", "total": 343.95}, "ok": true, "raw": "", "latency_ms": 0.157}
+{"id": "sroie-train-0041", "fields": {"merchant": "BISTRO & CAFE", "date": "2018-03-03", "total": 174.9}, "ok": true, "raw": "", "latency_ms": 0.117}
+{"id": "sroie-train-0042", "fields": {"merchant": "TASTE OF THE WORLD SDN BHD", "date": "2018-03-05", "total": 64.13}, "ok": true, "raw": "", "latency_ms": 0.169}
+{"id": "sroie-train-0043", "fields": {"merchant": "32 PUB & BISTRO OWN BY CNU TRADING", "date": "2018-03-10", "total": 190.0}, "ok": true, "raw": "", "latency_ms": 0.127}
+{"id": "sroie-train-0044", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-18", "total": 8.6}, "ok": true, "raw": "", "latency_ms": 0.179}
+{"id": "sroie-train-0045", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-27", "total": 6.9}, "ok": true, "raw": "", "latency_ms": 0.167}
+{"id": "sroie-train-0046", "fields": {"merchant": "(CO.NO. JM0195368-D)", "date": "2018-03-18", "total": 28.6}, "ok": true, "raw": "", "latency_ms": 0.374}
+{"id": "sroie-train-0047", "fields": {"merchant": "RESTAURANT SIN DU", "date": "2018-03-09", "total": 170.0}, "ok": true, "raw": "", "latency_ms": 0.121}
+{"id": "sroie-train-0048", "fields": {"merchant": "YONG TAT HARDWARE TRADING", "date": "2018-03-13", "total": 100.9}, "ok": true, "raw": "", "latency_ms": 0.436}
+{"id": "sroie-train-0049", "fields": {"merchant": "PERNIAGAAN ZHENG HUI", "date": "2018-03-15", "total": 8.0}, "ok": true, "raw": "", "latency_ms": 0.161}
+{"id": "sroie-train-0050", "fields": {"merchant": "TIME LESS KITCHENETTE SDN BHD", "date": "2018-03-23", "total": 593.1}, "ok": true, "raw": "", "latency_ms": 0.183}
+{"id": "sroie-train-0051", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-22", "total": 7.6}, "ok": true, "raw": "", "latency_ms": 0.168}
+{"id": "sroie-train-0052", "fields": {"merchant": "TQ FOR SHOPPING WITH MYNEWS.COM", "date": "2018-03-23", "total": 10.0}, "ok": true, "raw": "", "latency_ms": 0.734}
+{"id": "sroie-train-0053", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-24", "total": 9.2}, "ok": true, "raw": "", "latency_ms": 0.179}
+{"id": "sroie-train-0054", "fields": {"merchant": "CARREFOUR RESTAURANT", "date": "2018-03-20", "total": 13.8}, "ok": true, "raw": "", "latency_ms": 0.134}
+{"id": "sroie-train-0055", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-19", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 2.11}
+{"id": "sroie-train-0056", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-21", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.178}
+{"id": "sroie-train-0057", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-29", "total": 7.1}, "ok": true, "raw": "", "latency_ms": 0.152}
+{"id": "sroie-train-0058", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-03-30", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.161}
+{"id": "sroie-train-0059", "fields": {"merchant": "TRIPLE SIX POINT ENTERPRISE 666", "date": "2018-03-25", "total": 7.6}, "ok": true, "raw": "", "latency_ms": 0.107}
+{"id": "sroie-train-0060", "fields": {"merchant": "BENS INDEPENDENT GROCER SDN. BHD", "date": "2018-03-12", "total": 77.2}, "ok": true, "raw": "", "latency_ms": 0.235}
+{"id": "sroie-train-0061", "fields": {"merchant": "SDN BHD", "date": "2018-03-28", "total": 129.3}, "ok": true, "raw": "", "latency_ms": 2.06}
+{"id": "sroie-train-0062", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-03-19", "total": 11.4}, "ok": true, "raw": "", "latency_ms": 0.162}
+{"id": "sroie-train-0063", "fields": {"merchant": "PETRODELI ENTERPRISE", "date": "2018-02-26", "total": 85.54}, "ok": true, "raw": "", "latency_ms": 0.224}
+{"id": "sroie-train-0064", "fields": {"merchant": "SUN WONG KUT SDN BHD", "date": "2018-02-21", "total": 88.17}, "ok": true, "raw": "", "latency_ms": 0.31}
+{"id": "sroie-train-0065", "fields": {"merchant": "RESTAURANT JIAWEI", "date": "2018-03-09", "total": 65.2}, "ok": true, "raw": "", "latency_ms": 0.171}
+{"id": "sroie-train-0066", "fields": {"merchant": "SDN BHD", "date": "2018-03-14", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.215}
+{"id": "sroie-train-0067", "fields": {"merchant": "RESTAURANT SDN BHD", "date": "2018-01-06", "total": 53.55}, "ok": true, "raw": "", "latency_ms": 0.25}
+{"id": "sroie-train-0068", "fields": {"merchant": "SDN BHD", "date": "2018-03-04", "total": 3.2}, "ok": true, "raw": "", "latency_ms": 0.311}
+{"id": "sroie-train-0069", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-02-20", "total": 9.9}, "ok": true, "raw": "", "latency_ms": 0.148}
+{"id": "sroie-train-0070", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-02-05", "total": 141.5}, "ok": true, "raw": "", "latency_ms": 0.156}
+{"id": "sroie-train-0071", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-02-19", "total": 17.7}, "ok": true, "raw": "", "latency_ms": 0.261}
+{"id": "sroie-train-0072", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-03-01", "total": 49.39}, "ok": true, "raw": "", "latency_ms": 0.297}
+{"id": "sroie-train-0073", "fields": {"merchant": "LIAN HING STATIONERY SDN BHD", "date": "2018-03-27", "total": 79.5}, "ok": true, "raw": "", "latency_ms": 0.44}
+{"id": "sroie-train-0074", "fields": {"merchant": "GL HANDICRAFT & TAIL ORING", "date": "2018-03-20", "total": 102.0}, "ok": true, "raw": "", "latency_ms": 0.254}
+{"id": "sroie-train-0075", "fields": {"merchant": "LIAN HING STATIONERY SDN BHD", "date": "2018-03-30", "total": 159.0}, "ok": true, "raw": "", "latency_ms": 0.528}
+{"id": "sroie-train-0076", "fields": {"merchant": "LIAN HING STATIONERY SDN BHD", "date": "2018-03-27", "total": 12.0}, "ok": true, "raw": "", "latency_ms": 4.235}
+{"id": "sroie-train-0077", "fields": {"merchant": "BANH MI CAFE", "date": "2017-10-29", "total": 23.26}, "ok": true, "raw": "", "latency_ms": 0.549}
+{"id": "sroie-train-0078", "fields": {"merchant": "THAI DELICIOUS RESTAURANT", "date": "2017-02-02", "total": 92.8}, "ok": true, "raw": "", "latency_ms": 0.168}
+{"id": "sroie-train-0079", "fields": {"merchant": "MR.D.I.Y(M)SDN BHD", "date": "2017-09-19", "total": 15.9}, "ok": true, "raw": "", "latency_ms": 0.34}
+{"id": "sroie-train-0080", "fields": {"merchant": "HON HWA HARDWARE TRADING", "date": "2017-09-21", "total": 10.4}, "ok": true, "raw": "", "latency_ms": 0.5}
+{"id": "sroie-train-0081", "fields": {"merchant": "MR. D.I.Y. SDN BHD", "date": "2017-11-24", "total": 3.9}, "ok": true, "raw": "", "latency_ms": 0.222}
+{"id": "sroie-train-0082", "fields": {"merchant": "HON HWA HARDWARE TRADING", "date": "2017-02-08", "total": 277.0}, "ok": true, "raw": "", "latency_ms": 0.305}
+{"id": "sroie-train-0083", "fields": {"merchant": "VIVOPAC MARKETING SDN BHD", "date": "2017-05-30", "total": 18.8}, "ok": true, "raw": "", "latency_ms": 0.191}
+{"id": "sroie-train-0084", "fields": {"merchant": "MR. D.I.Y. SDN BHD", "date": "2017-10-18", "total": 5.9}, "ok": true, "raw": "", "latency_ms": 0.196}
+{"id": "sroie-train-0085", "fields": {"merchant": "MR. D.I.Y. SDN BHD", "date": "2017-12-28", "total": 9.9}, "ok": true, "raw": "", "latency_ms": 0.201}
+{"id": "sroie-train-0086", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2017-03-08", "total": 37.8}, "ok": true, "raw": "", "latency_ms": 0.297}
+{"id": "sroie-train-0087", "fields": {"merchant": "IKANO HANDEL SDN BHD", "date": "2017-07-27", "total": 538.0}, "ok": true, "raw": "", "latency_ms": 0.127}
+{"id": "sroie-train-0088", "fields": {"merchant": "IKANO HANDEL SDN BHD", "date": "2017-08-09", "total": 99.8}, "ok": true, "raw": "", "latency_ms": 0.367}
+{"id": "sroie-train-0089", "fields": {"merchant": "FY EAGLE ENTERPRISE", "date": "2017-12-04", "total": 7.0}, "ok": true, "raw": "", "latency_ms": 0.251}
+{"id": "sroie-train-0090", "fields": {"merchant": "TRI SHAAS SDN BHD", "date": "2017-03-13", "total": 5.0}, "ok": true, "raw": "", "latency_ms": 0.218}
+{"id": "sroie-train-0091", "fields": {"merchant": "TRI SHAAS SDN BHD", "date": "2017-02-04", "total": 85.1}, "ok": true, "raw": "", "latency_ms": 0.244}
+{"id": "sroie-train-0092", "fields": {"merchant": "ADVANCO COMPANY", "date": "2018-03-23", "total": 83.0}, "ok": true, "raw": "", "latency_ms": 0.273}
+{"id": "sroie-train-0093", "fields": {"merchant": "AEON CO. (M) BHD.", "date": "2018-03-22", "total": 5.9}, "ok": true, "raw": "", "latency_ms": 0.246}
+{"id": "sroie-train-0094", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-02-09", "total": 5.9}, "ok": true, "raw": "", "latency_ms": 0.223}
+{"id": "sroie-train-0095", "fields": {"merchant": "CP. (M) SDN BHD", "date": "2018-01-07", "total": 31.47}, "ok": true, "raw": "", "latency_ms": 0.208}
+{"id": "sroie-train-0096", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-03-29", "total": 9.65}, "ok": true, "raw": "", "latency_ms": 0.185}
+{"id": "sroie-train-0097", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-01-12", "total": 20.98}, "ok": true, "raw": "", "latency_ms": 0.193}
+{"id": "sroie-train-0098", "fields": {"merchant": "WAHIN HARDWARE SDN BHD", "date": "2017-12-04", "total": 42.4}, "ok": true, "raw": "", "latency_ms": 0.16}
+{"id": "sroie-train-0099", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2017-12-04", "total": 47.7}, "ok": true, "raw": "", "latency_ms": 0.143}
+{"id": "sroie-train-0100", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2017-12-02", "total": 7.42}, "ok": true, "raw": "", "latency_ms": 0.134}
+{"id": "sroie-train-0101", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2017-12-02", "total": 29.68}, "ok": true, "raw": "", "latency_ms": 0.143}
+{"id": "sroie-train-0102", "fields": {"merchant": "IKANO HANDEL SDN BHD", "date": "2017-12-23", "total": 73.3}, "ok": true, "raw": "", "latency_ms": 0.14}
+{"id": "sroie-train-0103", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2017-12-28", "total": 148.4}, "ok": true, "raw": "", "latency_ms": 0.138}
+{"id": "sroie-train-0104", "fields": {"merchant": "T.A.S LEISURE SDN BHD", "date": "2017-12-30", "total": 102.4}, "ok": true, "raw": "", "latency_ms": 0.257}
+{"id": "sroie-train-0105", "fields": {"merchant": "SWEET FOREST CAFE", "date": "2018-02-14", "total": 30.3}, "ok": true, "raw": "", "latency_ms": 0.148}
+{"id": "sroie-train-0106", "fields": {"merchant": "BEYOND BROTHERS HARDWARE", "date": "2018-03-14", "total": 599.45}, "ok": true, "raw": "", "latency_ms": 0.292}
+{"id": "sroie-train-0107", "fields": {"merchant": "ZAWIAJAYA FOOD N BEVERAGE SDN BHD", "date": "2018-03-21", "total": 48.16}, "ok": true, "raw": "", "latency_ms": 0.185}
+{"id": "sroie-train-0108", "fields": {"merchant": "LIM SENG THO HARDWARE TRADING", "date": "2018-02-03", "total": 7.0}, "ok": true, "raw": "", "latency_ms": 0.126}
+{"id": "sroie-train-0109", "fields": {"merchant": "LIM SENG THO HARDWARE TRADING", "date": "2018-02-09", "total": 7.0}, "ok": true, "raw": "", "latency_ms": 0.124}
+{"id": "sroie-train-0110", "fields": {"merchant": "LIM SENG THO HARDWARE TRADING", "date": "2017-12-29", "total": 6.0}, "ok": true, "raw": "", "latency_ms": 0.12}
+{"id": "sroie-train-0111", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2017-12-28", "total": 465.34}, "ok": true, "raw": "", "latency_ms": 0.217}
+{"id": "sroie-train-0112", "fields": {"merchant": "SUN VICTORY SDN BHD", "date": "2018-01-14", "total": 4.0}, "ok": true, "raw": "", "latency_ms": 0.187}
+{"id": "sroie-train-0113", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-02", "total": 93.07}, "ok": true, "raw": "", "latency_ms": 0.159}
+{"id": "sroie-train-0114", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-04", "total": 44.73}, "ok": true, "raw": "", "latency_ms": 0.158}
+{"id": "sroie-train-0115", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-10", "total": 23.32}, "ok": true, "raw": "", "latency_ms": 0.136}
+{"id": "sroie-train-0116", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-11", "total": 116.28}, "ok": true, "raw": "", "latency_ms": 0.157}
+{"id": "sroie-train-0117", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-03", "total": 94.87}, "ok": true, "raw": "", "latency_ms": 0.161}
+{"id": "sroie-train-0118", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-02", "total": 13.25}, "ok": true, "raw": "", "latency_ms": 0.148}
+{"id": "sroie-train-0119", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-02", "total": 2.12}, "ok": true, "raw": "", "latency_ms": 0.138}
+{"id": "sroie-train-0120", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-13", "total": 6.36}, "ok": true, "raw": "", "latency_ms": 0.141}
+{"id": "sroie-train-0121", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-11", "total": 21.2}, "ok": true, "raw": "", "latency_ms": 0.141}
+{"id": "sroie-train-0122", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-13", "total": 12.72}, "ok": true, "raw": "", "latency_ms": 0.2}
+{"id": "sroie-train-0123", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-02", "total": 39.75}, "ok": true, "raw": "", "latency_ms": 0.168}
+{"id": "sroie-train-0124", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-02-12", "total": 5.3}, "ok": true, "raw": "", "latency_ms": 0.147}
+{"id": "sroie-train-0125", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-02-12", "total": 270.3}, "ok": true, "raw": "", "latency_ms": 0.141}
+{"id": "sroie-train-0126", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-02-03", "total": 60.95}, "ok": true, "raw": "", "latency_ms": 0.154}
+{"id": "sroie-train-0127", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-12", "total": 7.95}, "ok": true, "raw": "", "latency_ms": 0.126}
+{"id": "sroie-train-0128", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-31", "total": 82.68}, "ok": true, "raw": "", "latency_ms": 0.145}
+{"id": "sroie-train-0129", "fields": {"merchant": "SYARIKAT PERNIAGAAN GIN KEE", "date": "2018-01-24", "total": 74.2}, "ok": true, "raw": "", "latency_ms": 0.147}
+{"id": "sroie-train-0130", "fields": {"merchant": "BEYOND BROTHERS HARDWARE", "date": "2018-02-05", "total": 63.6}, "ok": true, "raw": "", "latency_ms": 0.211}
+{"id": "sroie-train-0131", "fields": {"merchant": "RESTORAN IBRAHIM MAJU SB", "date": "2018-03-19", "total": 5.3}, "ok": true, "raw": "", "latency_ms": 0.248}
+{"id": "sroie-train-0132", "fields": {"merchant": "FARMASI MALURI S/B", "date": "2018-03-02", "total": 79.35}, "ok": true, "raw": "", "latency_ms": 0.205}
+{"id": "sroie-train-0133", "fields": {"merchant": "ASO ELECTRICAL TRADING SDN BHD", "date": "2017-09-27", "total": 248.05}, "ok": true, "raw": "", "latency_ms": 0.155}
+{"id": "sroie-train-0134", "fields": {"merchant": "TRI SHAAS SDN BHD", "date": "2017-08-10", "total": 21.4}, "ok": true, "raw": "", "latency_ms": 0.271}
+{"id": "sroie-train-0135", "fields": {"merchant": "ASO ELECTRICAL TRADING SDN BHD", "date": "2017-12-04", "total": 100.0}, "ok": true, "raw": "", "latency_ms": 5.999}
+{"id": "sroie-train-0136", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-03-19", "total": 6.0}, "ok": true, "raw": "", "latency_ms": 0.149}
+{"id": "sroie-train-0137", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-03-19", "total": 9.1}, "ok": true, "raw": "", "latency_ms": 0.124}
+{"id": "sroie-train-0138", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-03-14", "total": 4.8}, "ok": true, "raw": "", "latency_ms": 0.116}
+{"id": "sroie-train-0139", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-03-21", "total": 6.7}, "ok": true, "raw": "", "latency_ms": 0.112}
+{"id": "sroie-train-0140", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-03-16", "total": 9.6}, "ok": true, "raw": "", "latency_ms": 0.117}
+{"id": "sroie-train-0141", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-03-12", "total": 7.0}, "ok": true, "raw": "", "latency_ms": 0.113}
+{"id": "sroie-train-0142", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-03-14", "total": 2.3}, "ok": true, "raw": "", "latency_ms": 0.105}
+{"id": "sroie-train-0143", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-03-05", "total": 6.0}, "ok": true, "raw": "", "latency_ms": 0.107}
+{"id": "sroie-train-0144", "fields": {"merchant": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "2018-03-21", "total": 25.4}, "ok": true, "raw": "", "latency_ms": 0.252}
+{"id": "sroie-train-0145", "fields": {"merchant": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "2018-03-10", "total": 8.5}, "ok": true, "raw": "", "latency_ms": 0.292}
+{"id": "sroie-train-0146", "fields": {"merchant": "PAPPARICH BMC", "date": "2018-03-24", "total": 72.93}, "ok": true, "raw": "", "latency_ms": 0.236}
+{"id": "sroie-train-0147", "fields": {"merchant": "MIZU MENTAI SDN. BHD.", "date": "2018-03-31", "total": 65.53}, "ok": true, "raw": "", "latency_ms": 0.187}
+{"id": "sroie-train-0148", "fields": {"merchant": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "2018-03-18", "total": 13.1}, "ok": true, "raw": "", "latency_ms": 0.221}
+{"id": "sroie-train-0149", "fields": {"merchant": "HAPPY SNACKS ENTYERPRISE", "date": "2018-03-20", "total": 26.82}, "ok": true, "raw": "", "latency_ms": 0.18}
+{"id": "sroie-train-0150", "fields": {"merchant": "SWC ENTERORISE SDN BHD", "date": "2018-03-28", "total": 30.0}, "ok": true, "raw": "", "latency_ms": 0.208}
+{"id": "sroie-train-0151", "fields": {"merchant": "L TWO FLORIST & HANDICRAFT", "date": "2018-03-21", "total": 9.0}, "ok": true, "raw": "", "latency_ms": 0.138}
+{"id": "sroie-train-0152", "fields": {"merchant": "WATSON'S PERSONAL CARE STORES SDN BHD", "date": null, "total": 41.43}, "ok": true, "raw": "", "latency_ms": 0.273}
+{"id": "sroie-train-0153", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-02-06", "total": 14.64}, "ok": true, "raw": "", "latency_ms": 0.208}
+{"id": "sroie-train-0154", "fields": {"merchant": "KHE ELECTRICAL TRADING", "date": "2018-03-22", "total": 101.75}, "ok": true, "raw": "", "latency_ms": 0.159}
+{"id": "sroie-train-0155", "fields": {"merchant": "GERPANG ALAF RESTAURANTS SDN BHD", "date": "2018-03-02", "total": 28.5}, "ok": true, "raw": "", "latency_ms": 0.236}
+{"id": "sroie-train-0156", "fields": {"merchant": "KIKU JAPANESE RESTAURANT", "date": "2018-01-17", "total": 29.7}, "ok": true, "raw": "", "latency_ms": 0.144}
+{"id": "sroie-train-0157", "fields": {"merchant": "GOLDEN SCOOP SDN BHD", "date": "2018-02-16", "total": 21.5}, "ok": true, "raw": "", "latency_ms": 0.171}
+{"id": "sroie-train-0158", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-02-03", "total": 3.7}, "ok": true, "raw": "", "latency_ms": 0.142}
+{"id": "sroie-train-0159", "fields": {"merchant": "FUN N CHEER (MALURI)", "date": "2018-01-05", "total": 29.8}, "ok": true, "raw": "", "latency_ms": 0.216}
+{"id": "sroie-train-0160", "fields": {"merchant": "OTTOGO ENTERPRISE", "date": "2018-01-21", "total": 8.6}, "ok": true, "raw": "", "latency_ms": 0.162}
+{"id": "sroie-train-0161", "fields": {"merchant": "NADEJE PRESTIGE SDN BHD", "date": "2018-02-22", "total": 39.0}, "ok": true, "raw": "", "latency_ms": 0.124}
+{"id": "sroie-train-0162", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-02-17", "total": 213.0}, "ok": true, "raw": "", "latency_ms": 0.152}
+{"id": "sroie-train-0163", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-02-17", "total": 108.5}, "ok": true, "raw": "", "latency_ms": 0.14}
+{"id": "sroie-train-0164", "fields": {"merchant": "SUNFISH", "date": "2018-01-05", "total": 28.7}, "ok": true, "raw": "", "latency_ms": 0.207}
+{"id": "sroie-train-0165", "fields": {"merchant": "MR . DAKGALBI SOLARIS", "date": "2018-01-05", "total": 71.0}, "ok": true, "raw": "", "latency_ms": 0.181}
+{"id": "sroie-train-0166", "fields": {"merchant": "THE STORE (MALAYSIA) SDN BHD", "date": "2018-01-14", "total": 35.8}, "ok": true, "raw": "", "latency_ms": 0.21}
+{"id": "sroie-train-0167", "fields": {"merchant": "LITTLE CRAVINGS SDN BHD", "date": "2018-03-18", "total": 53.6}, "ok": true, "raw": "", "latency_ms": 0.229}
+{"id": "sroie-train-0168", "fields": {"merchant": "TEL NO:- 012 - 602 8832", "date": "2018-03-11", "total": 1.42}, "ok": true, "raw": "", "latency_ms": 0.205}
+{"id": "sroie-train-0169", "fields": {"merchant": "YAM FRESH", "date": "2018-03-18", "total": 29.3}, "ok": true, "raw": "", "latency_ms": 0.154}
+{"id": "sroie-train-0170", "fields": {"merchant": "ZEN AND COFFEE 28 S/B", "date": "2018-03-25", "total": 105.0}, "ok": true, "raw": "", "latency_ms": 0.157}
+{"id": "sroie-train-0171", "fields": {"merchant": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "2018-03-04", "total": 12.0}, "ok": true, "raw": "", "latency_ms": 0.312}
+{"id": "sroie-train-0172", "fields": {"merchant": "MR. D. I. Y. (KUCHAI) SDN BHD", "date": "2018-03-16", "total": 53.3}, "ok": true, "raw": "", "latency_ms": 0.987}
+{"id": "sroie-train-0173", "fields": {"merchant": "DOMINO'S PIZZA", "date": "2018-03-26", "total": 33.0}, "ok": true, "raw": "", "latency_ms": 0.577}
+{"id": "sroie-train-0174", "fields": {"merchant": "MY HAPPY PHARMACY PLT", "date": "2018-02-01", "total": 20.5}, "ok": true, "raw": "", "latency_ms": 0.19}
+{"id": "sroie-train-0175", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-02-11", "total": 11.8}, "ok": true, "raw": "", "latency_ms": 0.232}
+{"id": "sroie-train-0176", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-02-28", "total": 101.76}, "ok": true, "raw": "", "latency_ms": 0.301}
+{"id": "sroie-train-0177", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-03-06", "total": 127.2}, "ok": true, "raw": "", "latency_ms": 0.205}
+{"id": "sroie-train-0178", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-03-31", "total": 174.9}, "ok": true, "raw": "", "latency_ms": 0.165}
+{"id": "sroie-train-0179", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-03-17", "total": 174.9}, "ok": true, "raw": "", "latency_ms": 0.162}
+{"id": "sroie-train-0180", "fields": {"merchant": "BHPETROL SUBANG AIRPORT", "date": "2018-01-18", "total": 41.95}, "ok": true, "raw": "", "latency_ms": 0.226}
+{"id": "sroie-train-0181", "fields": {"merchant": "BHPETROL PALEKBANG", "date": "2018-03-24", "total": 6.0}, "ok": true, "raw": "", "latency_ms": 0.176}
+{"id": "sroie-train-0182", "fields": {"merchant": "BILLION SIX ENTERPRISE", "date": "2018-02-22", "total": 63.8}, "ok": true, "raw": "", "latency_ms": 0.137}
+{"id": "sroie-train-0183", "fields": {"merchant": "GOODS SOLD ARE NOT RETURNABLE THANK YOU", "date": "2018-02-03", "total": 21.2}, "ok": true, "raw": "", "latency_ms": 0.18}
+{"id": "sroie-train-0184", "fields": {"merchant": "SLF CASH & CARRY", "date": "2018-02-02", "total": 48.0}, "ok": true, "raw": "", "latency_ms": 0.144}
+{"id": "sroie-train-0185", "fields": {"merchant": "SUPER SEVEN CASH & CARRY SDN BHD", "date": "2018-02-12", "total": 367.1}, "ok": true, "raw": "", "latency_ms": 0.333}
+{"id": "sroie-train-0186", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-02-07", "total": 45.34}, "ok": true, "raw": "", "latency_ms": 0.17}
+{"id": "sroie-train-0187", "fields": {"merchant": "URBAN IDEA SDN BHD (417940-M),", "date": "2018-02-27", "total": 24.0}, "ok": true, "raw": "", "latency_ms": 0.214}
+{"id": "sroie-train-0188", "fields": {"merchant": "KMF FOODICIOUS SDN BHD", "date": "2018-04-09", "total": 31.02}, "ok": true, "raw": "", "latency_ms": 0.174}
+{"id": "sroie-train-0189", "fields": {"merchant": "YONG CEN ENTERPRISE", "date": "2018-03-02", "total": 63.35}, "ok": true, "raw": "", "latency_ms": 0.13}
+{"id": "sroie-train-0190", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-03-02", "total": 71.9}, "ok": true, "raw": "", "latency_ms": 4.823}
+{"id": "sroie-train-0191", "fields": {"merchant": "ENW HARDWARE CENTRE (M) SDN. BHD.", "date": "2018-03-10", "total": 34.0}, "ok": true, "raw": "", "latency_ms": 1.633}
+{"id": "sroie-train-0192", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-03-28", "total": 38.8}, "ok": true, "raw": "", "latency_ms": 0.275}
+{"id": "sroie-train-0193", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-03-01", "total": 4.0}, "ok": true, "raw": "", "latency_ms": 0.19}
+{"id": "sroie-train-0194", "fields": {"merchant": "AEON CO. (M) BHD.", "date": "2018-02-28", "total": 88.95}, "ok": true, "raw": "", "latency_ms": 0.465}
+{"id": "sroie-train-0195", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-03-09", "total": 31.0}, "ok": true, "raw": "", "latency_ms": 0.26}
+{"id": "sroie-train-0196", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-03-11", "total": 5.75}, "ok": true, "raw": "", "latency_ms": 0.184}
+{"id": "sroie-train-0197", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-03-12", "total": 42.5}, "ok": true, "raw": "", "latency_ms": 0.29}
+{"id": "sroie-train-0198", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2018-03-12", "total": 45.0}, "ok": true, "raw": "", "latency_ms": 0.21}
+{"id": "sroie-train-0199", "fields": {"merchant": "TSH POWER HARDWARE", "date": "2017-10-10", "total": 8.0}, "ok": true, "raw": "", "latency_ms": 0.114}
+{"id": "sroie-train-0200", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-03-17", "total": 42.9}, "ok": true, "raw": "", "latency_ms": 0.26}
+{"id": "sroie-train-0201", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-03-18", "total": 10.6}, "ok": true, "raw": "", "latency_ms": 0.224}
+{"id": "sroie-train-0202", "fields": {"merchant": "DAISO JAPAN, IOI MALL", "date": "2018-03-20", "total": 35.4}, "ok": true, "raw": "", "latency_ms": 0.188}
+{"id": "sroie-train-0203", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-03-26", "total": 28.0}, "ok": true, "raw": "", "latency_ms": 0.313}
+{"id": "sroie-train-0204", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-03-25", "total": 50.8}, "ok": true, "raw": "", "latency_ms": 0.246}
+{"id": "sroie-train-0205", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-03-23", "total": 26.1}, "ok": true, "raw": "", "latency_ms": 0.224}
+{"id": "sroie-train-0206", "fields": {"merchant": "GOLDEN KEY MAKER", "date": "2018-03-24", "total": 21.0}, "ok": true, "raw": "", "latency_ms": 0.201}
+{"id": "sroie-train-0207", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-03-24", "total": 14.9}, "ok": true, "raw": "", "latency_ms": 0.241}
+{"id": "sroie-train-0208", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-03-24", "total": 12.3}, "ok": true, "raw": "", "latency_ms": 1.024}
+{"id": "sroie-train-0209", "fields": {"merchant": "ELITETRAX MARKETING SDN BHD", "date": "2018-02-11", "total": 60.0}, "ok": true, "raw": "", "latency_ms": 0.34}
+{"id": "sroie-train-0210", "fields": {"merchant": "KAISON FURNISHING SDN BHD", "date": "2018-01-29", "total": 7838.8}, "ok": true, "raw": "", "latency_ms": 0.279}
+{"id": "sroie-train-0211", "fields": {"merchant": "LEE WAH FLORIST SDN BHD", "date": "2018-02-02", "total": 374.2}, "ok": true, "raw": "", "latency_ms": 0.238}
+{"id": "sroie-train-0212", "fields": {"merchant": "ADVANCO COMPANY", "date": "2018-01-17", "total": 29.0}, "ok": true, "raw": "", "latency_ms": 0.245}
+{"id": "sroie-train-0213", "fields": {"merchant": "ADVANCO COMPANY", "date": "2018-02-28", "total": 10.45}, "ok": true, "raw": "", "latency_ms": 0.237}
+{"id": "sroie-train-0214", "fields": {"merchant": "SINNATHAMBY HOLDINGS", "date": "2018-02-06", "total": 13.5}, "ok": true, "raw": "", "latency_ms": 0.125}
+{"id": "sroie-train-0215", "fields": {"merchant": "SINNATHAMBY HOLDINGS SDN. BHD.", "date": "2018-02-06", "total": 109.7}, "ok": true, "raw": "", "latency_ms": 0.168}
+{"id": "sroie-train-0216", "fields": {"merchant": "ADVANCO COMPANY", "date": "2018-01-17", "total": 7.0}, "ok": true, "raw": "", "latency_ms": 0.248}
+{"id": "sroie-train-0217", "fields": {"merchant": "IKANO HANDEL SDN BHD", "date": "2018-04-25", "total": 22.0}, "ok": true, "raw": "", "latency_ms": 0.127}
+{"id": "sroie-train-0218", "fields": {"merchant": "TRENDYMAX (M) SDN. BHD.", "date": "2018-01-15", "total": 329.1}, "ok": true, "raw": "", "latency_ms": 0.312}
+{"id": "sroie-train-0219", "fields": {"merchant": "PRINT EXPERT SDN BHD", "date": "2018-01-12", "total": 100.0}, "ok": true, "raw": "", "latency_ms": 0.322}
+{"id": "sroie-train-0220", "fields": {"merchant": "PRINT EXPERT SDN BHD", "date": "2018-01-12", "total": 4.25}, "ok": true, "raw": "", "latency_ms": 0.215}
+{"id": "sroie-train-0221", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-01-24", "total": 30.1}, "ok": true, "raw": "", "latency_ms": 0.303}
+{"id": "sroie-train-0222", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-02-27", "total": 40.99}, "ok": true, "raw": "", "latency_ms": 0.256}
+{"id": "sroie-train-0223", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-03-05", "total": 9.9}, "ok": true, "raw": "", "latency_ms": 0.228}
+{"id": "sroie-train-0224", "fields": {"merchant": "BOON SENG PAPER SDN BHD", "date": "2018-03-19", "total": 31.8}, "ok": true, "raw": "", "latency_ms": 0.49}
+{"id": "sroie-train-0225", "fields": {"merchant": "CAFE CREME 12.00 2 24.00", "date": "2018-03-30", "total": 56.0}, "ok": true, "raw": "", "latency_ms": 0.19}
+{"id": "sroie-train-0226", "fields": {"merchant": "(TONYMOLY SHOP (95874))", "date": "2018-03-29", "total": 100.6}, "ok": true, "raw": "", "latency_ms": 0.189}
+{"id": "sroie-train-0227", "fields": {"merchant": "(TONYMOLY SHOP (95874))", "date": "2018-03-29", "total": 39.9}, "ok": true, "raw": "", "latency_ms": 0.141}
+{"id": "sroie-train-0228", "fields": {"merchant": "(TONYMOLY SHOP (95874))", "date": "2018-03-29", "total": 48.95}, "ok": true, "raw": "", "latency_ms": 0.167}
+{"id": "sroie-train-0229", "fields": {"merchant": "ANZEL ADVERTISING (M) SDN BHD", "date": "2018-03-21", "total": 7.4}, "ok": true, "raw": "", "latency_ms": 0.273}
+{"id": "sroie-train-0230", "fields": {"merchant": "ANZEL ADVERTISING (M) SDN BHD", "date": "2018-03-27", "total": 8.5}, "ok": true, "raw": "", "latency_ms": 4.114}
+{"id": "sroie-train-0231", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2018-03-15", "total": 119.7}, "ok": true, "raw": "", "latency_ms": 0.829}
+{"id": "sroie-train-0232", "fields": {"merchant": "PREMIO STATIONERY SDN BHD", "date": "2017-02-08", "total": 25.44}, "ok": true, "raw": "", "latency_ms": 0.256}
+{"id": "sroie-train-0233", "fields": {"merchant": "Y SOON FATT S/B", "date": "2017-02-09", "total": 362.5}, "ok": true, "raw": "", "latency_ms": 0.299}
+{"id": "sroie-train-0234", "fields": {"merchant": "BEMED (SP) SDN. BHD.", "date": "2017-01-02", "total": 165.0}, "ok": true, "raw": "", "latency_ms": 0.172}
+{"id": "sroie-train-0235", "fields": {"merchant": "B & BEST RESTAURANT", "date": "2017-02-10", "total": 7.4}, "ok": true, "raw": "", "latency_ms": 1.67}
+{"id": "sroie-train-0236", "fields": {"merchant": "B & BEST RESTAURANT", "date": "2017-03-20", "total": 14.85}, "ok": true, "raw": "", "latency_ms": 0.159}
+{"id": "sroie-train-0237", "fields": {"merchant": "B & BEST RESTAURANT", "date": "2017-02-10", "total": 7.4}, "ok": true, "raw": "", "latency_ms": 0.305}
+{"id": "sroie-train-0238", "fields": {"merchant": "OLIVE9 PHARMACY SDN BHD", "date": "2017-03-31", "total": 12.15}, "ok": true, "raw": "", "latency_ms": 0.157}
+{"id": "sroie-train-0239", "fields": {"merchant": "SEGI CASH & CARRY SDN. BHD.", "date": "2017-04-06", "total": 50.45}, "ok": true, "raw": "", "latency_ms": 0.195}
+{"id": "sroie-train-0240", "fields": {"merchant": "TANJONGMAS BOOKCENTRE (PJ) SDN BHD", "date": "2017-03-17", "total": 62.0}, "ok": true, "raw": "", "latency_ms": 0.207}
+{"id": "sroie-train-0241", "fields": {"merchant": "BEMED (SP) SDN. BHD.", "date": "2017-02-25", "total": 217.0}, "ok": true, "raw": "", "latency_ms": 0.599}
+{"id": "sroie-train-0242", "fields": {"merchant": "SEGI CASH & CARRY SDN.BHD", "date": "2017-01-05", "total": 12.6}, "ok": true, "raw": "", "latency_ms": 0.198}
+{"id": "sroie-train-0243", "fields": {"merchant": "SEGI CASH & CARRY SDN.BHD", "date": "2017-01-04", "total": 20.05}, "ok": true, "raw": "", "latency_ms": 0.187}
+{"id": "sroie-train-0244", "fields": {"merchant": "GOLDEN ARCHES RESTAURANTS SDN BHD", "date": "2016-12-25", "total": 29.3}, "ok": true, "raw": "", "latency_ms": 0.245}
+{"id": "sroie-train-0245", "fields": {"merchant": "MEI LET RESTAURANT", "date": "2017-01-22", "total": 67.85}, "ok": true, "raw": "", "latency_ms": 0.187}
+{"id": "sroie-train-0246", "fields": {"merchant": "PUSAT BANDAR KELANA JAYA, PETALING", "date": "2017-02-02", "total": 0.42}, "ok": true, "raw": "", "latency_ms": 0.183}
+{"id": "sroie-train-0247", "fields": {"merchant": "YONG SOON FATT S/B", "date": "2017-02-06", "total": 758.7}, "ok": true, "raw": "", "latency_ms": 0.475}
+{"id": "sroie-train-0248", "fields": {"merchant": "FIRST CITY PARKING SDN BHD", "date": "2018-04-16", "total": 7.0}, "ok": true, "raw": "", "latency_ms": 0.189}
+{"id": "sroie-train-0249", "fields": {"merchant": "GL HANDICRAFT & TAII ORING", "date": "2018-03-27", "total": 130.0}, "ok": true, "raw": "", "latency_ms": 0.136}
+{"id": "sroie-train-0250", "fields": {"merchant": "GL HANDICRAFT & TAII ORING", "date": "2018-04-09", "total": 104.0}, "ok": true, "raw": "", "latency_ms": 0.556}
+{"id": "sroie-train-0251", "fields": {"merchant": "ARTRANGE STATIONERS & PRINT SDN BHD", "date": "2017-04-10", "total": 15.4}, "ok": true, "raw": "", "latency_ms": 0.17}
+{"id": "sroie-train-0252", "fields": {"merchant": "TIMES BOOKSTORES", "date": "2017-04-23", "total": 12.37}, "ok": true, "raw": "", "latency_ms": 0.213}
+{"id": "sroie-train-0253", "fields": {"merchant": "TOKYO KITCHEN SDN BHD", "date": "2017-04-23", "total": 113.8}, "ok": true, "raw": "", "latency_ms": 0.194}
+{"id": "sroie-train-0254", "fields": {"merchant": "BEMED (SP) SDN. BHD.", "date": "2017-04-15", "total": 635.0}, "ok": true, "raw": "", "latency_ms": 0.199}
+{"id": "sroie-train-0255", "fields": {"merchant": "YONG CEN ENTERPRISE", "date": "2017-04-25", "total": 94.0}, "ok": true, "raw": "", "latency_ms": 0.188}
+{"id": "sroie-train-0256", "fields": {"merchant": "BILLION SIX ENTERPRISE", "date": "2017-05-04", "total": 12.0}, "ok": true, "raw": "", "latency_ms": 0.137}
+{"id": "sroie-train-0257", "fields": {"merchant": "AMANO MALAYSIA SDN BHD", "date": "2017-04-30", "total": 3.0}, "ok": true, "raw": "", "latency_ms": 0.167}
+{"id": "sroie-train-0258", "fields": {"merchant": "AMANO MALAYSIA SDN BHD", "date": "2017-04-30", "total": 1.0}, "ok": true, "raw": "", "latency_ms": 0.166}
+{"id": "sroie-train-0259", "fields": {"merchant": "99 SPEED MART S/B", "date": "2017-05-05", "total": 42.33}, "ok": true, "raw": "", "latency_ms": 0.193}
+{"id": "sroie-train-0260", "fields": {"merchant": "PERNIAGAAN RIANG RIA", "date": "2017-05-10", "total": 22.6}, "ok": true, "raw": "", "latency_ms": 0.521}
+{"id": "sroie-train-0261", "fields": {"merchant": "BEMED (SP) SDN. BHD.", "date": "2017-05-14", "total": 191.2}, "ok": true, "raw": "", "latency_ms": 1.487}
+{"id": "sroie-train-0262", "fields": {"merchant": "99 SPEED MART S/B", "date": "2017-05-21", "total": 20.8}, "ok": true, "raw": "", "latency_ms": 0.159}
+{"id": "sroie-train-0263", "fields": {"merchant": "HERO DISTRIBUTION SDN BHD", "date": "2017-05-17", "total": 41.48}, "ok": true, "raw": "", "latency_ms": 0.204}
+{"id": "sroie-train-0264", "fields": {"merchant": "SEGI CASH & CARRY SDN. BHD.", "date": "2017-05-25", "total": 118.35}, "ok": true, "raw": "", "latency_ms": 0.183}
+{"id": "sroie-train-0265", "fields": {"merchant": "BROADVIEW MARKETING SDN BHD", "date": "2017-05-15", "total": 4.7}, "ok": true, "raw": "", "latency_ms": 0.138}
+{"id": "sroie-train-0266", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2017-11-12", "total": 62.8}, "ok": true, "raw": "", "latency_ms": 0.133}
+{"id": "sroie-train-0267", "fields": {"merchant": "99 SPEED MART S/B", "date": "2017-11-22", "total": 181.98}, "ok": true, "raw": "", "latency_ms": 0.268}
+{"id": "sroie-train-0268", "fields": {"merchant": "99 SPEED MART S/B", "date": "2017-11-01", "total": 52.08}, "ok": true, "raw": "", "latency_ms": 6.078}
+{"id": "sroie-train-0269", "fields": {"merchant": "IN-SPARKLE TRADING SDN BHD", "date": "2017-10-21", "total": 250.0}, "ok": true, "raw": "", "latency_ms": 0.568}
+{"id": "sroie-train-0270", "fields": {"merchant": "ELKEN SERVICE SDN BHD", "date": "2017-10-10", "total": 250.0}, "ok": true, "raw": "", "latency_ms": 1.937}
+{"id": "sroie-train-0271", "fields": {"merchant": "THANK YOU AND DO VISIT US AGAIN", "date": "2017-06-19", "total": 45.0}, "ok": true, "raw": "", "latency_ms": 0.354}
+{"id": "sroie-train-0272", "fields": {"merchant": "BROADVIEW MARKETING SDN BHD", "date": "2017-06-03", "total": 18.0}, "ok": true, "raw": "", "latency_ms": 0.147}
+{"id": "sroie-train-0273", "fields": {"merchant": "BEMED (SP) SDN. BHD.", "date": "2017-06-14", "total": 165.0}, "ok": true, "raw": "", "latency_ms": 0.172}
+{"id": "sroie-train-0274", "fields": {"merchant": "SUPER.SEVEN CASH & CARRY SDN BHD", "date": "2017-06-22", "total": 28.05}, "ok": true, "raw": "", "latency_ms": 0.295}
+{"id": "sroie-train-0275", "fields": {"merchant": "99 SPEED MART S/B", "date": "2017-05-10", "total": 11.5}, "ok": true, "raw": "", "latency_ms": 0.173}
+{"id": "sroie-train-0276", "fields": {"merchant": "99 SPEED MART S/B", "date": "2017-05-10", "total": 72.74}, "ok": true, "raw": "", "latency_ms": 0.262}
+{"id": "sroie-train-0277", "fields": {"merchant": "S&Y STATIONERY", "date": "2017-01-05", "total": 72.0}, "ok": true, "raw": "", "latency_ms": 0.255}
+{"id": "sroie-train-0278", "fields": {"merchant": "FIVE STAR CASH & CARRY", "date": "2017-01-19", "total": 19.8}, "ok": true, "raw": "", "latency_ms": 0.196}
+{"id": "sroie-train-0279", "fields": {"merchant": "SELANGOR D.E.", "date": "2017-02-09", "total": 1.09}, "ok": true, "raw": "", "latency_ms": 0.178}
+{"id": "sroie-train-0280", "fields": {"merchant": "B & BEST RESTAURANT", "date": "2017-04-22", "total": 22.25}, "ok": true, "raw": "", "latency_ms": 0.115}
+{"id": "sroie-train-0281", "fields": {"merchant": "DI HUAN YA RESTAURANT", "date": "2018-04-07", "total": 35.0}, "ok": true, "raw": "", "latency_ms": 0.157}
+{"id": "sroie-train-0282", "fields": {"merchant": "RESTORAN SIAM VILLAGE", "date": "2018-04-27", "total": 275.9}, "ok": true, "raw": "", "latency_ms": 0.267}
+{"id": "sroie-train-0283", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-04-02", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.163}
+{"id": "sroie-train-0284", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-04-03", "total": 7.1}, "ok": true, "raw": "", "latency_ms": 0.147}
+{"id": "sroie-train-0285", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-04-09", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.166}
+{"id": "sroie-train-0286", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-04-10", "total": 7.6}, "ok": true, "raw": "", "latency_ms": 0.178}
+{"id": "sroie-train-0287", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-04-11", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.161}
+{"id": "sroie-train-0288", "fields": {"merchant": "HASHA PETROKIOSK", "date": "2018-04-06", "total": 50.0}, "ok": true, "raw": "", "latency_ms": 0.256}
+{"id": "sroie-train-0289", "fields": {"merchant": "BHPETROL PERMAS JAYA 2", "date": "2018-04-10", "total": 50.0}, "ok": true, "raw": "", "latency_ms": 0.19}
+{"id": "sroie-train-0290", "fields": {"merchant": "LAVENDER CONFECTIONERY & BAKERY S/B", "date": "2018-04-14", "total": 12.3}, "ok": true, "raw": "", "latency_ms": 0.272}
+{"id": "sroie-train-0291", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-04-18", "total": 7.0}, "ok": true, "raw": "", "latency_ms": 0.18}
+{"id": "sroie-train-0292", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-04-16", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.158}
+{"id": "sroie-train-0293", "fields": {"merchant": "SELASIH EKSLUSIF SDN BHD", "date": "2018-04-06", "total": 270.0}, "ok": true, "raw": "", "latency_ms": 0.137}
+{"id": "sroie-train-0294", "fields": {"merchant": "PASAR MINI JIN SENG", "date": "2018-04-15", "total": 44.9}, "ok": true, "raw": "", "latency_ms": 0.299}
+{"id": "sroie-train-0295", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-04-19", "total": 9.9}, "ok": true, "raw": "", "latency_ms": 0.183}
+{"id": "sroie-train-0296", "fields": {"merchant": "DOMINO'S PIZZA", "date": "2018-04-17", "total": 3.9}, "ok": true, "raw": "", "latency_ms": 0.234}
+{"id": "sroie-train-0297", "fields": {"merchant": "DOMINO'S PIZZA", "date": "2018-04-11", "total": 12.4}, "ok": true, "raw": "", "latency_ms": 0.225}
+{"id": "sroie-train-0298", "fields": {"merchant": "& TEA LEAF (M) SDN. BHD.", "date": "2018-04-08", "total": 12.0}, "ok": true, "raw": "", "latency_ms": 0.206}
+{"id": "sroie-train-0299", "fields": {"merchant": "DE MAXIMUM THAI EXPRESS SDN BHD", "date": "2018-04-14", "total": 21.8}, "ok": true, "raw": "", "latency_ms": 0.136}
+{"id": "sroie-train-0300", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-04-18", "total": 1.75}, "ok": true, "raw": "", "latency_ms": 0.386}
+{"id": "sroie-train-0301", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-04-22", "total": 10.2}, "ok": true, "raw": "", "latency_ms": 0.374}
+{"id": "sroie-train-0302", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-04-22", "total": 98.35}, "ok": true, "raw": "", "latency_ms": 0.431}
+{"id": "sroie-train-0303", "fields": {"merchant": "DOMINO'S PIZZA", "date": "2018-04-28", "total": 30.9}, "ok": true, "raw": "", "latency_ms": 0.326}
+{"id": "sroie-train-0304", "fields": {"merchant": "DOMINO'S PIZZA", "date": "2018-04-28", "total": 39.6}, "ok": true, "raw": "", "latency_ms": 0.257}
+{"id": "sroie-train-0305", "fields": {"merchant": "YHM AEON TEBRAU CITY", "date": "2018-04-17", "total": 81.8}, "ok": true, "raw": "", "latency_ms": 0.309}
+{"id": "sroie-train-0306", "fields": {"merchant": "THE TOAST F&B SDN BHD", "date": "2018-04-08", "total": 18.9}, "ok": true, "raw": "", "latency_ms": 0.19}
+{"id": "sroie-train-0307", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-04-20", "total": 46.55}, "ok": true, "raw": "", "latency_ms": 0.27}
+{"id": "sroie-train-0308", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-04-12", "total": 4.4}, "ok": true, "raw": "", "latency_ms": 6.067}
+{"id": "sroie-train-0309", "fields": {"merchant": "PASARAYA JALAL SDN BHD", "date": "2018-04-20", "total": 6.4}, "ok": true, "raw": "", "latency_ms": 0.178}
+{"id": "sroie-train-0310", "fields": {"merchant": "DOMINO'S PIZZA", "date": "2018-04-27", "total": 7.2}, "ok": true, "raw": "", "latency_ms": 0.23}
+{"id": "sroie-train-0311", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-04-01", "total": 122.8}, "ok": true, "raw": "", "latency_ms": 0.586}
+{"id": "sroie-train-0312", "fields": {"merchant": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "2018-05-19", "total": 38.37}, "ok": true, "raw": "", "latency_ms": 0.569}
+{"id": "sroie-train-0313", "fields": {"merchant": "TF VALUE-MART SDN BHD", "date": "2018-05-19", "total": 52.8}, "ok": true, "raw": "", "latency_ms": 0.536}
+{"id": "sroie-train-0314", "fields": {"merchant": "CHECKERS HYPERMARKET SDN BHD", "date": null, "total": 19.99}, "ok": true, "raw": "", "latency_ms": 1.824}
+{"id": "sroie-train-0315", "fields": {"merchant": "BERRY'S CAKE HOUSE", "date": "2018-04-18", "total": 11.25}, "ok": true, "raw": "", "latency_ms": 0.283}
+{"id": "sroie-train-0316", "fields": {"merchant": "STATIONERY SDN. BHD", "date": "2018-04-30", "total": 1.38}, "ok": true, "raw": "", "latency_ms": 0.152}
+{"id": "sroie-train-0317", "fields": {"merchant": "ST TIONERY SDN. BHD", "date": "2018-04-16", "total": 5.0}, "ok": true, "raw": "", "latency_ms": 0.139}
+{"id": "sroie-train-0318", "fields": {"merchant": "GH DISTRIBUTOR & MARKETING SDN BHD", "date": "2018-04-13", "total": 50.0}, "ok": true, "raw": "", "latency_ms": 0.138}
+{"id": "sroie-train-0319", "fields": {"merchant": "MENTAI INITIAL SDN BHD", "date": "2018-04-21", "total": 41.52}, "ok": true, "raw": "", "latency_ms": 0.176}
+{"id": "sroie-train-0320", "fields": {"merchant": "THE", "date": "2018-05-04", "total": 20.4}, "ok": true, "raw": "", "latency_ms": 0.166}
+{"id": "sroie-train-0321", "fields": {"merchant": "HAXINCONE RESOURCES SDN BHD", "date": "2018-04-20", "total": 3.7}, "ok": true, "raw": "", "latency_ms": 0.184}
+{"id": "sroie-train-0322", "fields": {"merchant": "MAXINCOME RESOURCES SDN BHD", "date": "2018-04-16", "total": 18.8}, "ok": true, "raw": "", "latency_ms": 0.187}
+{"id": "sroie-train-0323", "fields": {"merchant": "R&C VENTURE SDN BHD", "date": "2018-04-19", "total": 9.5}, "ok": true, "raw": "", "latency_ms": 0.117}
+{"id": "sroie-train-0324", "fields": {"merchant": "AA PHARMACY", "date": "2017-10-29", "total": 28.9}, "ok": true, "raw": "", "latency_ms": 0.147}
+{"id": "sroie-train-0325", "fields": {"merchant": "DIGI TELECOMMUNICATIONS SDN BHD", "date": "2017-10-13", "total": 234.4}, "ok": true, "raw": "", "latency_ms": 0.186}
+{"id": "sroie-train-0326", "fields": {"merchant": "KHIAM AIK CHAN SDN BHD", "date": "2017-09-25", "total": 28.4}, "ok": true, "raw": "", "latency_ms": 0.124}
+{"id": "sroie-train-0327", "fields": {"merchant": "AA PHARMACY", "date": "2017-08-11", "total": 78.1}, "ok": true, "raw": "", "latency_ms": 0.184}
+{"id": "sroie-train-0328", "fields": {"merchant": "GARDENIA BAKERIES (KI ) SDN BHD", "date": "2017-07-21", "total": 33.05}, "ok": true, "raw": "", "latency_ms": 0.229}
+{"id": "sroie-train-0329", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-08-30", "total": 53.14}, "ok": true, "raw": "", "latency_ms": 0.222}
+{"id": "sroie-train-0330", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-07-30", "total": 20.21}, "ok": true, "raw": "", "latency_ms": 0.229}
+{"id": "sroie-train-0331", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-07-27", "total": 94.19}, "ok": true, "raw": "", "latency_ms": 0.23}
+{"id": "sroie-train-0332", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-07-25", "total": 24.83}, "ok": true, "raw": "", "latency_ms": 0.221}
+{"id": "sroie-train-0333", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-07-24", "total": 27.1}, "ok": true, "raw": "", "latency_ms": 0.247}
+{"id": "sroie-train-0334", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-08-25", "total": 36.36}, "ok": true, "raw": "", "latency_ms": 0.278}
+{"id": "sroie-train-0335", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-08-28", "total": 41.44}, "ok": true, "raw": "", "latency_ms": 0.227}
+{"id": "sroie-train-0336", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-08-24", "total": 39.78}, "ok": true, "raw": "", "latency_ms": 0.387}
+{"id": "sroie-train-0337", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-08-21", "total": 73.55}, "ok": true, "raw": "", "latency_ms": 0.61}
+{"id": "sroie-train-0338", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-08-19", "total": 50.6}, "ok": true, "raw": "", "latency_ms": 0.307}
+{"id": "sroie-train-0339", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-08-17", "total": 7.97}, "ok": true, "raw": "", "latency_ms": 1.328}
+{"id": "sroie-train-0340", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-08-06", "total": 68.41}, "ok": true, "raw": "", "latency_ms": 5.581}
+{"id": "sroie-train-0341", "fields": {"merchant": "MAKASSAR FRESH MARKET S/B.", "date": "2017-08-05", "total": 40.0}, "ok": true, "raw": "", "latency_ms": 0.236}
+{"id": "sroie-train-0342", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-08-05", "total": 19.31}, "ok": true, "raw": "", "latency_ms": 0.225}
+{"id": "sroie-train-0343", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-08-03", "total": 51.88}, "ok": true, "raw": "", "latency_ms": 0.243}
+{"id": "sroie-train-0344", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-05", "total": 54.15}, "ok": true, "raw": "", "latency_ms": 1.308}
+{"id": "sroie-train-0345", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-03", "total": 29.59}, "ok": true, "raw": "", "latency_ms": 1.286}
+{"id": "sroie-train-0346", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-30", "total": 26.8}, "ok": true, "raw": "", "latency_ms": 0.871}
+{"id": "sroie-train-0347", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-29", "total": 12.98}, "ok": true, "raw": "", "latency_ms": 2.174}
+{"id": "sroie-train-0348", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-28", "total": 48.04}, "ok": true, "raw": "", "latency_ms": 0.243}
+{"id": "sroie-train-0349", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-25", "total": 36.55}, "ok": true, "raw": "", "latency_ms": 1.018}
+{"id": "sroie-train-0350", "fields": {"merchant": "PINGHWAI TRADING SDN BHD", "date": "2017-09-23", "total": 1007.5}, "ok": true, "raw": "", "latency_ms": 0.221}
+{"id": "sroie-train-0351", "fields": {"merchant": "PINGHWAI TRADING SDN BHD", "date": "2017-09-30", "total": 616.6}, "ok": true, "raw": "", "latency_ms": 0.171}
+{"id": "sroie-train-0352", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-19", "total": 22.58}, "ok": true, "raw": "", "latency_ms": 0.269}
+{"id": "sroie-train-0353", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-18", "total": 5.9}, "ok": true, "raw": "", "latency_ms": 0.42}
+{"id": "sroie-train-0354", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-17", "total": 40.18}, "ok": true, "raw": "", "latency_ms": 0.589}
+{"id": "sroie-train-0355", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-16", "total": 3.21}, "ok": true, "raw": "", "latency_ms": 4.504}
+{"id": "sroie-train-0356", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-11", "total": 65.5}, "ok": true, "raw": "", "latency_ms": 2.672}
+{"id": "sroie-train-0357", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-09-08", "total": 23.2}, "ok": true, "raw": "", "latency_ms": 0.251}
+{"id": "sroie-train-0358", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-30", "total": 62.6}, "ok": true, "raw": "", "latency_ms": 0.233}
+{"id": "sroie-train-0359", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-20", "total": 14.79}, "ok": true, "raw": "", "latency_ms": 0.212}
+{"id": "sroie-train-0360", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-24", "total": 41.87}, "ok": true, "raw": "", "latency_ms": 0.218}
+{"id": "sroie-train-0361", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-18", "total": 31.05}, "ok": true, "raw": "", "latency_ms": 0.537}
+{"id": "sroie-train-0362", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-23", "total": 39.87}, "ok": true, "raw": "", "latency_ms": 0.264}
+{"id": "sroie-train-0363", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-29", "total": 58.86}, "ok": true, "raw": "", "latency_ms": 1.249}
+{"id": "sroie-train-0364", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-25", "total": 35.01}, "ok": true, "raw": "", "latency_ms": 0.233}
+{"id": "sroie-train-0365", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-22", "total": 34.21}, "ok": true, "raw": "", "latency_ms": 0.597}
+{"id": "sroie-train-0366", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-19", "total": 68.63}, "ok": true, "raw": "", "latency_ms": 0.223}
+{"id": "sroie-train-0367", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-17", "total": 110.46}, "ok": true, "raw": "", "latency_ms": 0.544}
+{"id": "sroie-train-0368", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-15", "total": 23.56}, "ok": true, "raw": "", "latency_ms": 0.425}
+{"id": "sroie-train-0369", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-14", "total": 33.8}, "ok": true, "raw": "", "latency_ms": 0.22}
+{"id": "sroie-train-0370", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-12", "total": 59.54}, "ok": true, "raw": "", "latency_ms": 0.428}
+{"id": "sroie-train-0371", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-10", "total": 27.2}, "ok": true, "raw": "", "latency_ms": 1.137}
+{"id": "sroie-train-0372", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-09", "total": 60.24}, "ok": true, "raw": "", "latency_ms": 0.244}
+{"id": "sroie-train-0373", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-08", "total": 46.06}, "ok": true, "raw": "", "latency_ms": 1.258}
+{"id": "sroie-train-0374", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-05", "total": 51.42}, "ok": true, "raw": "", "latency_ms": 15.794}
+{"id": "sroie-train-0375", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-01", "total": 31.32}, "ok": true, "raw": "", "latency_ms": 1.371}
+{"id": "sroie-train-0376", "fields": {"merchant": "GARDENIA BAKERIES (KL) SDN BHD", "date": "2017-10-26", "total": 54.19}, "ok": true, "raw": "", "latency_ms": 1.415}
+{"id": "sroie-train-0377", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2016-04-06", "total": 8.6}, "ok": true, "raw": "", "latency_ms": 0.814}
+{"id": "sroie-train-0378", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2016-04-17", "total": 3.3}, "ok": true, "raw": "", "latency_ms": 0.338}
+{"id": "sroie-train-0379", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2016-04-17", "total": 22.9}, "ok": true, "raw": "", "latency_ms": 0.288}
+{"id": "sroie-train-0380", "fields": {"merchant": "99 SPEED MART S/B", "date": "2016-12-14", "total": 61.65}, "ok": true, "raw": "", "latency_ms": 0.258}
+{"id": "sroie-train-0381", "fields": {"merchant": "COSWAY (M) SDN BHD", "date": "2016-12-06", "total": 6.33}, "ok": true, "raw": "", "latency_ms": 0.768}
+{"id": "sroie-train-0382", "fields": {"merchant": "HAI-O RAYA BHD", "date": "2016-12-15", "total": 47.7}, "ok": true, "raw": "", "latency_ms": 0.402}
+{"id": "sroie-train-0383", "fields": {"merchant": "GREEN LANE PHARMACY SDN BHD", "date": "2016-12-13", "total": 180.1}, "ok": true, "raw": "", "latency_ms": 0.227}
+{"id": "sroie-train-0384", "fields": {"merchant": "99 SPEED MART S/B", "date": "2016-11-21", "total": 31.8}, "ok": true, "raw": "", "latency_ms": 0.209}
+{"id": "sroie-train-0385", "fields": {"merchant": "99 SPEED MART S/B", "date": "2016-12-05", "total": 15.9}, "ok": true, "raw": "", "latency_ms": 0.304}
+{"id": "sroie-train-0386", "fields": {"merchant": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "2016-02-11", "total": 2.56}, "ok": true, "raw": "", "latency_ms": 0.535}
+{"id": "sroie-train-0387", "fields": {"merchant": "99 SPEED MART S/B", "date": "2016-02-03", "total": 82.8}, "ok": true, "raw": "", "latency_ms": 0.342}
+{"id": "sroie-train-0388", "fields": {"merchant": "OWN BY: CHEF LEE SDN BHD", "date": "2016-02-13", "total": 96.2}, "ok": true, "raw": "", "latency_ms": 0.365}
+{"id": "sroie-train-0389", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2016-01-25", "total": 21.0}, "ok": true, "raw": "", "latency_ms": 0.27}
+{"id": "sroie-train-0390", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2016-01-24", "total": 57.4}, "ok": true, "raw": "", "latency_ms": 0.736}
+{"id": "sroie-train-0391", "fields": {"merchant": "99 SPEED MART S/B", "date": "2016-01-24", "total": 13.58}, "ok": true, "raw": "", "latency_ms": 0.159}
+{"id": "sroie-train-0392", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2016-01-08", "total": 64.7}, "ok": true, "raw": "", "latency_ms": 0.639}
+{"id": "sroie-train-0393", "fields": {"merchant": "GOLDEN ARCHES RESTAURANTS SDN BHD", "date": "2016-07-24", "total": 28.2}, "ok": true, "raw": "", "latency_ms": 1.06}
+{"id": "sroie-train-0394", "fields": {"merchant": "99 SPEED MART S/B", "date": "2016-06-30", "total": 27.28}, "ok": true, "raw": "", "latency_ms": 0.73}
+{"id": "sroie-train-0395", "fields": {"merchant": "YAM FRESH", "date": "2016-07-31", "total": 8.35}, "ok": true, "raw": "", "latency_ms": 5.331}
+{"id": "sroie-train-0396", "fields": {"merchant": "FOUR QUARTERS SDN BHD", "date": "2016-07-06", "total": 43.9}, "ok": true, "raw": "", "latency_ms": 0.749}
+{"id": "sroie-train-0397", "fields": {"merchant": "ECOSWAY.COM SDN BHD", "date": "2016-07-29", "total": 4.43}, "ok": true, "raw": "", "latency_ms": 4.1}
+{"id": "sroie-train-0398", "fields": {"merchant": "99 SPEED MART S/B", "date": "2016-06-04", "total": 2.1}, "ok": true, "raw": "", "latency_ms": 0.463}
+{"id": "sroie-train-0399", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2016-06-07", "total": 13.3}, "ok": true, "raw": "", "latency_ms": 0.304}
+{"id": "sroie-train-0400", "fields": {"merchant": "SIN THYE & COMPANY", "date": "2016-02-28", "total": 110.0}, "ok": true, "raw": "", "latency_ms": 1.749}
+{"id": "sroie-train-0401", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2016-04-22", "total": 12.5}, "ok": true, "raw": "", "latency_ms": 0.356}
+{"id": "sroie-train-0402", "fields": {"merchant": "NADEJE PLATINUM SDN BHD", "date": "2016-05-01", "total": 51.3}, "ok": true, "raw": "", "latency_ms": 1.122}
+{"id": "sroie-train-0403", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2016-04-22", "total": 68.1}, "ok": true, "raw": "", "latency_ms": 1.208}
+{"id": "sroie-train-0404", "fields": {"merchant": "ANEKA INTERTRADE MARKETING SDN BHD", "date": "2016-05-19", "total": 6.83}, "ok": true, "raw": "", "latency_ms": 1.266}
+{"id": "sroie-train-0405", "fields": {"merchant": "99 SPEED MART S/B", "date": "2016-05-11", "total": 177.22}, "ok": true, "raw": "", "latency_ms": 0.315}
+{"id": "sroie-train-0406", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2016-05-22", "total": 21.5}, "ok": true, "raw": "", "latency_ms": 0.236}
+{"id": "sroie-train-0407", "fields": {"merchant": "BEST DENKI 1 UTAMA", "date": "2016-05-01", "total": 89.0}, "ok": true, "raw": "", "latency_ms": 0.325}
+{"id": "sroie-train-0408", "fields": {"merchant": "EDEN IMPRESSION SDN BHD", "date": "2016-10-20", "total": 9.75}, "ok": true, "raw": "", "latency_ms": 0.171}
+{"id": "sroie-train-0409", "fields": {"merchant": "UROKO JAPANESE CUISINE SDN BHD", "date": "2018-05-14", "total": 87.1}, "ok": true, "raw": "", "latency_ms": 0.28}
+{"id": "sroie-train-0410", "fields": {"merchant": "FACE TO FACE NOODLE HOUSE", "date": "2018-05-21", "total": 31.6}, "ok": true, "raw": "", "latency_ms": 0.299}
+{"id": "sroie-train-0411", "fields": {"merchant": "EIGHT OUNCE", "date": "2018-05-24", "total": 39.9}, "ok": true, "raw": "", "latency_ms": 0.295}
+{"id": "sroie-train-0412", "fields": {"merchant": "SKCA HARDWARE & TIMBER SDN. BHD.", "date": "2017-11-01", "total": 142.0}, "ok": true, "raw": "", "latency_ms": 0.995}
+{"id": "sroie-train-0413", "fields": {"merchant": "ANN GIAP TRADING SDN BHD", "date": "2017-09-30", "total": 66.0}, "ok": true, "raw": "", "latency_ms": 0.618}
+{"id": "sroie-train-0414", "fields": {"merchant": "KEDAI UHAT DAN RUNCIT CHONG HWA", "date": "2016-10-03", "total": 33.9}, "ok": true, "raw": "", "latency_ms": 0.311}
+{"id": "sroie-train-0415", "fields": {"merchant": "99 SPEED MART S/B", "date": "2017-08-14", "total": 14.38}, "ok": true, "raw": "", "latency_ms": 0.186}
+{"id": "sroie-train-0416", "fields": {"merchant": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "2017-07-07", "total": 13.78}, "ok": true, "raw": "", "latency_ms": 0.3}
+{"id": "sroie-train-0417", "fields": {"merchant": "K STATIONERY & OFFICE SUPPLIES", "date": "2017-07-15", "total": 148.0}, "ok": true, "raw": "", "latency_ms": 0.12}
+{"id": "sroie-train-0418", "fields": {"merchant": "SDN BHD", "date": "2017-12-11", "total": 31.47}, "ok": true, "raw": "", "latency_ms": 0.254}
+{"id": "sroie-train-0419", "fields": {"merchant": "BECON ENTERPRISE SDN BHD", "date": "2017-09-13", "total": 247.55}, "ok": true, "raw": "", "latency_ms": 5.103}
+{"id": "sroie-train-0420", "fields": {"merchant": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "2018-05-18", "total": 2.28}, "ok": true, "raw": "", "latency_ms": 0.389}
+{"id": "sroie-train-0421", "fields": {"merchant": "GUARDIAN HEALTH AND BEAUTY SDN BHD", "date": "2018-05-24", "total": 4.5}, "ok": true, "raw": "", "latency_ms": 0.33}
+{"id": "sroie-train-0422", "fields": {"merchant": "ECO-SHOP MARKETING SDN BHD", "date": "2018-02-26", "total": 16.31}, "ok": true, "raw": "", "latency_ms": 0.251}
+{"id": "sroie-train-0423", "fields": {"merchant": "DE MAXIMUM THAI EXPRESS SDN BHD", "date": "2018-05-17", "total": 30.7}, "ok": true, "raw": "", "latency_ms": 0.204}
+{"id": "sroie-train-0424", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-15", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.212}
+{"id": "sroie-train-0425", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-30", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.302}
+{"id": "sroie-train-0426", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-05-27", "total": 99.9}, "ok": true, "raw": "", "latency_ms": 2.324}
+{"id": "sroie-train-0427", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-05-11", "total": 476.8}, "ok": true, "raw": "", "latency_ms": 0.711}
+{"id": "sroie-train-0428", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-16", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.228}
+{"id": "sroie-train-0429", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-14", "total": 8.9}, "ok": true, "raw": "", "latency_ms": 0.177}
+{"id": "sroie-train-0430", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-07", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.171}
+{"id": "sroie-train-0431", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-10", "total": 10.3}, "ok": true, "raw": "", "latency_ms": 0.354}
+{"id": "sroie-train-0432", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-09", "total": 6.6}, "ok": true, "raw": "", "latency_ms": 0.237}
+{"id": "sroie-train-0433", "fields": {"merchant": "THE TOAST F&B SDN BHD", "date": "2018-05-11", "total": 31.0}, "ok": true, "raw": "", "latency_ms": 0.192}
+{"id": "sroie-train-0434", "fields": {"merchant": "DE LUXE CIRCLE FRESH MART SDN BHD", "date": "2018-05-12", "total": 12.0}, "ok": true, "raw": "", "latency_ms": 1.388}
+{"id": "sroie-train-0435", "fields": {"merchant": "VERBENA CONFECTIONERY SDN BHD", "date": "2018-05-12", "total": 75.7}, "ok": true, "raw": "", "latency_ms": 0.392}
+{"id": "sroie-train-0436", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-22", "total": 11.4}, "ok": true, "raw": "", "latency_ms": 0.956}
+{"id": "sroie-train-0437", "fields": {"merchant": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "2018-05-25", "total": 11.1}, "ok": true, "raw": "", "latency_ms": 1.62}
+{"id": "sroie-train-0438", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-24", "total": 8.4}, "ok": true, "raw": "", "latency_ms": 0.323}
+{"id": "sroie-train-0439", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-27", "total": 10.7}, "ok": true, "raw": "", "latency_ms": 7.298}
+{"id": "sroie-train-0440", "fields": {"merchant": "DONINO'S PIZZA", "date": "2018-05-08", "total": 6.7}, "ok": true, "raw": "", "latency_ms": 1.08}
+{"id": "sroie-train-0441", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-06", "total": 31.2}, "ok": true, "raw": "", "latency_ms": 1.133}
+{"id": "sroie-train-0442", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-11", "total": 10.0}, "ok": true, "raw": "", "latency_ms": 0.443}
+{"id": "sroie-train-0443", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-19", "total": 15.4}, "ok": true, "raw": "", "latency_ms": 1.404}
+{"id": "sroie-train-0444", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-19", "total": 34.8}, "ok": true, "raw": "", "latency_ms": 2.853}
+{"id": "sroie-train-0445", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-19", "total": 34.8}, "ok": true, "raw": "", "latency_ms": 1.437}
+{"id": "sroie-train-0446", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-25", "total": 48.1}, "ok": true, "raw": "", "latency_ms": 0.432}
+{"id": "sroie-train-0447", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-26", "total": 2.1}, "ok": true, "raw": "", "latency_ms": 0.8}
+{"id": "sroie-train-0448", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-27", "total": 38.0}, "ok": true, "raw": "", "latency_ms": 0.229}
+{"id": "sroie-train-0449", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-04-28", "total": 26.1}, "ok": true, "raw": "", "latency_ms": 11.545}
+{"id": "sroie-train-0450", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-28", "total": 53.2}, "ok": true, "raw": "", "latency_ms": 0.471}
+{"id": "sroie-train-0451", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-30", "total": 5.0}, "ok": true, "raw": "", "latency_ms": 0.258}
+{"id": "sroie-train-0452", "fields": {"merchant": "S&Y STATIONERY", "date": "2017-01-05", "total": 72.0}, "ok": true, "raw": "", "latency_ms": 0.397}
+{"id": "sroie-train-0453", "fields": {"merchant": "99 SPEED MART S/B", "date": "2017-02-07", "total": 37.44}, "ok": true, "raw": "", "latency_ms": 0.199}
+{"id": "sroie-train-0454", "fields": {"merchant": "ENW HARDWARE CENTRE (M) SDN. BHD.", "date": "2018-04-13", "total": 27.0}, "ok": true, "raw": "", "latency_ms": 0.221}
+{"id": "sroie-train-0455", "fields": {"merchant": "ENW HARDWARE CENTRE (M) SDN. BHD.", "date": "2018-04-14", "total": 156.0}, "ok": true, "raw": "", "latency_ms": 0.333}
+{"id": "sroie-train-0456", "fields": {"merchant": "ENW HARDWARE CENTRE (M) SDN. BHD.", "date": "2018-04-09", "total": 51.0}, "ok": true, "raw": "", "latency_ms": 0.347}
+{"id": "sroie-train-0457", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-04-27", "total": 23.0}, "ok": true, "raw": "", "latency_ms": 0.276}
+{"id": "sroie-train-0458", "fields": {"merchant": "KFA SUPPLY", "date": "2018-05-27", "total": 11.6}, "ok": true, "raw": "", "latency_ms": 1.107}
+{"id": "sroie-train-0459", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-13", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 17.02}
+{"id": "sroie-train-0460", "fields": {"merchant": "DIMILIKI OLEH T PLUS F&B SDN. BHD.", "date": "2018-05-11", "total": 9.45}, "ok": true, "raw": "", "latency_ms": 10.546}
+{"id": "sroie-train-0461", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-05-05", "total": 11.2}, "ok": true, "raw": "", "latency_ms": 0.33}
+{"id": "sroie-train-0462", "fields": {"merchant": "DIMILIKI OLEH : DOVE HOLDINGS SDN BHD", "date": "2018-05-26", "total": 164.8}, "ok": true, "raw": "", "latency_ms": 0.209}
+{"id": "sroie-train-0463", "fields": {"merchant": "OLD TOWN KOPITIAM SDN BHD", "date": "2018-05-05", "total": 28.5}, "ok": true, "raw": "", "latency_ms": 0.23}
+{"id": "sroie-train-0464", "fields": {"merchant": "THE MARCO POLO KITCH", "date": "2018-05-06", "total": 15.15}, "ok": true, "raw": "", "latency_ms": 0.169}
+{"id": "sroie-train-0465", "fields": {"merchant": "WARAKUYA PERMAS CITY SDN BHD", "date": "2018-05-07", "total": 24.4}, "ok": true, "raw": "", "latency_ms": 0.13}
+{"id": "sroie-train-0466", "fields": {"merchant": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "2018-05-21", "total": 70.3}, "ok": true, "raw": "", "latency_ms": 0.346}
+{"id": "sroie-train-0467", "fields": {"merchant": "FARMASI LIGAMAS", "date": "2018-05-20", "total": 25.0}, "ok": true, "raw": "", "latency_ms": 0.183}
+{"id": "sroie-train-0468", "fields": {"merchant": "SWC ENTERPRISE SDN BHD", "date": "2018-03-23", "total": 41.2}, "ok": true, "raw": "", "latency_ms": 0.215}
+{"id": "sroie-train-0469", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-05-22", "total": 35.0}, "ok": true, "raw": "", "latency_ms": 0.27}
+{"id": "sroie-train-0470", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-09-05", "total": 14.9}, "ok": true, "raw": "", "latency_ms": 0.682}
+{"id": "sroie-train-0471", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-04-10", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.276}
+{"id": "sroie-train-0472", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-04-18", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.199}
+{"id": "sroie-train-0473", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-04-18", "total": 3.0}, "ok": true, "raw": "", "latency_ms": 0.183}
+{"id": "sroie-train-0474", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-05-07", "total": 43.7}, "ok": true, "raw": "", "latency_ms": 0.214}
+{"id": "sroie-train-0475", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-04-04", "total": 14.9}, "ok": true, "raw": "", "latency_ms": 0.236}
+{"id": "sroie-train-0476", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-07-05", "total": 2.0}, "ok": true, "raw": "", "latency_ms": 0.185}
+{"id": "sroie-train-0477", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-08-12", "total": 3.0}, "ok": true, "raw": "", "latency_ms": 0.179}
+{"id": "sroie-train-0478", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-05-24", "total": 5.8}, "ok": true, "raw": "", "latency_ms": 0.182}
+{"id": "sroie-train-0479", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-07-24", "total": 5.8}, "ok": true, "raw": "", "latency_ms": 0.194}
+{"id": "sroie-train-0480", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-12-14", "total": 36.0}, "ok": true, "raw": "", "latency_ms": 0.425}
+{"id": "sroie-train-0481", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-10-31", "total": 3.9}, "ok": true, "raw": "", "latency_ms": 0.203}
+{"id": "sroie-train-0482", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-11-01", "total": 33.5}, "ok": true, "raw": "", "latency_ms": 0.229}
+{"id": "sroie-train-0483", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-11-07", "total": 2.0}, "ok": true, "raw": "", "latency_ms": 0.207}
+{"id": "sroie-train-0484", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-11-18", "total": 9.3}, "ok": true, "raw": "", "latency_ms": 1.067}
+{"id": "sroie-train-0485", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-09-20", "total": 12.0}, "ok": true, "raw": "", "latency_ms": 0.369}
+{"id": "sroie-train-0486", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-10-20", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.18}
+{"id": "sroie-train-0487", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-09-18", "total": 12.4}, "ok": true, "raw": "", "latency_ms": 0.197}
+{"id": "sroie-train-0488", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-09-06", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.165}
+{"id": "sroie-train-0489", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-10-27", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.179}
+{"id": "sroie-train-0490", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-11-06", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 5.767}
+{"id": "sroie-train-0491", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-12-28", "total": 46.9}, "ok": true, "raw": "", "latency_ms": 0.448}
+{"id": "sroie-train-0492", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-03-21", "total": 10.0}, "ok": true, "raw": "", "latency_ms": 0.594}
+{"id": "sroie-train-0493", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-03-28", "total": 16.5}, "ok": true, "raw": "", "latency_ms": 0.243}
+{"id": "sroie-train-0494", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-07-18", "total": 35.0}, "ok": true, "raw": "", "latency_ms": 0.215}
+{"id": "sroie-train-0495", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-07-15", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.286}
+{"id": "sroie-train-0496", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-07-06", "total": 4.5}, "ok": true, "raw": "", "latency_ms": 0.203}
+{"id": "sroie-train-0497", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-07-08", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.184}
+{"id": "sroie-train-0498", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-07-19", "total": 5.0}, "ok": true, "raw": "", "latency_ms": 0.283}
+{"id": "sroie-train-0499", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-07-19", "total": 5.0}, "ok": true, "raw": "", "latency_ms": 0.211}
+{"id": "sroie-train-0500", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-12-02", "total": 8.7}, "ok": true, "raw": "", "latency_ms": 0.194}
+{"id": "sroie-train-0501", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-11-26", "total": 9.3}, "ok": true, "raw": "", "latency_ms": 0.199}
+{"id": "sroie-train-0502", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-11-29", "total": 33.6}, "ok": true, "raw": "", "latency_ms": 0.212}
+{"id": "sroie-train-0503", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-12-04", "total": 3.9}, "ok": true, "raw": "", "latency_ms": 0.194}
+{"id": "sroie-train-0504", "fields": {"merchant": "SANYU STATIONERY SHOP", "date": "2017-12-11", "total": 7.0}, "ok": true, "raw": "", "latency_ms": 0.189}
+{"id": "sroie-train-0505", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-07-13", "total": 4.0}, "ok": true, "raw": "", "latency_ms": 0.172}
+{"id": "sroie-train-0506", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-09-28", "total": 14.0}, "ok": true, "raw": "", "latency_ms": 0.168}
+{"id": "sroie-train-0507", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-03-30", "total": 6.0}, "ok": true, "raw": "", "latency_ms": 0.166}
+{"id": "sroie-train-0508", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-11-15", "total": 16.0}, "ok": true, "raw": "", "latency_ms": 0.164}
+{"id": "sroie-train-0509", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-09-12", "total": 30.0}, "ok": true, "raw": "", "latency_ms": 0.165}
+{"id": "sroie-train-0510", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-12-13", "total": 24.0}, "ok": true, "raw": "", "latency_ms": 0.166}
+{"id": "sroie-train-0511", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-12-29", "total": 7.0}, "ok": true, "raw": "", "latency_ms": 0.162}
+{"id": "sroie-train-0512", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-09-15", "total": 24.0}, "ok": true, "raw": "", "latency_ms": 0.146}
+{"id": "sroie-train-0513", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-05-10", "total": 16.0}, "ok": true, "raw": "", "latency_ms": 0.162}
+{"id": "sroie-train-0514", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-12-25", "total": 2.5}, "ok": true, "raw": "", "latency_ms": 0.173}
+{"id": "sroie-train-0515", "fields": {"merchant": "AIK HUAT HARDWARE", "date": "2017-09-04", "total": 28.0}, "ok": true, "raw": "", "latency_ms": 0.163}
+{"id": "sroie-train-0516", "fields": {"merchant": "FY EAGLE ENTERPRISE", "date": "2018-05-24", "total": 52.0}, "ok": true, "raw": "", "latency_ms": 0.149}
+{"id": "sroie-train-0517", "fields": {"merchant": "TQ FOR SHOPPING WITH MYNEWS.COM", "date": "2018-06-28", "total": 6.0}, "ok": true, "raw": "", "latency_ms": 0.282}
+{"id": "sroie-train-0518", "fields": {"merchant": "RAPID RAIL SDN BHD", "date": "2018-06-18", "total": 30.0}, "ok": true, "raw": "", "latency_ms": 0.172}
+{"id": "sroie-train-0519", "fields": {"merchant": "ESJAY FUEL ENTERPRISE", "date": "2018-06-30", "total": 50.0}, "ok": true, "raw": "", "latency_ms": 0.193}
+{"id": "sroie-train-0520", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-06-04", "total": 7.7}, "ok": true, "raw": "", "latency_ms": 0.156}
+{"id": "sroie-train-0521", "fields": {"merchant": "WWW.MOONLIGHTCAKE.COM", "date": "2018-06-04", "total": 21.85}, "ok": true, "raw": "", "latency_ms": 0.254}
+{"id": "sroie-train-0522", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-06-09", "total": 7.7}, "ok": true, "raw": "", "latency_ms": 0.67}
+{"id": "sroie-train-0523", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-06-10", "total": 8.5}, "ok": true, "raw": "", "latency_ms": 0.334}
+{"id": "sroie-train-0524", "fields": {"merchant": "WWW.MOONLIGHTCAKE.COM", "date": "2018-06-09", "total": 15.4}, "ok": true, "raw": "", "latency_ms": 0.301}
+{"id": "sroie-train-0525", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-06-10", "total": 127.35}, "ok": true, "raw": "", "latency_ms": 0.635}
+{"id": "sroie-train-0526", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-06-12", "total": 7.7}, "ok": true, "raw": "", "latency_ms": 0.189}
+{"id": "sroie-train-0527", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-06-11", "total": 6.0}, "ok": true, "raw": "", "latency_ms": 0.289}
+{"id": "sroie-train-0528", "fields": {"merchant": "DE LUXE CIRCLE FRESH MART SDN BHD", "date": "2018-06-02", "total": 25.85}, "ok": true, "raw": "", "latency_ms": 0.275}
+{"id": "sroie-train-0529", "fields": {"merchant": "LEMON TREE RESTAURANT", "date": "2018-01-06", "total": 10.3}, "ok": true, "raw": "", "latency_ms": 0.171}
+{"id": "sroie-train-0530", "fields": {"merchant": "PASARAYA CINWA SDN BHD", "date": "2018-06-15", "total": 14.2}, "ok": true, "raw": "", "latency_ms": 0.25}
+{"id": "sroie-train-0531", "fields": {"merchant": "THE TOAST F&B SDN BHD", "date": "2018-06-16", "total": 28.15}, "ok": true, "raw": "", "latency_ms": 0.306}
+{"id": "sroie-train-0532", "fields": {"merchant": "KEDAI RUNCIT ZBH", "date": "2018-06-01", "total": 43.4}, "ok": true, "raw": "", "latency_ms": 0.274}
+{"id": "sroie-train-0533", "fields": {"merchant": "AEON CO. (M) BHD", "date": "2018-06-12", "total": 38.6}, "ok": true, "raw": "", "latency_ms": 0.428}
+{"id": "sroie-train-0534", "fields": {"merchant": "GRANDMA HOMES RESTAURANT", "date": "2018-06-13", "total": 473.3}, "ok": true, "raw": "", "latency_ms": 3.117}
+{"id": "sroie-train-0535", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-06-16", "total": 7.7}, "ok": true, "raw": "", "latency_ms": 0.317}
+{"id": "sroie-train-0536", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-06-18", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.3}
+{"id": "sroie-train-0537", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-06-20", "total": 8.2}, "ok": true, "raw": "", "latency_ms": 0.191}
+{"id": "sroie-train-0538", "fields": {"merchant": "WWW.MOONLIGHTCAKE.COM", "date": "2018-06-20", "total": 14.2}, "ok": true, "raw": "", "latency_ms": 0.232}
+{"id": "sroie-train-0539", "fields": {"merchant": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "2018-06-24", "total": 12.8}, "ok": true, "raw": "", "latency_ms": 0.232}
+{"id": "sroie-train-0540", "fields": {"merchant": "UNIHAKKA INTERNATIONAL SDN BHD", "date": "2018-06-22", "total": 8.5}, "ok": true, "raw": "", "latency_ms": 0.168}
+{"id": "sroie-train-0541", "fields": {"merchant": "IDEAL MENU GROUP SDN BHD", "date": "2018-06-10", "total": 12.0}, "ok": true, "raw": "", "latency_ms": 0.16}
+{"id": "sroie-train-0542", "fields": {"merchant": "LAVENDER CONFECTIONERY & BAKERY S/B", "date": "2018-06-17", "total": 26.5}, "ok": true, "raw": "", "latency_ms": 0.277}
+{"id": "sroie-train-0543", "fields": {"merchant": "PASIR EMAS HARDWARE SDN BHD", "date": "2018-06-23", "total": 36.0}, "ok": true, "raw": "", "latency_ms": 0.204}
+{"id": "sroie-train-0544", "fields": {"merchant": "RESTORAN DE COFFEE O", "date": "2018-04-03", "total": 0.66}, "ok": true, "raw": "", "latency_ms": 0.134}
+{"id": "sroie-train-0545", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-04-04", "total": 7.8}, "ok": true, "raw": "", "latency_ms": 0.161}
+{"id": "sroie-train-0546", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-04-09", "total": 8.6}, "ok": true, "raw": "", "latency_ms": 0.157}
+{"id": "sroie-train-0547", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-05-26", "total": 4.8}, "ok": true, "raw": "", "latency_ms": 0.125}
+{"id": "sroie-train-0548", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-05-05", "total": 19.4}, "ok": true, "raw": "", "latency_ms": 0.132}
+{"id": "sroie-train-0549", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-04-02", "total": 6.7}, "ok": true, "raw": "", "latency_ms": 0.127}
+{"id": "sroie-train-0550", "fields": {"merchant": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "2018-05-11", "total": 18.9}, "ok": true, "raw": "", "latency_ms": 0.31}
+{"id": "sroie-train-0551", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-05-06", "total": 2.4}, "ok": true, "raw": "", "latency_ms": 0.119}
+{"id": "sroie-train-0552", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-05-06", "total": 5.0}, "ok": true, "raw": "", "latency_ms": 0.125}
+{"id": "sroie-train-0553", "fields": {"merchant": "SANG KEE CHERAS RESTAURANT", "date": "2018-05-03", "total": 2.5}, "ok": true, "raw": "", "latency_ms": 0.191}
+{"id": "sroie-train-0554", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-05-28", "total": 2.7}, "ok": true, "raw": "", "latency_ms": 0.263}
+{"id": "sroie-train-0555", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-05-03", "total": 69.2}, "ok": true, "raw": "", "latency_ms": 0.305}
+{"id": "sroie-train-0556", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-30", "total": 4.2}, "ok": true, "raw": "", "latency_ms": 0.168}
+{"id": "sroie-train-0557", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-23", "total": 4.6}, "ok": true, "raw": "", "latency_ms": 0.15}
+{"id": "sroie-train-0558", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-18", "total": 6.5}, "ok": true, "raw": "", "latency_ms": 0.137}
+{"id": "sroie-train-0559", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-12", "total": 4.6}, "ok": true, "raw": "", "latency_ms": 0.183}
+{"id": "sroie-train-0560", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-09", "total": 4.8}, "ok": true, "raw": "", "latency_ms": 0.133}
+{"id": "sroie-train-0561", "fields": {"merchant": "PAPPARICH BMC", "date": "2018-06-15", "total": 17.22}, "ok": true, "raw": "", "latency_ms": 0.222}
+{"id": "sroie-train-0562", "fields": {"merchant": "10 GRAM GOURMET SBN BHD", "date": "2018-06-11", "total": 15.0}, "ok": true, "raw": "", "latency_ms": 0.133}
+{"id": "sroie-train-0563", "fields": {"merchant": "LEONG HENG SHELL SERVICE STATION", "date": "2018-06-20", "total": 50.0}, "ok": true, "raw": "", "latency_ms": 0.258}
+{"id": "sroie-train-0564", "fields": {"merchant": "PROSPER NIAGA", "date": "2018-06-26", "total": 100.0}, "ok": true, "raw": "", "latency_ms": 0.252}
+{"id": "sroie-train-0565", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-01", "total": 4.8}, "ok": true, "raw": "", "latency_ms": 0.106}
+{"id": "sroie-train-0566", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-04", "total": 6.7}, "ok": true, "raw": "", "latency_ms": 0.115}
+{"id": "sroie-train-0567", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-26", "total": 4.6}, "ok": true, "raw": "", "latency_ms": 0.106}
+{"id": "sroie-train-0568", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-26", "total": 4.1}, "ok": true, "raw": "", "latency_ms": 0.108}
+{"id": "sroie-train-0569", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-11", "total": 7.8}, "ok": true, "raw": "", "latency_ms": 0.106}
+{"id": "sroie-train-0570", "fields": {"merchant": "RESTORAN WAN SHENG", "date": "2018-06-20", "total": 9.6}, "ok": true, "raw": "", "latency_ms": 0.164}
+{"id": "sroie-train-0571", "fields": {"merchant": "MIZU MENTAI SDN. BHD.", "date": "2018-06-04", "total": 67.98}, "ok": true, "raw": "", "latency_ms": 0.229}
+{"id": "sroie-train-0572", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2018-06-15", "total": 8.95}, "ok": true, "raw": "", "latency_ms": 0.279}
+{"id": "sroie-train-0573", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2018-06-30", "total": 27.25}, "ok": true, "raw": "", "latency_ms": 0.333}
+{"id": "sroie-train-0574", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-05-02", "total": 23.6}, "ok": true, "raw": "", "latency_ms": 0.222}
+{"id": "sroie-train-0575", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-05-05", "total": 137.15}, "ok": true, "raw": "", "latency_ms": 0.16}
+{"id": "sroie-train-0576", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-05-13", "total": 22.91}, "ok": true, "raw": "", "latency_ms": 0.17}
+{"id": "sroie-train-0577", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-06-04", "total": 23.4}, "ok": true, "raw": "", "latency_ms": 0.148}
+{"id": "sroie-train-0578", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-06-04", "total": 20.9}, "ok": true, "raw": "", "latency_ms": 0.151}
+{"id": "sroie-train-0579", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2018-06-11", "total": 11.25}, "ok": true, "raw": "", "latency_ms": 0.281}
+{"id": "sroie-train-0580", "fields": {"merchant": "MR. D.I.Y. (KUCHAI) SDN BHD", "date": "2018-06-25", "total": 17.45}, "ok": true, "raw": "", "latency_ms": 0.292}
+{"id": "sroie-train-0581", "fields": {"merchant": "FILL IN ENTERPRISE", "date": "2018-06-03", "total": 100.0}, "ok": true, "raw": "", "latency_ms": 0.293}
+{"id": "sroie-train-0582", "fields": {"merchant": "C W KHOO HARDWARE SDN BHD", "date": "2018-05-04", "total": 19.0}, "ok": true, "raw": "", "latency_ms": 0.215}
+{"id": "sroie-train-0583", "fields": {"merchant": "DION REALTIES SDN BHD (CO. NO:20154-T)", "date": "2018-05-30", "total": 5.0}, "ok": true, "raw": "", "latency_ms": 0.199}
+{"id": "sroie-train-0584", "fields": {"merchant": "DION REALTIES SDN BHD (CO. NO:20154-T)", "date": "2018-05-28", "total": 10.0}, "ok": true, "raw": "", "latency_ms": 0.229}
+{"id": "sroie-train-0585", "fields": {"merchant": "SANJUNG REALITI SDN. BHD.", "date": "2018-06-27", "total": 1.5}, "ok": true, "raw": "", "latency_ms": 0.352}
+{"id": "sroie-train-0586", "fields": {"merchant": "C W KHOO HARDWARE SDN BHD", "date": "2018-06-11", "total": 48.0}, "ok": true, "raw": "", "latency_ms": 0.193}
+{"id": "sroie-train-0587", "fields": {"merchant": "DION REALTIES SDN BHD (CO. NO:20154-T)", "date": "2018-06-25", "total": 10.0}, "ok": true, "raw": "", "latency_ms": 0.182}
+{"id": "sroie-train-0588", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-06-17", "total": 8.1}, "ok": true, "raw": "", "latency_ms": 0.512}
+{"id": "sroie-train-0589", "fields": {"merchant": "TQ FOR SHOPPING WITH MYNEWS.COM", "date": "2018-06-29", "total": 7.7}, "ok": true, "raw": "", "latency_ms": 0.416}
+{"id": "sroie-train-0590", "fields": {"merchant": "OGN GROUP SDN BHD", "date": "2018-06-17", "total": 28.31}, "ok": true, "raw": "", "latency_ms": 0.172}
+{"id": "sroie-train-0591", "fields": {"merchant": "OGN GROUP SDN BHD", "date": "2018-06-24", "total": 52.4}, "ok": true, "raw": "", "latency_ms": 0.167}
+{"id": "sroie-train-0592", "fields": {"merchant": "PANDAH INDAH PULAU KETAM RESTAURANT", "date": "2018-04-30", "total": 93.0}, "ok": true, "raw": "", "latency_ms": 0.111}
+{"id": "sroie-train-0593", "fields": {"merchant": "RESTAURANT JIAWEI", "date": "2018-05-11", "total": 27.0}, "ok": true, "raw": "", "latency_ms": 0.112}
+{"id": "sroie-train-0594", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-05-03", "total": 19.9}, "ok": true, "raw": "", "latency_ms": 0.155}
+{"id": "sroie-train-0595", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-04-28", "total": 65.72}, "ok": true, "raw": "", "latency_ms": 0.159}
+{"id": "sroie-train-0596", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-06-05", "total": 52.0}, "ok": true, "raw": "", "latency_ms": 0.143}
+{"id": "sroie-train-0597", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-05-22", "total": 71.02}, "ok": true, "raw": "", "latency_ms": 0.155}
+{"id": "sroie-train-0598", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-05-28", "total": 112.36}, "ok": true, "raw": "", "latency_ms": 0.176}
+{"id": "sroie-train-0599", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-05-19", "total": 42.4}, "ok": true, "raw": "", "latency_ms": 0.183}
+{"id": "sroie-train-0600", "fields": {"merchant": "MEGAH RETAIL SDN BHD", "date": "2018-05-09", "total": 4.7}, "ok": true, "raw": "", "latency_ms": 0.249}
+{"id": "sroie-train-0601", "fields": {"merchant": "99 SPEED MART S/B", "date": "2018-11-28", "total": 27.9}, "ok": true, "raw": "", "latency_ms": 0.558}
+{"id": "sroie-train-0602", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-04-20", "total": 87.45}, "ok": true, "raw": "", "latency_ms": 1.817}
+{"id": "sroie-train-0603", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-04-17", "total": 190.8}, "ok": true, "raw": "", "latency_ms": 0.375}
+{"id": "sroie-train-0604", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-05-26", "total": 121.9}, "ok": true, "raw": "", "latency_ms": 0.183}
+{"id": "sroie-train-0605", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-05-03", "total": 178.08}, "ok": true, "raw": "", "latency_ms": 0.202}
+{"id": "sroie-train-0606", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-05-02", "total": 361.46}, "ok": true, "raw": "", "latency_ms": 0.188}
+{"id": "sroie-train-0607", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-04-30", "total": 404.39}, "ok": true, "raw": "", "latency_ms": 0.179}
+{"id": "sroie-train-0608", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-05-23", "total": 162.71}, "ok": true, "raw": "", "latency_ms": 0.177}
+{"id": "sroie-train-0609", "fields": {"merchant": "KEDAI PAPAN YEW CHUAN", "date": "2018-05-11", "total": 68.9}, "ok": true, "raw": "", "latency_ms": 0.162}
+{"id": "sroie-train-0610", "fields": {"merchant": "GH DISTRIBUTOR & MARKETING SDN BHD", "date": "2018-06-20", "total": 85.2}, "ok": true, "raw": "", "latency_ms": 0.153}
+{"id": "sroie-train-0611", "fields": {"merchant": "AMTECH ELECTRICAL SUPPLIES", "date": "2018-06-27", "total": 150.0}, "ok": true, "raw": "", "latency_ms": 0.226}
+{"id": "sroie-train-0612", "fields": {"merchant": "KT WONG TRADING", "date": "2018-06-09", "total": 489.3}, "ok": true, "raw": "", "latency_ms": 0.129}
+{"id": "sroie-train-0613", "fields": {"merchant": "CO. (M) SDN BHD", "date": "2018-04-03", "total": 7.3}, "ok": true, "raw": "", "latency_ms": 0.191}
+{"id": "sroie-train-0614", "fields": {"merchant": "OCEAN LC PACKAGING ENTERPRISE", "date": "2018-06-27", "total": 152.0}, "ok": true, "raw": "", "latency_ms": 0.146}
+{"id": "sroie-train-0615", "fields": {"merchant": "MR. D.I.Y. (M) SDN BHD", "date": "2018-07-15", "total": 7.15}, "ok": true, "raw": "", "latency_ms": 0.236}
+{"id": "sroie-train-0616", "fields": {"merchant": "(SEMENYIH) SDN BHD", "date": "2018-07-03", "total": 30.45}, "ok": true, "raw": "", "latency_ms": 0.152}
+{"id": "sroie-train-0617", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-06-14", "total": 59.0}, "ok": true, "raw": "", "latency_ms": 0.144}
+{"id": "sroie-train-0618", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-06-13", "total": 35.0}, "ok": true, "raw": "", "latency_ms": 0.138}
+{"id": "sroie-train-0619", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-05-30", "total": 87.45}, "ok": true, "raw": "", "latency_ms": 0.144}
+{"id": "sroie-train-0620", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-06-17", "total": 58.0}, "ok": true, "raw": "", "latency_ms": 0.211}
+{"id": "sroie-train-0621", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-06-15", "total": 148.5}, "ok": true, "raw": "", "latency_ms": 0.193}
+{"id": "sroie-train-0622", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-06-20", "total": 38.0}, "ok": true, "raw": "", "latency_ms": 0.159}
+{"id": "sroie-train-0623", "fields": {"merchant": "ONE ONE THREE SEAFOOD RESTAURANT SDN BHD", "date": "2018-06-23", "total": 179.5}, "ok": true, "raw": "", "latency_ms": 0.183}
+{"id": "sroie-train-0624", "fields": {"merchant": "GL HANDICRAFT & TAIL ORING", "date": "2018-03-20", "total": 102.0}, "ok": true, "raw": "", "latency_ms": 0.169}
+{"id": "sroie-train-0625", "fields": {"merchant": "LIAN HING STATIONERY SDN BHD", "date": "2018-03-27", "total": 12.0}, "ok": true, "raw": "", "latency_ms": 0.215}

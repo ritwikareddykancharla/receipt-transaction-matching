@@ -1,0 +1,182 @@
+{
+  "arm": "combined",
+  "category": "picked_other_merchant__receipt_had_no_match",
+  "receipt_id": "sroie-test-0047",
+  "seed": 3,
+  "decoy_rate": 0.25,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "VIVOPAC MARKETING SDN BHD",
+    "date": "2017-01-17",
+    "total": 46.65
+  },
+  "gold_fields": {
+    "merchant": "VIVOPAC MARKETING SDN BHD",
+    "date": "2017-01-17",
+    "total": 46.65
+  },
+  "candidates": [
+    {
+      "id": "T744",
+      "descriptor": "GOLDEN ARCHES RESTAURA KA",
+      "amount": 136.29,
+      "posted": "2017-01-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T879",
+      "descriptor": "AMANO KAJANG",
+      "amount": 18.76,
+      "posted": "2017-01-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T333",
+      "descriptor": "HING STNRY PUCHONG",
+      "amount": 405.65,
+      "posted": "2017-01-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T863",
+      "descriptor": "GOLDEN KEY MAKER PUCHONG",
+      "amount": 23.94,
+      "posted": "2017-01-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T340",
+      "descriptor": "CAKE HOUSE #8264",
+      "amount": 19.39,
+      "posted": "2017-01-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T760",
+      "descriptor": "AMAZON WEB SERVICES",
+      "amount": 61.33,
+      "posted": "2017-01-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T310",
+      "descriptor": "BORONG PINTAR KUALA LUMPU",
+      "amount": 38.32,
+      "posted": "2017-01-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T456",
+      "descriptor": "KEDA PAPAN YEW CHJAN KLAN",
+      "amount": 78.35,
+      "posted": "2017-01-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T244",
+      "descriptor": "LIAN HING STATIONERY KUAL",
+      "amount": 252.74,
+      "posted": "2017-01-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T558",
+      "descriptor": "LIM SENG THO HARDWARE KAJ",
+      "amount": 48.91,
+      "posted": "2017-01-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T660",
+      "descriptor": "SP *YAM FRESH",
+      "amount": 96.58,
+      "posted": "2017-01-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T666",
+      "descriptor": "LIGHTROOM GALLERY #8480",
+      "amount": 87.79,
+      "posted": "2017-01-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T929",
+      "descriptor": "GRAND COMPANIONS KLANG",
+      "amount": 20.73,
+      "posted": "2017-01-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T409",
+      "descriptor": "URBAN IDEA PETALING JAYA",
+      "amount": 23.22,
+      "posted": "2017-01-22",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.45,
+    "cost_usd": 0.0004939,
+    "input_tokens": 1655,
+    "latency_ms": 3317.65,
+    "llm_calls": 1,
+    "llm_reason": "Only amount-plausible charge: 48.91 is about 5% over 46.65, within tip range; posted 2 days later. Merchant match is weak.",
+    "output_tokens": 567,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.701,
+        "date": 0.92,
+        "id": "T558",
+        "merchant": 0.4,
+        "total": 0.642
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T660",
+        "merchant": 0.444,
+        "total": 0.536
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T744",
+        "merchant": 0.412,
+        "total": 0.507
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T456",
+        "merchant": 0.333,
+        "total": 0.5
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T666",
+        "merchant": 0.357,
+        "total": 0.483
+      }
+    ],
+    "txn_id": "T558"
+  },
+  "model_reply": "{\"match\": \"T558\", \"confidence\": 45, \"reason\": \"Only amount-plausible charge: 48.91 is about 5% over 46.65, within tip range; posted 2 days later. Merchant match is weak.\"}",
+  "receipt_ocr_text": "VIVOPAC MARKETING SDN BHD (1070687-M)\n14 JALAN MANIS 4 TAMAN SEGAR 56100 KL\nTEL: 03-91334364 FAX: 03-91310522\nWWW.VIVOPAC.COM\nGST REG: 000565805056\nTAX INVOICE\nDOC # : CS21532619\nDATE : 17/01/2017 01:31:27 PM\nPROMOTER :\nTERMINAL : T02 CASHIER : AI\nDESCRIPTION PRICE DISC AMOUNT TAX\nQTY RM RM CODE\nPP - 14X20 0.04MM\n1.00 PKT * 14.6000 14.60 SR\nPP - 16X26 0.04MM\n1.00 PKT * 14.6000 14.60 SR\n24 X 28 (75HT) RED\n1.00 PKT * 6.0000 6.00 SR\n26 X 33 (85HT) RED\n1.00 PKT * 8.0000 8.00 SR\n1 OPP TAPES\n1.00 PCS * 0.8000 0.80 SR\nITEM COUNT: 5 ITEM QTY: 5.00\nSUB TOTAL (EXCLUSIVE GST) : 44.00\nGST 6% : 2.64\nROUNDING ADJ. : 0.01\nROUNDED TOTAL (RM): 46.65\nCASH 51.65\nCASH CHANGE 5.00\nGST SUMMARY AMOUNT(RM) TAX(RM)\nSR @ 6 % 44.00 2.64\nTERMS & CONDITIONS\nGOODS SOLD ARE NOT REFUNDABLE WITH CASH.\nFOR EXCHANGE OF GOODS SOLD THE FOLLOWING APPLY:\n1. THE ORIGINAL RECEIPT MUST BE PRESENTED\n2. EXCHANGE IS DONE WITHIN 7 DAYS FROM DATE OF RECEIPT\n2. IN GOOD CONDITION AND IN IT'S ORIGINAL PAKCING"
+}

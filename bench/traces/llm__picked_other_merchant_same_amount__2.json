@@ -1,0 +1,194 @@
+{
+  "arm": "llm",
+  "category": "picked_other_merchant_same_amount",
+  "receipt_id": "sroie-test-0169",
+  "seed": 1,
+  "decoy_rate": 0.1,
+  "true_id": "T541",
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "SEGI CASH & CARRY SDN. BHD.",
+    "date": "2017-05-11",
+    "total": 83.55
+  },
+  "candidates": [
+    {
+      "id": "T765",
+      "descriptor": "SYARIKAT PERNIAGAAN GI KA",
+      "amount": 83.55,
+      "posted": "2017-05-11",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T654",
+      "descriptor": "TST* OJCMKTG",
+      "amount": 249.93,
+      "posted": "2017-05-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T262",
+      "descriptor": "POTTERS GARDEN PUCHONG",
+      "amount": 92.83,
+      "posted": "2017-05-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T164",
+      "descriptor": "LET REST SHAH ALAM",
+      "amount": 17.18,
+      "posted": "2017-05-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T557",
+      "descriptor": "SHOPEE MY",
+      "amount": 88.43,
+      "posted": "2017-05-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T240",
+      "descriptor": "URBAN IDEA CHERAS",
+      "amount": 361.14,
+      "posted": "2017-05-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T936",
+      "descriptor": "GREAT ZONE HOUSEH #452",
+      "amount": 71.49,
+      "posted": "2017-05-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T668",
+      "descriptor": "REST WAN SHE KLANG",
+      "amount": 14.5,
+      "posted": "2017-05-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T823",
+      "descriptor": "FOODELICO KAJANG",
+      "amount": 82.38,
+      "posted": "2017-05-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T333",
+      "descriptor": "STARBUCKS KLCC",
+      "amount": 76.39,
+      "posted": "2017-05-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T581",
+      "descriptor": "OJC MARKETING SUBANG JAYA",
+      "amount": 51.68,
+      "posted": "2017-05-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T541",
+      "descriptor": "CASH AND CARRY PUCHONG",
+      "amount": 83.55,
+      "posted": "2017-05-11",
+      "kind": "true",
+      "noise": "exact;lag0;abbrev+drop_first"
+    },
+    {
+      "id": "T687",
+      "descriptor": "AEON #9940",
+      "amount": 131.11,
+      "posted": "2017-05-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T302",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 172.91,
+      "posted": "2017-05-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T887",
+      "descriptor": "PAPPARICH BMC #5943",
+      "amount": 41.7,
+      "posted": "2017-05-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T990",
+      "descriptor": "SEMBOYAN TEGAS PUCHONG",
+      "amount": 52.14,
+      "posted": "2017-05-18",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.55,
+    "cost_usd": 0.00077121,
+    "input_tokens": 1651,
+    "latency_ms": 4929.09,
+    "llm_calls": 1,
+    "llm_reason": "Same date (2017-05-11) and exact amount 83.55 as the receipt; the descriptor fits the SEGI name. T541 is an equally exact decoy with a Puchong location.",
+    "output_tokens": 1072,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 1.0,
+        "id": "T541",
+        "merchant": 0.848,
+        "total": 0.932
+      },
+      {
+        "amount": 1.0,
+        "date": 1.0,
+        "id": "T765",
+        "merchant": 0.414,
+        "total": 0.736
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T887",
+        "merchant": 0.385,
+        "total": 0.523
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T687",
+        "merchant": 0.2,
+        "total": 0.426
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T668",
+        "merchant": 0.533,
+        "total": 0.362
+      }
+    ],
+    "txn_id": "T765"
+  },
+  "model_reply": "{\"match\": \"T765\", \"confidence\": 55, \"reason\": \"Same date (2017-05-11) and exact amount 83.55 as the receipt; the descriptor fits the SEGI name. T541 is an equally exact decoy with a Puchong location.\"}",
+  "receipt_ocr_text": "SEGI CASH & CARRY SDN. BHD.\nPT17920 SEK U9, SHAH ALAM\nGST REG NO : 001951645696\n05/SD400827/36805 11/05/17 10:13AM\nSALAD BULAT\n0.38 X 6.00 2.28 Z\nPOSTED\nSALAD BULAT\n0.385 X 6.00 2.31 Z\nSIEW PAK CHOY - PKT\n1 X 2.00 2.00 Z\nNESTUM ALL FAMILY CEREAL ORI S/P - 250G\n1 X 4.19 4.19 S\nDAUN BAWANG\n0.11 X 10.91 1.20 Z\nDAUN KETUMBAR THAI\n0.115 X 18.96 2.18 Z\nALISHAN FRUIT COCKTAIL 836G\n2 X 5.95 11.90 S\nMIGHTY MARK BLEACH 10L\n3 X 11.50 34.50 S\nMIGHTY MARK DISHWASH 11L\n2 X 11.50 23.00 S\nNO OF ITEMS: 13\nSUBTOTAL INCL. GST:RM 83.56\nROUNDING:RM -0.01\nTOTAL INCL. GST:RM 83.55\nMASTER XXXXXXXXXXXX9113: 83.55\nCHANGE:RM 0.00\nMISSED POINT TODAY: 79\nSERVED BY ROHANA BINTI MD DALI\nGST SUMMARY\nGST CODE AMOUNT(RM) TAX(RM)\nZ @0.0% 9.97 0.00\nS @6.0% 69.42 4.17\nREF NO: 00600696340036805\nGOODS SOLD ARE NOT RETURNABLE.TQ"
+}

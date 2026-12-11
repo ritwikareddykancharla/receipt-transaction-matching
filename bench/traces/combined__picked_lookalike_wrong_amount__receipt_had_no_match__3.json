@@ -1,0 +1,214 @@
+{
+  "arm": "combined",
+  "category": "picked_lookalike_wrong_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0321",
+  "seed": 1,
+  "decoy_rate": 0.5,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "118 MJ MOOKATA HOUSE",
+    "date": "2018-06-11",
+    "total": 102.4
+  },
+  "gold_fields": {
+    "merchant": "118 MJ MOOKATA HOUSE",
+    "date": "2018-06-11",
+    "total": 102.4
+  },
+  "candidates": [
+    {
+      "id": "T404",
+      "descriptor": "MJ MOOKATA HOUSE SHAH ALA",
+      "amount": 102.4,
+      "posted": "2018-06-10",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T916",
+      "descriptor": "BOOK TALK KLANG",
+      "amount": 441.45,
+      "posted": "2018-06-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T488",
+      "descriptor": "MOLPAY*INDEPENDENT GRO",
+      "amount": 118.08,
+      "posted": "2018-06-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T455",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 339.78,
+      "posted": "2018-06-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T661",
+      "descriptor": "SHOPEE MY",
+      "amount": 547.97,
+      "posted": "2018-06-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T666",
+      "descriptor": "GRAND COMPANIONS KAJANG",
+      "amount": 102.4,
+      "posted": "2018-06-14",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T303",
+      "descriptor": "YONG CEN ENTERPRISE PETAL",
+      "amount": 381.64,
+      "posted": "2018-06-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T633",
+      "descriptor": "SHOPEE MY",
+      "amount": 115.46,
+      "posted": "2018-06-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T794",
+      "descriptor": "YIN MA #2597",
+      "amount": 31.21,
+      "posted": "2018-06-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T780",
+      "descriptor": "CHEF HENRY RIBS HOUSE KAJ",
+      "amount": 113.31,
+      "posted": "2018-06-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T139",
+      "descriptor": "SAINT HEART PASTRY SUBANG",
+      "amount": 33.07,
+      "posted": "2018-06-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T943",
+      "descriptor": "MJ MOOKATA HOUSE SHAH ALA",
+      "amount": 121.62,
+      "posted": "2018-06-12",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T646",
+      "descriptor": "SYKT PERNIAG GIN KEE SUBA",
+      "amount": 626.39,
+      "posted": "2018-06-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T194",
+      "descriptor": "TST* THECOFFEEBEANANDT",
+      "amount": 64.51,
+      "posted": "2018-06-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T363",
+      "descriptor": "MJ MOOKATA HOUSE SHAH ALA",
+      "amount": 102.4,
+      "posted": "2018-06-08",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T348",
+      "descriptor": "AEON SHAH ALAM",
+      "amount": 129.7,
+      "posted": "2018-06-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T599",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 74.82,
+      "posted": "2018-06-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T439",
+      "descriptor": "TST* SOUP AND PORRIDGE",
+      "amount": 119.92,
+      "posted": "2018-06-15",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.6,
+    "cost_usd": 0.00048917,
+    "input_tokens": 1322,
+    "latency_ms": 3218.21,
+    "llm_calls": 1,
+    "llm_reason": "Same merchant, posted 06-12 within the 0-3 day window, and 121.62 is about 19% over 102.40, within the tip allowance.",
+    "output_tokens": 625,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.645,
+        "date": 0.96,
+        "id": "T943",
+        "merchant": 0.889,
+        "total": 0.865
+      },
+      {
+        "amount": 1.0,
+        "date": 0.25,
+        "id": "T404",
+        "merchant": 0.889,
+        "total": 0.688
+      },
+      {
+        "amount": 1.0,
+        "date": 0.88,
+        "id": "T666",
+        "merchant": 0.326,
+        "total": 0.655
+      },
+      {
+        "amount": 1.0,
+        "date": 0.0,
+        "id": "T363",
+        "merchant": 0.889,
+        "total": 0.6
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T794",
+        "merchant": 0.5,
+        "total": 0.533
+      }
+    ],
+    "txn_id": "T943"
+  },
+  "model_reply": "{\"match\": \"T943\", \"confidence\": 60, \"reason\": \"Same merchant, posted 06-12 within the 0-3 day window, and 121.62 is about 19% over 102.40, within the tip allowance.\"}",
+  "receipt_ocr_text": "118 MJ MOOKATA HOUSE\nNO.7G, JALAN PERMAS 11,\nBANDAR BARU PERMAS JAYA,\n81750 MASAI, JOHOR.\n+6017-4130144\nDATE: 11-06-2018 07:23:28 PM\nTABLE NO.: 12\nTAX INVOICE\n(RECEIPT NO.: REC-003763)\nQTY ITEM PRICE TOTAL\n(RM) (RM)\n1X SET 48.00 48.00\nB - SOUP\n1X HERBAL 5.00 5.00\nCHICKEN\n1X SALTED 5.00 5.00\nEGG DUMPLINGS\n1X 5.00 5.00\n1X THAI 4.90 4.90\nCOFFEE\n2X BEER (C) 16.00 32.00\n1X LUO 2.50 2.50\nHAN GUO\nTOTAL 102.40\nBEF. ROUNDING 102.40\nCHANGE 0.00\nTHANK YOU & PLEASE COME AGAIN\n[ WWW.FACEBOOK.COM/118MJMOOKATAHOUSE ]"
+}

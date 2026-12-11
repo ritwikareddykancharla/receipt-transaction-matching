@@ -1,0 +1,166 @@
+{
+  "arm": "combined",
+  "category": "picked_lookalike_wrong_amount",
+  "receipt_id": "sroie-test-0329",
+  "seed": 3,
+  "decoy_rate": 0.25,
+  "true_id": "T165",
+  "fields_used_by_rules": {
+    "merchant": "KOREAN DINE SDN BHD",
+    "date": "2018-06-19",
+    "total": 152.9
+  },
+  "gold_fields": {
+    "merchant": "KOREAN DINE SDN BHD",
+    "date": "2018-06-19",
+    "total": 152.9
+  },
+  "candidates": [
+    {
+      "id": "T387",
+      "descriptor": "MUN HENG ELECTRIC #9237",
+      "amount": 146.06,
+      "posted": "2018-06-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T502",
+      "descriptor": "MONSIEUR #3551",
+      "amount": 38.76,
+      "posted": "2018-06-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T165",
+      "descriptor": "KOREAN DINE PETALING JAYA",
+      "amount": 154.91,
+      "posted": "2018-06-22",
+      "kind": "true",
+      "noise": "fx;lag3;abbrev"
+    },
+    {
+      "id": "T465",
+      "descriptor": "LA STATIONERY PETALING JA",
+      "amount": 1053.9,
+      "posted": "2018-06-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T932",
+      "descriptor": "LAZADA MY",
+      "amount": 131.96,
+      "posted": "2018-06-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T368",
+      "descriptor": "HIGH FIVE ENTERPRISE KUAL",
+      "amount": 100.83,
+      "posted": "2018-06-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T400",
+      "descriptor": "BECON ENTERPRISE KAJANG",
+      "amount": 41.46,
+      "posted": "2018-06-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T748",
+      "descriptor": "KOREAN DINE KAJANG",
+      "amount": 176.1,
+      "posted": "2018-06-21",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T663",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 30.89,
+      "posted": "2018-06-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T157",
+      "descriptor": "SANYU STATIONERY SHOP KLA",
+      "amount": 286.42,
+      "posted": "2018-06-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T142",
+      "descriptor": "NINETY NINE #4254",
+      "amount": 245.03,
+      "posted": "2018-06-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T841",
+      "descriptor": "POTTERS GARDEN PETALING J",
+      "amount": 229.87,
+      "posted": "2018-06-18",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.5,
+    "cost_usd": 0.00080542,
+    "input_tokens": 1317,
+    "latency_ms": 5952.48,
+    "llm_calls": 1,
+    "llm_reason": "Posted 06-21 (within 0-3 days). 176.10 is about 15% above RM152.90, within the allowed tip. T165's 2.01 gap fits no allowed adjustment. City differs, so uncertain.",
+    "output_tokens": 1201,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.82,
+        "date": 0.88,
+        "id": "T165",
+        "merchant": 1.0,
+        "total": 0.922
+      },
+      {
+        "amount": 0.659,
+        "date": 0.92,
+        "id": "T748",
+        "merchant": 1.0,
+        "total": 0.904
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T142",
+        "merchant": 0.588,
+        "total": 0.601
+      },
+      {
+        "amount": 0.245,
+        "date": 0.92,
+        "id": "T932",
+        "merchant": 0.25,
+        "total": 0.483
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T465",
+        "merchant": 0.455,
+        "total": 0.327
+      }
+    ],
+    "txn_id": "T748"
+  },
+  "model_reply": "{\"match\": \"T748\", \"confidence\": 50, \"reason\": \"Posted 06-21 (within 0-3 days). 176.10 is about 15% above RM152.90, within the allowed tip. T165's 2.01 gap fits no allowed adjustment. City differs, so uncertain.\"}",
+  "receipt_ocr_text": "NAM SAN SEOUL KOREAN BBQ\nKOREAN DINE SDN BHD(1077469-V)\nNO 4, JALAN PERMAS 10/5,\nBANDAR BARU PERMAS JAYA.\n81750 JOHOR BAHRU, JOHOR.\nTEL : 07-380 8402\nGST ID NO. : 000517836800\nINVOICE\nREF NO. 00032375\nTABLE 09\nCASHIER 1\nQTY DESCRIPTION PRICE AMOUNT\n1 M(BUDAE JJIGAE) 70.00 70.00\n1 (KIMBAB) 16.00 16.00\n1 (SEAFOOD PANCAKE) 25.00 25.00\n1 (PORKCUTLET) 20.00 20.00\n2 (STEAMEDRICE) 4.00 8.00\nSUB-TOTAL : RM 139.00\nSERVICE CHARGES 10% 13.90\nTOTAL : RM 152.90\nPAID BY CASH 152.90\nTOTAL QTY : 6\nCHANGE 0.00\nTHANK YOU\nPLEASE COME AGAIN\n19/06/2018 06:56:10 PM"
+}

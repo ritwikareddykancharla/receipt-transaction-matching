@@ -1,0 +1,202 @@
+{
+  "arm": "llm",
+  "category": "picked_lookalike_wrong_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0328",
+  "seed": 2,
+  "decoy_rate": 0.25,
+  "true_id": null,
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "UNIHAKKA INTERANTIONAL SDN BHD",
+    "date": "2018-06-21",
+    "total": 7.7
+  },
+  "candidates": [
+    {
+      "id": "T826",
+      "descriptor": "STARBUCKS KLCC",
+      "amount": 4.06,
+      "posted": "2018-06-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T155",
+      "descriptor": "MOLPAY*PU TIEN",
+      "amount": 6.37,
+      "posted": "2018-06-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T636",
+      "descriptor": "LA STATIONERY SHAH ALAM",
+      "amount": 12.97,
+      "posted": "2018-06-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T457",
+      "descriptor": "SP *PANA JAYA ENTERPRI",
+      "amount": 24.85,
+      "posted": "2018-06-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T943",
+      "descriptor": "TEO HENG STATIONE #3141",
+      "amount": 4.95,
+      "posted": "2018-06-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T910",
+      "descriptor": "UNIHAKKA INTERANT #6151",
+      "amount": 8.29,
+      "posted": "2018-06-22",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T585",
+      "descriptor": "S CONFECTIONERY SHAH ALAM",
+      "amount": 13.44,
+      "posted": "2018-06-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T945",
+      "descriptor": "UNIHAKKA INTERANT #6151",
+      "amount": 7.7,
+      "posted": "2018-06-19",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T727",
+      "descriptor": "EXQUISITE GARDEN CHERAS",
+      "amount": 45.44,
+      "posted": "2018-06-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T568",
+      "descriptor": "SP *URBAN IDEA",
+      "amount": 2.55,
+      "posted": "2018-06-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T433",
+      "descriptor": "TST* KEE DELIGHTS BAK",
+      "amount": 7.85,
+      "posted": "2018-06-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T173",
+      "descriptor": "UNIHAKKA INTERANT #9461",
+      "amount": 7.7,
+      "posted": "2018-06-19",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T369",
+      "descriptor": "SKL DAMANSARA ENT #6696",
+      "amount": 13.23,
+      "posted": "2018-06-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T912",
+      "descriptor": "GERBANG ALAF RESTAURAN SU",
+      "amount": 1.73,
+      "posted": "2018-06-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T262",
+      "descriptor": "GRAB*FIVE STAR CASH AN",
+      "amount": 6.09,
+      "posted": "2018-06-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T921",
+      "descriptor": "MR D I Y SHAH ALAM",
+      "amount": 15.11,
+      "posted": "2018-06-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T594",
+      "descriptor": "YHM MID VALLEY CHERAS",
+      "amount": 1.09,
+      "posted": "2018-06-18",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.68,
+    "cost_usd": 0.00042955,
+    "input_tokens": 1545,
+    "latency_ms": 2859.48,
+    "llm_calls": 1,
+    "llm_reason": "Same merchant, posted 22 Jun (within 0-3 days of 21 Jun), 8.29 is 7.70 plus a small tip. Same-amount charges post 19 Jun, before the receipt.",
+    "output_tokens": 472,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.689,
+        "date": 0.96,
+        "id": "T910",
+        "merchant": 0.941,
+        "total": 0.897
+      },
+      {
+        "amount": 1.0,
+        "date": 0.0,
+        "id": "T173",
+        "merchant": 0.941,
+        "total": 0.624
+      },
+      {
+        "amount": 1.0,
+        "date": 0.0,
+        "id": "T945",
+        "merchant": 0.941,
+        "total": 0.624
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T912",
+        "merchant": 0.381,
+        "total": 0.507
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T921",
+        "merchant": 0.312,
+        "total": 0.477
+      }
+    ],
+    "txn_id": "T910"
+  },
+  "model_reply": "{\"match\": \"T910\", \"confidence\": 68, \"reason\": \"Same merchant, posted 22 Jun (within 0-3 days of 21 Jun), 8.29 is 7.70 plus a small tip. Same-amount charges post 19 Jun, before the receipt.\"}",
+  "receipt_ocr_text": "UNIHAKKA INTERNATIONAL SDN BHD\n21 JUN 2018 18:30\n(867388-U)\n12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN\nTAMPOI,81200 JOHOR BAHRU, JOHOR\nTAX INVOICE\nINVOICE# : OR18062102160440\nITEM QTY TOTAL\nSR I00100000035- 1 MEAT + 3 VEGE\nRM6.69 1 RM6.69\nSR I00100000015- VEGETABLE\nRM1.03 1 RM1.03\nTOTAL AMOUNT: RM7.72\nGST @0%: RM0.00\nROUNDING: -RM0.02\nNETT TOTAL: RM7.70\nPAYMENT MODE AMOUNT\nCASH RM7.70\nCHANGE RM0.00\nGST SUMMARY AMOUNT(RM) TAX(RM)\nSR = GST @0% 7.72 0.00\nGST REG #000656195584\nBAR WANG RICE@PERMAS JAYA\nTHANK YOU & COME AGAIN!\nLIKE AND FOLLOW US ON FACEBOOK!\nFACEBOOK.COM/BARWANGRICE"
+}

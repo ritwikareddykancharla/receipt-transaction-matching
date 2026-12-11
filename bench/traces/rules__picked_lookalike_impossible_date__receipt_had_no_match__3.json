@@ -1,0 +1,166 @@
+{
+  "arm": "rules",
+  "category": "picked_lookalike_impossible_date__receipt_had_no_match",
+  "receipt_id": "sroie-test-0213",
+  "seed": 2,
+  "decoy_rate": 0.5,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "GARDENIA BAKERIES (KL) SDN BHD",
+    "date": "2017-09-27",
+    "total": 28.98
+  },
+  "gold_fields": {
+    "merchant": "GARDENIA BAKERIES (KL) SDN BHD",
+    "date": "2017-09-27",
+    "total": 28.98
+  },
+  "candidates": [
+    {
+      "id": "T202",
+      "descriptor": "TST* POTTERS GARDEN",
+      "amount": 58.96,
+      "posted": "2017-09-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T783",
+      "descriptor": "GARDENIA BAKERIES SHAH AL",
+      "amount": 28.82,
+      "posted": "2017-09-23",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T352",
+      "descriptor": "GRAB*PAPPARICH BMC",
+      "amount": 13.93,
+      "posted": "2017-09-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T264",
+      "descriptor": "TST* 118MJMOOKATAHOUSE",
+      "amount": 28.98,
+      "posted": "2017-09-29",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T347",
+      "descriptor": "SQ *SEGICASHANDCARRY",
+      "amount": 21.07,
+      "posted": "2017-09-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T868",
+      "descriptor": "FIVE STAR CASH AND CAR KA",
+      "amount": 38.12,
+      "posted": "2017-09-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T867",
+      "descriptor": "KECHARA VEGETARIA #5913",
+      "amount": 32.83,
+      "posted": "2017-10-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T592",
+      "descriptor": "THE COFFEE BEAN AND TE KA",
+      "amount": 10.8,
+      "posted": "2017-09-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T355",
+      "descriptor": "OLIVE9 PHARMACY PETALING",
+      "amount": 18.33,
+      "posted": "2017-10-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T304",
+      "descriptor": "GARDENIA BAKERIES SHAH AL",
+      "amount": 28.98,
+      "posted": "2017-10-03",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T177",
+      "descriptor": "TESCO EXTRA CHERAS",
+      "amount": 5.56,
+      "posted": "2017-09-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T646",
+      "descriptor": "SYARIKAT PERNIAGAAN GI KA",
+      "amount": 14.72,
+      "posted": "2017-09-29",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.7725,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.21,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 0.35,
+        "id": "T304",
+        "merchant": 1.0,
+        "total": 0.772
+      },
+      {
+        "amount": 1.0,
+        "date": 0.92,
+        "id": "T264",
+        "merchant": 0.24,
+        "total": 0.63
+      },
+      {
+        "amount": 0.82,
+        "date": 0.0,
+        "id": "T783",
+        "merchant": 1.0,
+        "total": 0.614
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T646",
+        "merchant": 0.516,
+        "total": 0.554
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T177",
+        "merchant": 0.462,
+        "total": 0.544
+      }
+    ],
+    "txn_id": "T304"
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)\nLOT 3, JALAN PELABUR 23/1,\n40300 SHAH ALAM, SELANGOR.\nTEL: 03- 55423228 FAX:03- 55423213\nGST ID: 000381399040\nTAX INVOICE / ADJUSTMENT NOTE\nCASH INV NO.: 7927F713\nVE0514 DATE: 27/09/2017\nMAKASSAR FRESH MARKET SDN BHD\nGROUND FLOOR, NO. 4 & 6,\nJALAN SS 15/4B,\n47500 SUBANG JAYA, SELANGOR\nVE05: RIDZUAN (11900)\nDD: 27/09/2017 11:48\nDESCRIPTION U.P ISS EXC D SALE AMT(RM)\nO.C. WHITE 2.13 3 0 0 3 6.39\nWHOLEMEAL 2.78 3 0 0 3 8.34\nO C JUMBO 2.97 3 0 0 3 8.91\nTOTAL 0% SUPPLIES: 23.64\nCR-CHOCLT 0.72 20 13 0 7 5.04\nTOTAL 6% SUPPLIES (EXCL. GST): 5.04\nGST: 0.30\nTOTAL 6% SUPPLIES (INC. GST): 5.34\nTOTAL 0% SUPPLIES: 23.64\nTOTAL PAYABLE: 28.98\nE.&.0.E.\nRECEIVED ABOVE GOODS IN GOOD ORDER CONDITION.\nTHE RECIPIENT OF GARDENIA'S PRODUCTS IS\nREQUIRED TO MAKE NECESSARY ADJUSTMENTS TO ITS\nINPUT TAX CLAIMS, ON THE BASIC OF THE\nADJUSTMENTS SHOWN IN THIS TAX INVOICE /\nADJUSTMENT NOTE\nRE- PRINT"
+}

@@ -1,0 +1,178 @@
+{
+  "arm": "llm",
+  "category": "picked_other_merchant__receipt_had_no_match",
+  "receipt_id": "sroie-test-0152",
+  "seed": 2,
+  "decoy_rate": 0.25,
+  "true_id": null,
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "YONG CEN ENTERPRISE",
+    "date": "2017-02-11",
+    "total": 19.1
+  },
+  "candidates": [
+    {
+      "id": "T608",
+      "descriptor": "AIRASIA.COM",
+      "amount": 23.14,
+      "posted": "2017-02-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T453",
+      "descriptor": "PINGHWAI TRADING SHAH ALA",
+      "amount": 19.39,
+      "posted": "2017-02-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T550",
+      "descriptor": "KOREAN DINE PUCHONG",
+      "amount": 17.51,
+      "posted": "2017-02-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T490",
+      "descriptor": "GERBANG ALAF RESTAURAN PE",
+      "amount": 4.89,
+      "posted": "2017-02-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T713",
+      "descriptor": "WATSONS 1 UTAMA",
+      "amount": 22.33,
+      "posted": "2017-02-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T330",
+      "descriptor": "TST* DREAM ARTS",
+      "amount": 28.08,
+      "posted": "2017-02-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T505",
+      "descriptor": "GRAB*CROSS CHANNEL NET",
+      "amount": 14.84,
+      "posted": "2017-02-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T606",
+      "descriptor": "GRAB*TS TOOLS HARDWARE",
+      "amount": 15.22,
+      "posted": "2017-02-12",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T916",
+      "descriptor": "CHA FOR TEA SHAH ALAM",
+      "amount": 34.57,
+      "posted": "2017-02-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T629",
+      "descriptor": "SHOPEE MY",
+      "amount": 2.32,
+      "posted": "2017-02-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T776",
+      "descriptor": "THE COFFEE BEAN A #3723",
+      "amount": 38.9,
+      "posted": "2017-02-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T166",
+      "descriptor": "PAYPAL *GOLDENKEYMAKER",
+      "amount": 3.24,
+      "posted": "2017-02-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T714",
+      "descriptor": "GRAB*VIVOPACMARKETING",
+      "amount": 33.1,
+      "posted": "2017-02-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T477",
+      "descriptor": "GRAB*TEO HENG STATIONE",
+      "amount": 36.24,
+      "posted": "2017-02-10",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.6,
+    "cost_usd": 0.00040843,
+    "input_tokens": 1293,
+    "latency_ms": 2626.62,
+    "llm_calls": 1,
+    "llm_reason": "Only charge in the 11-14 Feb window near RM19.10; 19.39 is within tip tolerance. Merchant name differs, and Shah Alam location fits.",
+    "output_tokens": 484,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.82,
+        "date": 0.96,
+        "id": "T453",
+        "merchant": 0.378,
+        "total": 0.67
+      },
+      {
+        "amount": 0.115,
+        "date": 0.92,
+        "id": "T505",
+        "merchant": 0.483,
+        "total": 0.562
+      },
+      {
+        "amount": 0.145,
+        "date": 0.96,
+        "id": "T606",
+        "merchant": 0.357,
+        "total": 0.526
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T714",
+        "merchant": 0.343,
+        "total": 0.462
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T166",
+        "merchant": 0.429,
+        "total": 0.315
+      }
+    ],
+    "txn_id": "T453"
+  },
+  "model_reply": "{\"match\": \"T453\", \"confidence\": 60, \"reason\": \"Only charge in the 11-14 Feb window near RM19.10; 19.39 is within tip tolerance. Merchant name differs, and Shah Alam location fits.\"}",
+  "receipt_ocr_text": "YONG CEN ENTERPRISE\n9, JALAN SUBANG JASA 3,\n40150 SHAH ALAM, SELANGOR.\nTEL: 012-9719498\nT NO: 001147981824\nCASH\nRECEIPT #: CS00027489 DATE: 11/02/2017\nSALESPERSON : TIME: 07:40:00\nCOUNTER :\nITEM QTY U/P AMOUNT\n2411662341 1 18.00 18.00\nSR:GROUNDNUT INDIA 2.80KG\nTOTAL QUANTITY 1\nSUB-TOTAL 18.00\nDISC 0.00\nGST 1.08\nTAX 0.00\nROUNDING 0.02\nTOTAL 19.10\nCASH 50.10\nCHANGE 31.00\nGOODS SOLD ARE NOT RETURNABLE,\nTHANK YOU."
+}

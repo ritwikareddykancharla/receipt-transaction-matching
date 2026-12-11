@@ -1,0 +1,162 @@
+{
+  "arm": "llm",
+  "category": "picked_lookalike_impossible_date",
+  "receipt_id": "sroie-test-0046",
+  "seed": 1,
+  "decoy_rate": 0.5,
+  "true_id": "T803",
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "EVERGREEN LIGHT SDN BHD",
+    "date": "2017-09-18",
+    "total": 26.0
+  },
+  "candidates": [
+    {
+      "id": "T803",
+      "descriptor": "EVERGREEN LIGHT PUCHONG",
+      "amount": 25.68,
+      "posted": "2017-09-19",
+      "kind": "true",
+      "noise": "fx;lag1;abbrev"
+    },
+    {
+      "id": "T956",
+      "descriptor": "MOLPAY*EVERGREEN LIGHT",
+      "amount": 34.15,
+      "posted": "2017-09-19",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T117",
+      "descriptor": "EVERGREEN LIGHT PUCHONG",
+      "amount": 26.0,
+      "posted": "2017-09-24",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T293",
+      "descriptor": "AMAZON WEB SERVICES",
+      "amount": 7.26,
+      "posted": "2017-09-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T322",
+      "descriptor": "GUARDIAN HEALTH A #5388",
+      "amount": 12.09,
+      "posted": "2017-09-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T298",
+      "descriptor": "EVERGREEN LIGHT SHAH ALAM",
+      "amount": 27.71,
+      "posted": "2017-09-18",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T147",
+      "descriptor": "FOOD EMPIRE KAJANG",
+      "amount": 24.88,
+      "posted": "2017-09-22",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T205",
+      "descriptor": "TRADE CITY SELAYANG KUALA",
+      "amount": 56.92,
+      "posted": "2017-09-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T635",
+      "descriptor": "YONG TAT HARDWARE TRAD KU",
+      "amount": 36.58,
+      "posted": "2017-09-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T702",
+      "descriptor": "KOREAN DINE SUBANG JAYA",
+      "amount": 5.67,
+      "posted": "2017-09-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T457",
+      "descriptor": "UNIFI BILL PAYMENT",
+      "amount": 52.45,
+      "posted": "2017-09-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T854",
+      "descriptor": "MOLPAY*DREAMARTS",
+      "amount": 3.94,
+      "posted": "2017-09-15",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.6,
+    "cost_usd": 0.0007197300000000001,
+    "input_tokens": 1328,
+    "latency_ms": 5458.8,
+    "llm_calls": 1,
+    "llm_reason": "Exact 26.00 amount and same Puchong merchant, but posted 6 days late; T803 is 0.32 short, which tips and rounding cannot explain.",
+    "output_tokens": 1043,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.82,
+        "date": 0.96,
+        "id": "T803",
+        "merchant": 1.0,
+        "total": 0.95
+      },
+      {
+        "amount": 0.694,
+        "date": 1.0,
+        "id": "T298",
+        "merchant": 1.0,
+        "total": 0.939
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T956",
+        "merchant": 1.0,
+        "total": 0.786
+      },
+      {
+        "amount": 1.0,
+        "date": 0.35,
+        "id": "T117",
+        "merchant": 1.0,
+        "total": 0.772
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T457",
+        "merchant": 0.333,
+        "total": 0.458
+      }
+    ],
+    "txn_id": "T117"
+  },
+  "model_reply": "{\"match\": \"T117\", \"confidence\": 60, \"reason\": \"Exact 26.00 amount and same Puchong merchant, but posted 6 days late; T803 is 0.32 short, which tips and rounding cannot explain.\"}",
+  "receipt_ocr_text": "EVERGREEN LIGHT SDN BHD\n(827859-U)\nNO.7-1, JALAN PUTERI 7/11,\nBANDAR PUTERI,\n47100 PUCHONG, BELANGOR\nTEL/FAX: 03-80609719\n(NO.ID GST: 000389353472)\nTAX INVOICE\nNO.: 142507\nEDDIE #01-01 18/09/2017 17:21\nB.CODE QTY U/PRICE AMT\n11598 2 12.26 24.52S\nPROBMK 10W LED STICK\nSUB-TOTAL 24.52\nTOTAL GST(E) 1.47\nSUB-TOTAL 25.99\nROUNDING ADJUST 0.01\nTOTAL ITEM(B): 1\nTOTAL QUANTITY : 2\nRM\nTOTAL INCL GST 26.00\nPAY CASH 26.00\nCHANGE 0.00\nGST TAXABLE AMT GST AMT\nS-8R(E) - 6% 24.52 1.47\nTHANK YOU\nGOODS SOLD ARE NOT REFUNDABLE FOR CASH."
+}

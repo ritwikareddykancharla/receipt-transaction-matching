@@ -1,0 +1,174 @@
+{
+  "arm": "combined",
+  "category": "model_reply_unusable",
+  "receipt_id": "sroie-test-0275",
+  "seed": 3,
+  "decoy_rate": 0.25,
+  "true_id": "T851",
+  "fields_used_by_rules": {
+    "merchant": "MR. D.I.Y. (M) SDN BHD",
+    "date": "2018-04-21",
+    "total": 100.0
+  },
+  "gold_fields": {
+    "merchant": "MR. D.I.Y. (M) SDN BHD",
+    "date": "2018-04-21",
+    "total": 48.9
+  },
+  "candidates": [
+    {
+      "id": "T483",
+      "descriptor": "SHOPEE MY",
+      "amount": 39.71,
+      "posted": "2018-04-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T353",
+      "descriptor": "SHOPEE MY",
+      "amount": 5.24,
+      "posted": "2018-04-15",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T790",
+      "descriptor": "PASAR MINI JIN SENG CHERA",
+      "amount": 82.91,
+      "posted": "2018-04-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T881",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 45.91,
+      "posted": "2018-04-16",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T123",
+      "descriptor": "TST* MRDIY",
+      "amount": 39.09,
+      "posted": "2018-04-24",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T917",
+      "descriptor": "PELITA SAMUDRA PERTAMA CH",
+      "amount": 48.9,
+      "posted": "2018-04-21",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T860",
+      "descriptor": "GRAND COMPANIONS SHAH ALA",
+      "amount": 62.43,
+      "posted": "2018-04-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T988",
+      "descriptor": "WATSONS 1 UTAMA",
+      "amount": 141.92,
+      "posted": "2018-04-24",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T824",
+      "descriptor": "TED HENG STNRY AND BOO PE",
+      "amount": 35.48,
+      "posted": "2018-04-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T259",
+      "descriptor": "CPI ROCKU PUCHONG",
+      "amount": 85.96,
+      "posted": "2018-04-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T851",
+      "descriptor": "TST* MRDIY",
+      "amount": 48.59,
+      "posted": "2018-04-24",
+      "kind": "true",
+      "noise": "fx;lag3;processor"
+    },
+    {
+      "id": "T158",
+      "descriptor": "ECONSAVE CASH AND CARR KA",
+      "amount": 68.54,
+      "posted": "2018-04-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T294",
+      "descriptor": "GRAB*RESTWANSHENG",
+      "amount": 2.39,
+      "posted": "2018-04-24",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.0,
+    "cost_usd": 0.0009755900000000001,
+    "input_tokens": 1369,
+    "latency_ms": 6851.41,
+    "llm_calls": 1,
+    "llm_reason": "",
+    "output_tokens": 1500,
+    "path": "llm_error",
+    "scores": [
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T123",
+        "merchant": 1.0,
+        "total": 0.758
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T851",
+        "merchant": 1.0,
+        "total": 0.758
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T824",
+        "merchant": 0.5,
+        "total": 0.575
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T917",
+        "merchant": 0.375,
+        "total": 0.519
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T483",
+        "merchant": 0.4,
+        "total": 0.488
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "{\"match\": \"none\", \"confidence\": 60, \"reason\": \"Receipt total",
+  "receipt_ocr_text": "MR. D.I.Y. (M) SDN BHD\n(CO.REG :860671-D)\nLOT 1851-A & 1851-B, JALAN KPB 6,\nKAWASAN PERINDUSTRIAN BALAKONG,\n43300 SERI KEMBANGAN, SELANGOR\n(GST ID NO :000306020352)\n(IOI PUCHONG)\n-TAX INVOICE-\nQUEEN BEDSHEET SET 190*152+25*VS *S\nJH51/3-63 - 10 1 X 43.00 43.00\n9034110 -8.00\nPERIOD OFFER -19%\n*** 35.00 NETT\n*S\nCYLINDER LOCK AGASS-587AB\nLG12 - 24 1 X 13.90 QTY(S) : 2 13.90\n9073910\nITEM(S) : 2\nRM 48.90\nTOTAL INCL. GST@6%\nRM 100.00\nCASH RM 51.10\nCHANGE\nGST @6% INCLUDED IN TOTAL RM 2.77\n21-04-18 20:29 SH01 ZJ86 T1 R000118476\nOPERATOR TRAINEE CASHIER\nEXCHANGE ARE ALLOWED WITHIN\n7 DAY WITH RECEIPT.\nSTRICTLY NO CASH REFUND."
+}

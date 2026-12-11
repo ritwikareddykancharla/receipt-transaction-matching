@@ -1,0 +1,170 @@
+{
+  "arm": "llm",
+  "category": "picked_lookalike_impossible_date__receipt_had_no_match",
+  "receipt_id": "sroie-test-0278",
+  "seed": 3,
+  "decoy_rate": 0.5,
+  "true_id": null,
+  "fields_used_by_rules": null,
+  "gold_fields": {
+    "merchant": "UNIPHARM PHARMACY",
+    "date": "2018-04-05",
+    "total": 24.9
+  },
+  "candidates": [
+    {
+      "id": "T771",
+      "descriptor": "TST* CROSSCHANNELNETWO",
+      "amount": 20.94,
+      "posted": "2018-04-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T831",
+      "descriptor": "HENG KEE DELIGHTS #8554",
+      "amount": 42.87,
+      "posted": "2018-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T673",
+      "descriptor": "HENG KEE DELIGHTS BAK KUA",
+      "amount": 10.72,
+      "posted": "2018-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T521",
+      "descriptor": "LIGHTROOM GALLERY #747",
+      "amount": 28.66,
+      "posted": "2018-04-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T772",
+      "descriptor": "SQ *KEDAPAPANYEWCHJAN",
+      "amount": 37.88,
+      "posted": "2018-04-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T141",
+      "descriptor": "MONSIEUR CHERAS",
+      "amount": 70.82,
+      "posted": "2018-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T666",
+      "descriptor": "BABA INTERNATIONA #8285",
+      "amount": 86.85,
+      "posted": "2018-04-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T189",
+      "descriptor": "SHELL PUCHONG",
+      "amount": 5.3,
+      "posted": "2018-04-05",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T357",
+      "descriptor": "GRAB*IMAGE PRINTEC",
+      "amount": 2.49,
+      "posted": "2018-04-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T162",
+      "descriptor": "GUARDIAN HEALTH AND BE KL",
+      "amount": 31.8,
+      "posted": "2018-04-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T440",
+      "descriptor": "UNIPHARM PHARMACY KUALA L",
+      "amount": 24.9,
+      "posted": "2018-04-04",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T891",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 49.45,
+      "posted": "2018-03-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T667",
+      "descriptor": "UNIPHARM PHARMACY KUALA L",
+      "amount": 24.9,
+      "posted": "2018-04-11",
+      "kind": "decoy_date",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.58,
+    "cost_usd": 0.00042592,
+    "input_tokens": 1357,
+    "latency_ms": 2749.09,
+    "llm_calls": 1,
+    "llm_reason": "Same pharmacy and exact 24.90 total. T440 posted before the receipt date, which is impossible. T667 is 6 days later, outside the usual window.",
+    "output_tokens": 503,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 0.35,
+        "id": "T667",
+        "merchant": 1.0,
+        "total": 0.772
+      },
+      {
+        "amount": 1.0,
+        "date": 0.25,
+        "id": "T440",
+        "merchant": 1.0,
+        "total": 0.738
+      },
+      {
+        "amount": 0.66,
+        "date": 0.92,
+        "id": "T521",
+        "merchant": 0.5,
+        "total": 0.679
+      },
+      {
+        "amount": 0.034,
+        "date": 0.96,
+        "id": "T162",
+        "merchant": 0.414,
+        "total": 0.529
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T189",
+        "merchant": 0.333,
+        "total": 0.5
+      }
+    ],
+    "txn_id": "T667"
+  },
+  "model_reply": "{\"match\": \"T667\", \"confidence\": 58, \"reason\": \"Same pharmacy and exact 24.90 total. T440 posted before the receipt date, which is impossible. T667 is 6 days later, outside the usual window.\"}",
+  "receipt_ocr_text": "UNIPHARM PHARMACY\nB12, JALAN SS 15/4D\n47500 SUBANG JAYA,\n03-5635 1892 / 03-5611 6279\nGST REG : 001123352576\nTAX INVOICE\nCB# : 212039 05/APR/2018 12:49 11 PM\nCASHIER : MANAGER\nQTY CODE&DESC @PRICE TOTAL\n2 347959 2.36 4.72 SR\nDRESSING SETS 3 FORCEP\n1 2266 18.77 18.77 SR\nBURNSHIELD HYDROGEL 25ML\n3 TYPE: 2 SUBTOTAL 23.49\nGST 6% 1.41\nROUNDING ADJ 0.00\nTOTAL INCLUSIVE GST 24.90\nCASH 00\nCHANGE: 10\nGST SUMMARY\nCODE AMOUNT (MYR) GST (MYR)\nSR 6% 23.49 1.41\nTOTAL 23.49 1.41\nTHANK YOU.\nPLEASE COME AGAIN.\nGOODS SOLD NON RETURNAB"
+}

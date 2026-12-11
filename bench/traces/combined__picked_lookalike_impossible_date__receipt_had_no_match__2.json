@@ -1,0 +1,174 @@
+{
+  "arm": "combined",
+  "category": "picked_lookalike_impossible_date__receipt_had_no_match",
+  "receipt_id": "sroie-test-0183",
+  "seed": 1,
+  "decoy_rate": 0.5,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "date": "2018-04-14",
+    "total": 8.9
+  },
+  "gold_fields": {
+    "merchant": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "date": "2018-04-14",
+    "total": 8.9
+  },
+  "candidates": [
+    {
+      "id": "T443",
+      "descriptor": "SHELL PUCHONG",
+      "amount": 1.0,
+      "posted": "2018-04-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T470",
+      "descriptor": "POPULAR BOOK KUALA LUMPUR",
+      "amount": 17.05,
+      "posted": "2018-04-21",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T282",
+      "descriptor": "MEI LET REST KLANG",
+      "amount": 6.24,
+      "posted": "2018-04-19",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T149",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 26.62,
+      "posted": "2018-04-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T359",
+      "descriptor": "ROYALTEA KUALA LUMPUR",
+      "amount": 15.73,
+      "posted": "2018-04-11",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T622",
+      "descriptor": "KEDAI BUKU NEW ACHEIVE CH",
+      "amount": 10.43,
+      "posted": "2018-04-17",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T489",
+      "descriptor": "AIRASIA.COM",
+      "amount": 14.43,
+      "posted": "2018-04-20",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T158",
+      "descriptor": "UNIHAKKA INTERNATIONAL SH",
+      "amount": 12.23,
+      "posted": "2018-04-15",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T691",
+      "descriptor": "UNIHAKKA INTERNATIONAL SH",
+      "amount": 8.9,
+      "posted": "2018-04-19",
+      "kind": "decoy_date",
+      "noise": ""
+    },
+    {
+      "id": "T720",
+      "descriptor": "STAR GROCER SHAH ALAM",
+      "amount": 8.92,
+      "posted": "2018-04-13",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T392",
+      "descriptor": "MEI LET RESTAURAN #6037",
+      "amount": 4.47,
+      "posted": "2018-04-18",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T891",
+      "descriptor": "BECON ENTERPRISE SUBANG J",
+      "amount": 3.02,
+      "posted": "2018-04-14",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T752",
+      "descriptor": "AMAZON WEB SERVICES",
+      "amount": 12.2,
+      "posted": "2018-04-09",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.55,
+    "cost_usd": 0.00049038,
+    "input_tokens": 1403,
+    "latency_ms": 3023.34,
+    "llm_calls": 1,
+    "llm_reason": "Exact 8.90 amount and same merchant, but posted 5 days after the receipt, beyond the usual 0-3 day window.",
+    "output_tokens": 611,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T158",
+        "merchant": 1.0,
+        "total": 0.786
+      },
+      {
+        "amount": 1.0,
+        "date": 0.35,
+        "id": "T691",
+        "merchant": 1.0,
+        "total": 0.772
+      },
+      {
+        "amount": 0.651,
+        "date": 0.88,
+        "id": "T622",
+        "merchant": 0.35,
+        "total": 0.596
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T891",
+        "merchant": 0.389,
+        "total": 0.525
+      },
+      {
+        "amount": 0.92,
+        "date": 0.25,
+        "id": "T720",
+        "merchant": 0.389,
+        "total": 0.447
+      }
+    ],
+    "txn_id": "T691"
+  },
+  "model_reply": "{\"match\": \"T691\", \"confidence\": 55, \"reason\": \"Exact 8.90 amount and same merchant, but posted 5 days after the receipt, beyond the usual 0-3 day window.\"}",
+  "receipt_ocr_text": "UNIHAKKA INTERNATIONAL SDN BHD\n14 APR 2018 18:11\n(867388-U)\n12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN\nTAMPOI,81200 JOHOR BAHRU,JOHOR\nTAXINVOICE\nINVOICE # : OR18041402160201\nITEM QTY TOTAL\nSR I00100000025- 1 MEAT + 2 VEGE\n$6.00 1 $6.00\nSR I00100000170- IMPORTED VEGGIES\n$1.60 1 $1.60\nSR I00100000169- VEGGIES\n$1.30 1 $1.30\nTOTAL AMOUNT: $8.90\nGST @6%: $0.50\nNETT TOTAL: $8.90\nPAYMENT MODE AMOUNT\nCASH $8.90\nCHANGE $0.00\nGST SUMMARY AMOUNT($) TAX($)\nSR = GST @6% 8.40 0.50\nGST REG #000656195584\nBAR WANG RICE@PERMAS JAYA\n(PRICE INCLUSIVE OF GST)\nTHANK YOU & COME AGAIN!\nLIKE AND FOLLOW US ON FACEBOOK!\nFACEBOOK.COM/BARWANGRICE"
+}

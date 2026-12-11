@@ -1,0 +1,158 @@
+{
+  "arm": "rules",
+  "category": "picked_lookalike_wrong_amount__receipt_had_no_match",
+  "receipt_id": "sroie-test-0148",
+  "seed": 2,
+  "decoy_rate": 0.5,
+  "true_id": null,
+  "fields_used_by_rules": {
+    "merchant": "OLIVE9 PHARMACY SDN BHD",
+    "date": "2017-03-31",
+    "total": 12.15
+  },
+  "gold_fields": {
+    "merchant": "OLIVE9 PHARMACY SDN BHD",
+    "date": "2017-03-31",
+    "total": 12.15
+  },
+  "candidates": [
+    {
+      "id": "T323",
+      "descriptor": "OLIVE9 PHARMACY PUCHONG",
+      "amount": 15.64,
+      "posted": "2017-04-01",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T441",
+      "descriptor": "MOLPAY*SIN LIANHAP",
+      "amount": 5.56,
+      "posted": "2017-03-29",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T747",
+      "descriptor": "SQ *GREEN LANE PHARMAC",
+      "amount": 18.49,
+      "posted": "2017-04-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T396",
+      "descriptor": "TNG EWALLET RELOAD",
+      "amount": 8.76,
+      "posted": "2017-04-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T681",
+      "descriptor": "PRINT EXPERT #1731",
+      "amount": 22.23,
+      "posted": "2017-03-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T344",
+      "descriptor": "AA PHARMACY KUALA LUMPUR",
+      "amount": 22.64,
+      "posted": "2017-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T393",
+      "descriptor": "SANYU STATIONERY SHOP KLA",
+      "amount": 3.17,
+      "posted": "2017-04-07",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T521",
+      "descriptor": "SUPER NINETY NINE #6985",
+      "amount": 1.53,
+      "posted": "2017-04-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T417",
+      "descriptor": "AMAZON WEB SERVICES",
+      "amount": 4.08,
+      "posted": "2017-04-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T674",
+      "descriptor": "BUY SELL TRADE KLANG",
+      "amount": 11.78,
+      "posted": "2017-03-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T583",
+      "descriptor": "DE ART PUCHONG",
+      "amount": 3.47,
+      "posted": "2017-04-05",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.7898,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.2,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules",
+    "scores": [
+      {
+        "amount": 0.019,
+        "date": 0.96,
+        "id": "T323",
+        "merchant": 1.0,
+        "total": 0.79
+      },
+      {
+        "amount": 0.0,
+        "date": 0.96,
+        "id": "T747",
+        "merchant": 0.75,
+        "total": 0.673
+      },
+      {
+        "amount": 0.031,
+        "date": 0.96,
+        "id": "T396",
+        "merchant": 0.4,
+        "total": 0.522
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T417",
+        "merchant": 0.333,
+        "total": 0.458
+      },
+      {
+        "amount": 0.0,
+        "date": 0.35,
+        "id": "T344",
+        "merchant": 0.696,
+        "total": 0.436
+      }
+    ],
+    "txn_id": "T323"
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "OLIVE9 PHARMACY SDN BHD\n1030214K\nGST/TAX NO: 000988880896\n69 JALAN NOVA U5/N, SEKSYEN U5 SUBANG BE\nTEL: 03-77347762 FAX: 03-78327762\nGST NO: 000988880896\nTAX INVOICE\nB/L POINTS : 0\nRECEIPT #: CS00168420 DATE: 31/03/2017\nITEM QTY U/P DISC% AMOUNT\n9555060603117 1 4.90 0.00 4.90 S\nSR:(S\nHURIXS\n9555060603162 1 6.60 0.00 6.60 S\nSR:HU\nHURIXS\nTOTAL QUANTITY 2\nSUB-TOTAL (GST) 12.19\nDISC 0.00\nGST 0.69\nSVC CHG 0.00\nROUNDING -0.04\nTOTAL 12.15\nCASH 50.15\nCHANGE 38.00\nGST SUMMARY\nCODE AMOUNT % TAX/AMT\nSR 11.50 6 0.69\nTAX TOTAL: 0.69\nS* = STANDARD 6%, Z*=ZERO RATED\nTHANK YOU.\nGST NO: 000988880896\nSALES POINTS : 0\nB/L POINTS : 0"
+}

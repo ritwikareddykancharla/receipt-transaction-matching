@@ -1,0 +1,190 @@
+{
+  "arm": "rules",
+  "category": "missed_match__other",
+  "receipt_id": "sroie-test-0038",
+  "seed": 2,
+  "decoy_rate": 0.1,
+  "true_id": "T173",
+  "fields_used_by_rules": {
+    "merchant": "SDN BHD",
+    "date": "2018-01-30",
+    "total": 1.7
+  },
+  "gold_fields": {
+    "merchant": "PASARAYA BORONG PINTAR SDN BHD",
+    "date": "2018-01-30",
+    "total": 1.7
+  },
+  "candidates": [
+    {
+      "id": "T522",
+      "descriptor": "SQ *THETOASTFANDB",
+      "amount": 3.88,
+      "posted": "2018-01-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T172",
+      "descriptor": "TST* GOLDEN ARCHES RES",
+      "amount": 4.81,
+      "posted": "2018-01-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T214",
+      "descriptor": "AIRASIA.COM",
+      "amount": 1.49,
+      "posted": "2018-01-26",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T355",
+      "descriptor": "TNG EWALLET RELOAD",
+      "amount": 6.06,
+      "posted": "2018-01-25",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T237",
+      "descriptor": "SYKT KAM LAI SEONG KAJANG",
+      "amount": 1.52,
+      "posted": "2018-02-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T173",
+      "descriptor": "PASARAYA BORONG P #7754",
+      "amount": 1.7,
+      "posted": "2018-01-30",
+      "kind": "true",
+      "noise": "exact;lag0;store_number"
+    },
+    {
+      "id": "T938",
+      "descriptor": "YIN MA SHAH ALAM",
+      "amount": 5.37,
+      "posted": "2018-01-23",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T749",
+      "descriptor": "GOOGLE*WORKSPACE",
+      "amount": 6.46,
+      "posted": "2018-01-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T593",
+      "descriptor": "SHOPEE MY",
+      "amount": 1.13,
+      "posted": "2018-01-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T190",
+      "descriptor": "AND PORRIDGE PETALING JAY",
+      "amount": 2.44,
+      "posted": "2018-02-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T842",
+      "descriptor": "F AND P PHARMACY PUCHONG",
+      "amount": 7.6,
+      "posted": "2018-01-28",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T292",
+      "descriptor": "BEMED PETALING JAYA",
+      "amount": 14.37,
+      "posted": "2018-02-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T151",
+      "descriptor": "GUDANG HASIL REST KUALA L",
+      "amount": 2.54,
+      "posted": "2018-02-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T107",
+      "descriptor": "118 MJ MOOKATA HO #5253",
+      "amount": 15.65,
+      "posted": "2018-01-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T393",
+      "descriptor": "WESTERN EASTERN STNRY KLA",
+      "amount": 4.94,
+      "posted": "2018-01-30",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.55,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.1,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 1.0,
+        "date": 1.0,
+        "id": "T173",
+        "merchant": 0.0,
+        "total": 0.55
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T107",
+        "merchant": 0.0,
+        "total": 0.35
+      },
+      {
+        "amount": 0.0,
+        "date": 1.0,
+        "id": "T393",
+        "merchant": 0.0,
+        "total": 0.35
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T151",
+        "merchant": 0.0,
+        "total": 0.322
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T190",
+        "merchant": 0.0,
+        "total": 0.308
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "PASARAYA BORONG PINTAR\nSDN BHD\nBR NO.: (124525-H)\nNO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4,\nMEDAN NIAGA TASIK DAMAI\n016-5498845,\nGST NO.:\n30/01/2018 14:48:23\nTAX INVOICE\nTRN: CR0002815\nCOUNTER 3 CASHIER: 11\nQTY UOM UNIT AMT EXC. AMT INC. GST\nPRICE TAX TAX CODE\nREVIVE 500ML\n1 WALK 1.70 1.70 1.70 ZRL\n*TOTAL QTY: 1.00 1.70\nTOTAL INCLUDES GST 0% 1.70\nCUSTOMER'S PAYMENT\nCASH 100.00\nCHANGE 98.30\nGST SUMMARY AMOUNT (RM) TAX (RM)\nZRL = 0% 1.70 0.00\n*GOODS SOLD ARE NOT RETURNABLE\nTHANK YOU FOR SHOPPING AT PASARAYA\nBORONG PINTAR SDN BHD"
+}

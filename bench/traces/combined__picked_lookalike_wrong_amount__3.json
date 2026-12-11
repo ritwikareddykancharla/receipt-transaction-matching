@@ -1,0 +1,182 @@
+{
+  "arm": "combined",
+  "category": "picked_lookalike_wrong_amount",
+  "receipt_id": "sroie-test-0175",
+  "seed": 2,
+  "decoy_rate": 0.5,
+  "true_id": "T787",
+  "fields_used_by_rules": {
+    "merchant": "BUY SELL TRADE SDN. BHD.",
+    "date": "2017-02-04",
+    "total": 26.9
+  },
+  "gold_fields": {
+    "merchant": "BUY SELL TRADE SDN. BHD.",
+    "date": "2017-02-04",
+    "total": 26.9
+  },
+  "candidates": [
+    {
+      "id": "T568",
+      "descriptor": "PETRONAS SS2",
+      "amount": 25.15,
+      "posted": "2017-02-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T787",
+      "descriptor": "BUY SELL TRADE SHAH ALAM",
+      "amount": 28.77,
+      "posted": "2017-02-07",
+      "kind": "true",
+      "noise": "tip;lag3;plain_city"
+    },
+    {
+      "id": "T267",
+      "descriptor": "LIM SENG THO HDWR TRDG SH",
+      "amount": 129.79,
+      "posted": "2017-02-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T949",
+      "descriptor": "WATSONS 1 UTAMA",
+      "amount": 28.29,
+      "posted": "2017-02-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T753",
+      "descriptor": "99 SPEED MART PUCHONG",
+      "amount": 17.64,
+      "posted": "2017-02-09",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T574",
+      "descriptor": "TNG EWALLET RELOAD",
+      "amount": 7.8,
+      "posted": "2017-02-03",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T278",
+      "descriptor": "YAM FRESH CHERAS",
+      "amount": 19.86,
+      "posted": "2017-02-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T336",
+      "descriptor": "ZONE HOUSEHOLD CENTRE KLA",
+      "amount": 50.83,
+      "posted": "2017-02-10",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T154",
+      "descriptor": "GRAB*RIDE KUALA LUMPUR",
+      "amount": 12.15,
+      "posted": "2017-02-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T740",
+      "descriptor": "FREEDOM OPTIMUM KUALA LUM",
+      "amount": 6.54,
+      "posted": "2017-01-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T479",
+      "descriptor": "BUY SELL TRADE SHAH ALAM",
+      "amount": 32.2,
+      "posted": "2017-02-04",
+      "kind": "decoy_amount",
+      "noise": ""
+    },
+    {
+      "id": "T171",
+      "descriptor": "PETRON BKT LANJAN SB KLAN",
+      "amount": 26.9,
+      "posted": "2017-02-05",
+      "kind": "amount_twin",
+      "noise": ""
+    },
+    {
+      "id": "T213",
+      "descriptor": "SHOPEE MY",
+      "amount": 26.2,
+      "posted": "2017-01-30",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T250",
+      "descriptor": "YONG CEN ENTERPRISE KLANG",
+      "amount": 40.63,
+      "posted": "2017-02-06",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.55,
+    "cost_usd": 0.0007264400000000001,
+    "input_tokens": 1284,
+    "latency_ms": 5450.18,
+    "llm_calls": 1,
+    "llm_reason": "Same merchant and date; 32.20 is within the roughly 20% tip allowance over 26.90. Shah Alam descriptor vs Klang address is a doubt.",
+    "output_tokens": 1064,
+    "path": "llm",
+    "scores": [
+      {
+        "amount": 0.641,
+        "date": 1.0,
+        "id": "T479",
+        "merchant": 1.0,
+        "total": 0.928
+      },
+      {
+        "amount": 0.692,
+        "date": 0.88,
+        "id": "T787",
+        "merchant": 1.0,
+        "total": 0.896
+      },
+      {
+        "amount": 1.0,
+        "date": 0.96,
+        "id": "T171",
+        "merchant": 0.4,
+        "total": 0.716
+      },
+      {
+        "amount": 0.057,
+        "date": 1.0,
+        "id": "T278",
+        "merchant": 0.4,
+        "total": 0.541
+      },
+      {
+        "amount": 0.0,
+        "date": 0.92,
+        "id": "T154",
+        "merchant": 0.452,
+        "total": 0.525
+      }
+    ],
+    "txn_id": "T479"
+  },
+  "model_reply": "{\"match\": \"T479\", \"confidence\": 55, \"reason\": \"Same merchant and date; 32.20 is within the roughly 20% tip allowance over 26.90. Shah Alam descriptor vs Klang address is a doubt.\"}",
+  "receipt_ocr_text": "BUY SELL TRADE SDN. BHD.\n604412-X\nTAX INVOICE\nGST ID: 001869250560\n2 & 2A, JALAN KASUARINA 1/KS 7,\nBANDAR BOTANIK,\n41200 KLANG, SELANGOR\nCS NO.: 0007/0112423 04/02/2017 07:14PM\nSOLD TO: CASH\nDESCRIPTION AMOUNT(RM)\nTNL149/V070F/COOKING POT\nSR 1 X 26.90 26.90\nDISCOUNT 0.00 %: 26.90\nTOTAL QTY: 1\nTOTAL SALES INCLUSIVE GST 26.90\nCASH 27.00\nVOUCHER 0.00\nCHEQUE 0.00\nCHANGE 0.10\nGST SUMMARY AMOUNT(RM) TAX(RM)\nSR @ 6.00% 25.38 1.52\nCASHIER: 435007\nTHANK YOU. PLEASE COME AGAIN"
+}

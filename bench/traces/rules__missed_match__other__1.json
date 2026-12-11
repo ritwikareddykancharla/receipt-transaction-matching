@@ -1,0 +1,158 @@
+{
+  "arm": "rules",
+  "category": "missed_match__other",
+  "receipt_id": "sroie-test-0003",
+  "seed": 1,
+  "decoy_rate": 0.0,
+  "true_id": "T477",
+  "fields_used_by_rules": {
+    "merchant": "ALSERKAM ENTERPRISE",
+    "date": "2018-02-01",
+    "total": 4.9
+  },
+  "gold_fields": {
+    "merchant": "PETRON BKT LANJAN SB",
+    "date": "2018-02-01",
+    "total": 4.9
+  },
+  "candidates": [
+    {
+      "id": "T144",
+      "descriptor": "POPULAR BOOK CHERAS",
+      "amount": 5.38,
+      "posted": "2018-02-08",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T857",
+      "descriptor": "BIRU PETROLEUM SUBANG JAY",
+      "amount": 17.75,
+      "posted": "2018-02-04",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T429",
+      "descriptor": "WESTERN EASTERN STATIO KL",
+      "amount": 10.36,
+      "posted": "2018-01-31",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T154",
+      "descriptor": "OLD TOWN KOPITAM SND KLAN",
+      "amount": 4.69,
+      "posted": "2018-02-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T181",
+      "descriptor": "SENG THO HDWR TRDG SHAH A",
+      "amount": 3.3,
+      "posted": "2018-02-06",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T477",
+      "descriptor": "PETRON BKT LANJAN SB KUAL",
+      "amount": 4.9,
+      "posted": "2018-02-03",
+      "kind": "true",
+      "noise": "exact;lag2;plain_city"
+    },
+    {
+      "id": "T685",
+      "descriptor": "SHOPEE MY",
+      "amount": 8.84,
+      "posted": "2018-01-27",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T636",
+      "descriptor": "SHOPEE MY",
+      "amount": 1.75,
+      "posted": "2018-01-31",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T600",
+      "descriptor": "BOON SENG PAPER SHAH ALAM",
+      "amount": 3.46,
+      "posted": "2018-02-01",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T864",
+      "descriptor": "CPI ROCKU KUALA LUMPUR",
+      "amount": 4.83,
+      "posted": "2018-02-02",
+      "kind": "background",
+      "noise": ""
+    },
+    {
+      "id": "T141",
+      "descriptor": "CONTENTO #855",
+      "amount": 1.27,
+      "posted": "2018-02-06",
+      "kind": "background",
+      "noise": ""
+    }
+  ],
+  "decision": {
+    "confidence": 0.7062,
+    "cost_usd": 0.0,
+    "input_tokens": 0,
+    "latency_ms": 0.2,
+    "llm_calls": 0,
+    "llm_reason": "",
+    "output_tokens": 0,
+    "path": "rules_no_match",
+    "scores": [
+      {
+        "amount": 0.92,
+        "date": 0.96,
+        "id": "T864",
+        "merchant": 0.414,
+        "total": 0.706
+      },
+      {
+        "amount": 1.0,
+        "date": 0.92,
+        "id": "T477",
+        "merchant": 0.364,
+        "total": 0.686
+      },
+      {
+        "amount": 0.386,
+        "date": 0.96,
+        "id": "T154",
+        "merchant": 0.333,
+        "total": 0.563
+      },
+      {
+        "amount": 0.009,
+        "date": 1.0,
+        "id": "T600",
+        "merchant": 0.455,
+        "total": 0.556
+      },
+      {
+        "amount": 0.0,
+        "date": 0.88,
+        "id": "T857",
+        "merchant": 0.387,
+        "total": 0.482
+      }
+    ],
+    "txn_id": null
+  },
+  "model_reply": "",
+  "receipt_ocr_text": "PETRON BKT LANJAN SB\nALSERKAM ENTERPRISE\nTEL: 03-6156 8757 CO NO: 001083069-M\nKM 458.4 BKT LANJAN UTARA,\nL/RAYA UTARA SELATAN, SG BULOH\n47000 SUNGAI BUL\nGST ID NO: 001210736640\nTAX INVOICE\nTAX INVOICE NO: 19729058\nPOS: 1\nSTORE NO.: 129077 BABU\n01/02/2018 4:43:17 PM\nA 2 DOUBLE ,MINT TE 3.00\nA 1 SANDWICH VANILL 1.90\nGST RM: 0.28\nTOTAL RM INC.GST: 4.90\nCASH 5.00\nCHANGE 0.10\nGST SUMMARY AMOUNT (RM) TAX (RM)\nA=6.00% 4.62 0.28\nA TOTAL INCLUDES 6.00% GST\nUSE 3000 PETRON MILES\nPOINTS TO PAY FOR\nRM45 FUEL"
+}

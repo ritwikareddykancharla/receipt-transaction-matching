@@ -1,0 +1,5 @@
+{"id": "sroie-test-0000", "fields": {"merchant": "OJC MARKETING SDN BHD", "date": "2019-01-15", "total": 193.0}, "ok": true, "raw": "", "latency_ms": 0.295}
+{"id": "sroie-test-0001", "fields": {"merchant": "OJC MARKETING SDN BHD", "date": "2019-01-02", "total": 170.0}, "ok": true, "raw": "", "latency_ms": 0.151}
+{"id": "sroie-test-0002", "fields": {"merchant": "PERNIAGAAN ZHENG HUI", "date": "2018-02-09", "total": 436.2}, "ok": true, "raw": "", "latency_ms": 0.206}
+{"id": "sroie-test-0003", "fields": {"merchant": "ALSERKAM ENTERPRISE", "date": "2018-02-01", "total": 4.9}, "ok": true, "raw": "", "latency_ms": 0.208}
+{"id": "sroie-test-0004", "fields": {"merchant": "GERBANG ALAF RESTAURANTS SDN BHD", "date": "2018-01-18", "total": 38.9}, "ok": true, "raw": "", "latency_ms": 0.3}
